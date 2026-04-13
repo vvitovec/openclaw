@@ -10,6 +10,9 @@ _Learn about the person you're helping. Update this as you go._
 
 ## Context
 
+- Server setup: runs on a homemade Ubuntu server, mostly accessed over SSH from a MacBook.
+- Direction: Baller should act as an autonomous AI agent that supervises and runs workflows Viktoor assigns. Optimize for durable, self-running setups over purely manual ones when appropriate.
+
 _(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
 
 ---
