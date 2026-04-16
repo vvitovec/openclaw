@@ -2,17 +2,19 @@
 
 ## Active Shortlist
 
-- Repo / issue: anthropics/claude-code #49591
-- URL: https://github.com/anthropics/claude-code/issues/49591
-- Value thesis: user-visible regression on a very active repo, with obvious pain if the desktop app closes seconds after launch
-- Why the fix still looks super-light: it might be startup guard / platform-specific crash handling / packaging regression, but that is still unproven
-- Reviewer objections: issue title is low-signal, repro details are weak, and the likely fix surface may not actually be tiny
-- Evidence still needed:
-  - confirm the issue is in scope for the repo, not just downstream packaging
-  - check whether maintainers acknowledged root cause or linked duplicates
-  - check whether a minimal repro exists
-  - check whether a tiny patch plan is realistic without Windows-specific local reproduction
-- Patch plan status: not ready, validation needed first
+No active shortlist right now.
+
+Current state: the previous top candidate was rejected after validation showed it is out of scope for the repository.
+
+## Search Gap To Fix Next
+
+- Gap: the scorer promoted an issue from `anthropics/claude-code` that is about Claude Desktop, even though the repository description says Claude Code is a terminal coding tool.
+- Why this matters: out-of-scope issue intake can look high-value on surface signals, but it is dead on merge likelihood and patchability.
+- Evidence:
+  - repo description: "Claude Code is an agentic coding tool that lives in your terminal"
+  - issue #49591 is labeled `invalid`
+  - a GitHub Actions comment already linked likely duplicates and says the issue will auto-close as a duplicate in 3 days
+- Next validation target: prefer candidates where the reported behavior clearly belongs to the repository product surface before spending time on patch planning.
 
 ## Candidate Template
 
