@@ -4,13 +4,13 @@
 
 The current winner mix is still healthier on TikTok than on Pinterest.
 
-Pinterest shows nominal variety on paper:
+Pinterest shows nominal format variety:
 - `product_hero`: 2
 - `comparison_or_routine`: 1
 - `soft_lifestyle`: 2
 - `education_card`: 3
 
-TikTok still has the stronger usable spread:
+TikTok still has the stronger practical spread:
 - `voiceover_product_explainer`: 2
 - `voiceover_comparison`: 2
 - `ugc_like_story`: 1
@@ -19,7 +19,7 @@ TikTok still has the stronger usable spread:
 - `voiceover_story`: 1
 
 Strongest current winners:
-- `deodorant-bezna-chyba`, because it is the clearest published proof that comparison framing creates stronger differentiation than another hero-product repeat.
+- `deodorant-bezna-chyba`, because it is the clearest published proof that comparison framing is a stronger commercial differentiator than another hero-product repeat.
 - `serum-na-oboci-komu-se-vyplati`, because it adds real cross-platform variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
 - `vanilkova-mlha-kabelka`, because it adds contextual lifestyle coverage instead of another plain product-benefit hero post.
 
@@ -27,16 +27,16 @@ Current judgment:
 - TikTok winners are diverse enough.
 - Pinterest winners are still not diverse enough in practical publish-next terms.
 - The queue still has zero ready items, three unpublished blockers, three rate-limited items, and one quality-review blocker.
-- So Pinterest diversity is still inflated by blocked or not-currently-usable winners.
+- So Pinterest diversity is still inflated by blocked or currently unusable winners.
 
 ## Weak Spots
 
 - Candidate selection is still too narrow around `product_hero` decisions, especially when combined with `question_hook` and `existing_product_asset`.
 - `bb-krem-lehke-sjednoceni` remains the main weak point. It is still the active Pinterest fallback even though it is blocked by quality review and structurally repetitive.
-- The readiness contract is better than before because `render_ready` is now `false`, but the selector is still overcommitting to the same weak fallback rather than moving priority to stronger available lanes.
+- The readiness contract is now more honest because `render_ready` is `false`, but the selector is still overcommitting to the same low-leverage fallback rather than shifting priority to stronger lanes.
 - Pinterest format diversity is overstated by `education_card` candidates that remain blocked behind unpublished targets.
 - The current selector bias still favors safe hero-product continuity over stronger comparison, routine, and contextual winners.
-- TikTok is healthier, but it should still avoid drifting into more `voiceover_product_explainer` picks just because they are easy to ship from existing assets.
+- TikTok is healthier, but it should still avoid drifting into more `voiceover_product_explainer` picks just because they are easiest to ship from existing assets.
 - The trend-scout recommendation to prefer `product_hero_lane` next is still the wrong push. Recent fingerprints already show enough hero-product coverage.
 
 ## Next Candidate Upgrades
@@ -50,7 +50,7 @@ Priority order for promotion:
 
 2. **Pinterest soft-lifestyle/context lane**
    - Promote more candidates shaped like `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`.
-   - This gives Pinterest more believable use-case variety without relying on fake UGC patterns.
+   - This gives Pinterest more believable use-case variety without leaning on fake UGC patterns.
 
 3. **TikTok story-led or comparison-led before more explainers**
    - Prefer `ugc_like_story`, `voiceover_story`, or `voiceover_comparison` before another `voiceover_product_explainer`.
@@ -59,7 +59,7 @@ Selector upgrades that would improve quality:
 - Penalize repeated `product_hero + question_hook + existing_product_asset` combinations after recent coverage.
 - Discount blocked `education_card` winners when judging current winner diversity.
 - Reward publishable diversity more than nominal queue diversity.
-- Apply a stronger penalty when a low-leverage fallback keeps winning despite better published proof from other lanes.
+- Apply a stronger penalty when a weak fallback keeps winning despite better published proof from other lanes.
 - Override trend-scout lane preference when recent publish fingerprints already show sufficient hero-product saturation.
 
 Bottom line:
