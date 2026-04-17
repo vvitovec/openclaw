@@ -233,6 +233,7 @@
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
   - Reviewer: reject before implementation. `anthropics/claude-code#50058` is too vague and too hidden-surface to defend. The issue is web-only, provides no logs, no concrete last-working version, and only a hand-wavy repro. Public evidence does not narrow the failure below product/account/back-end or web-app integration behavior for personal skills visibility.
   - Follow-up review at `2026-04-17T20:04:01+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
+  - Follow-up review at `2026-04-17T20:20:26+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on issue clarity, hidden-backend ambiguity, and missing patch anchor before implementation, so the snapshot is exhausted without implementation.
 
 - Snapshot `2026-04-17T17:15:45Z`

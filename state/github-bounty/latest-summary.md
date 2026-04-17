@@ -51,6 +51,6 @@
 
 ## Follow-up Freshness Check
 
-- Checked at: 2026-04-17T20:04:01+02:00
+- Checked at: 2026-04-17T20:20:26+02:00
 - Decision: no rerun
 - Reason: snapshot `2026-04-17T18:00:42Z` was still inside the 45-minute freshness window and no new public evidence justified re-opening exhausted tails
