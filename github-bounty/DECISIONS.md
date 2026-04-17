@@ -198,6 +198,7 @@
 - Snapshot `2026-04-17T14:40:53Z`
   - Finder: refresh was required after the previous snapshot aged past the 45-minute gate, but the scan was degraded by GitHub secondary rate limits and two 403-hit curl search lanes.
   - Reviewer: direct review killed the top-ranked candidate immediately. `anthropics/claude-code#49967` is a `needs-info` Windows Desktop launch failure with no logs, no concrete repro, and no public evidence that narrows the fault to one obvious repo-local micro patch.
+  - Follow-up review at `2026-04-17T17:00:26+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the degraded snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed immediately on issue clarity, repo-surface ambiguity, and verification economics, so the snapshot is exhausted without implementation.
 
 - MervinPraison/PraisonAI #1445

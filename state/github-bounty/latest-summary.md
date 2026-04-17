@@ -55,3 +55,10 @@
 - Scan health: degraded by GitHub secondary-rate-limit pressure plus two 403-hit curl search lanes, so weaker tails are not trustworthy enough to mine after the top hit died
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
+
+## Follow-up Review 2
+
+- Reviewed at: 2026-04-17T17:00:26+02:00
+- Refresh gate check: snapshot still inside 45-minute freshness window, so no rerun
+- New public evidence: none
+- Outcome: explicit defer, no implementer activation, no final-validator pass, no PR, no notification
