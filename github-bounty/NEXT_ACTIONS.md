@@ -95,5 +95,9 @@
    - reject when a bug report spans API schema, persistence/round-trip state, and runtime execution behavior at once
    - reject when the issue's own fix sketch requires adding fields, storing them, and changing executor behavior before the user-visible bug can disappear
    - reject unless one of those layers is clearly proven to be the only missing piece
-21. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-22. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+21. Add a debug-path / proxy-integration gate before implementation:
+   - reject when a bug only reproduces behind a proxy or custom base URL and disappears under `/debug` or another alternate execution path
+   - reject when the issue's own theory depends on env propagation differences, wrapped provider behavior, or hidden request routing rather than one visible local file
+   - reject unless public code or maintainer comments quickly narrow the failure to a single repo-owned module with no proxy-specific ambiguity
+22. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+23. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

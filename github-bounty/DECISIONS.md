@@ -148,6 +148,18 @@
     - duplicate-bot comment points to issues `#36496`, `#48976`, and `#44768`
     - no open PR collision was found, but duplicate pressure plus multi-surface behavior already kills it
   - Exact rejection reason: real product bug, wrong bounty shape. Schema plus persistence plus runtime model-resolution bug with duplicate pressure, not a defendable micro patch.
+
+- anthropics/claude-code #49885
+  - URL: https://github.com/anthropics/claude-code/issues/49885
+  - Finder: fresh snapshot ranked this highest because the issue is current, topic-aligned, clearly user-visible, and at first glance sounds like a compact skills-path bug.
+  - Reviewer: reject before implementation. The report is not a clean repo-local micro fix thesis. The bug only reproduces in a LiteLLM + Bedrock proxy setup, disappears when the user prepends `/debug`, and the reporter's own theory is that `ANTHROPIC_BASE_URL` is not being propagated during skill execution in normal mode. That immediately widens the fault surface across debug-mode path differences, environment propagation, and proxy integration behavior. GitHub Actions also flagged likely duplicate issue `#48365`.
+  - Public evidence:
+    - issue title is just `[BUG]`, which is already weak issue-shape clarity
+    - issue body says the failure occurs with LiteLLM + Bedrock and disappears when `/debug` is used
+    - reporter explicitly suspects `ANTHROPIC_BASE_URL` propagation differs during skill execution
+    - duplicate-bot comment points to issue `#48365`
+    - no open PR collision was found on the issue number or obvious fix phrasing, but ambiguity plus duplicate pressure already kills it
+  - Exact rejection reason: real integration failure, bad bounty shape. Debug-path/env-propagation/proxy bug with duplicate pressure, not a defensible one-file patch.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

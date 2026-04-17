@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest snapshot still has not produced a publishable target. Its top hit `anthropics/claude-code#49870` also died under direct review: although the user-facing symptom is clear, the issue spans MCP schema, task storage/round-trip, and scheduled-run model resolution, and it was duplicate-tainted almost immediately.
+The newest snapshot still has not produced a publishable target. Its top hit `anthropics/claude-code#49885` also died under direct review: the reporter found a real skill-execution failure, but the issue is duplicate-tainted and the likely fault surface spans debug-mode execution differences, env propagation, and Bedrock/LiteLLM proxy behavior rather than one clear repo-local micro fix.
 
 ## Last reviewed candidate
 
@@ -81,6 +81,7 @@ Likely supporting evidence lines:
 - `NousResearch/hermes-agent#7392` is a clean micro bug, but it is no longer fresh surface. The issue thread explicitly names open PRs `#7414` and `#7493`, and direct PR search also shows additional open PR `#7427` on the same exact fix.
 - `anthropics/claude-code#49865` looks crisp from the stack trace, but the issue itself says reproduction may be tmux-specific and points toward serialized `toolUseContext` crossing a teammate/team-leader boundary. That is diagnosis-heavy and duplicate-tainted, not a clean micro patch.
 - `anthropics/claude-code#49870` has a clear symptom, but the issue itself and first comment already widen the work across `update_scheduled_task` schema, persisted task state, `list_scheduled_tasks` round-trip, and scheduler model inheritance. That is not a one-file micro bounty.
+- `anthropics/claude-code#49885` reports a skill failure that disappears under `/debug`, but the public evidence points toward execution-mode or env-propagation differences with a LiteLLM + Bedrock proxy setup, and duplicate automation already points at earlier nearby behavior. That is too integration-heavy and ambiguous for this bar.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
@@ -91,7 +92,8 @@ Likely supporting evidence lines:
 - The next candidate `NousResearch/hermes-agent#7392` died even faster because it already has multiple open PRs on the exact same null-handling fix path.
 - Snapshot `2026-04-17T10:40:13Z` failed its first reviewer pass because the top hit was duplicate-tainted and widened into tmux/IPC/render-path diagnosis rather than a defendable micro fix.
 - Snapshot `2026-04-17T11:01:01Z` also failed its first reviewer pass because the top hit widened into schema-plus-storage-plus-runtime behavior, then picked up immediate duplicate pressure.
-- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems and verifiable on this machine without missing toolchain boundaries, duplicate pressure, or existing claim collisions.
+- Snapshot `2026-04-17T11:20:44Z` also failed its first reviewer pass because the top hit depended on debug-path versus normal-path behavior under LiteLLM/Bedrock proxying, plus duplicate pressure, rather than one visible local fix surface.
+- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems and verifiable on this machine without missing toolchain boundaries, duplicate pressure, proxy/integration ambiguity, or existing claim collisions.
 
 ## Search gap now fixed
 
