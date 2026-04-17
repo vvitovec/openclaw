@@ -220,6 +220,7 @@
 - Snapshot `2026-04-17T16:40:47Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
   - Reviewer: reject before implementation. `sgl-project/sglang#23082` is a serious bug, but the issue body itself expands the failure across TokenizerManager, Scheduler, encoder event-queue saturation, ZMQ port registration, and timeout behavior under high concurrent load. The reporter’s own proposed direction is process-model surgery for rank-0 encoder handling, not a defendable micro patch. Verification would also require expensive multi-GPU load reproduction far beyond the current bounty bar.
+  - Follow-up review at `2026-04-17T19:00:24+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on scope, architecture breadth, and verification economics before implementation, so the snapshot is exhausted without implementation.
 
 - MervinPraison/PraisonAI #1445

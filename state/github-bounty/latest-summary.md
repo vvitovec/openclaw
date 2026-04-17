@@ -48,3 +48,9 @@
   - refresh was degraded by secondary rate limiting and one failed search lane, so weaker tails are not trustworthy enough to mine
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
+
+## Follow-up Freshness Check
+
+- Checked at: 2026-04-17T19:00:24+02:00
+- Decision: no rerun
+- Reason: snapshot `2026-04-17T16:40:47Z` was still inside the 45-minute freshness window and no new public evidence justified re-opening exhausted tails
