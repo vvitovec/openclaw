@@ -217,6 +217,11 @@
   - Reviewer: reject before implementation. `anthropics/claude-code#50020` has a crisp repro, but it immediately picked up duplicate pressure toward `#48023`, and that older issue is itself already labeled `duplicate` after being tied to even earlier keybinding regressions. Public code skim only surfaced changelog history for repeated keybinding fixes/regressions, not one obvious repo-local implementation file or micro patch point.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on duplicate taint, repo-surface ambiguity, and missing clear patch anchor before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T16:40:47Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
+  - Reviewer: reject before implementation. `sgl-project/sglang#23082` is a serious bug, but the issue body itself expands the failure across TokenizerManager, Scheduler, encoder event-queue saturation, ZMQ port registration, and timeout behavior under high concurrent load. The reporter’s own proposed direction is process-model surgery for rank-0 encoder handling, not a defendable micro patch. Verification would also require expensive multi-GPU load reproduction far beyond the current bounty bar.
+  - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on scope, architecture breadth, and verification economics before implementation, so the snapshot is exhausted without implementation.
+
 - MervinPraison/PraisonAI #1445
   - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
   - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.

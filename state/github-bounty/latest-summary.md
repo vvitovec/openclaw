@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-17T16:23:05Z
+- Generated at: 2026-04-17T16:40:47Z
 - Scout mode: gh-auth
 - Search window start: 2026-03-27
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,50 +8,43 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 1
-- Candidate pool: 54
-- Viable candidates: 11
-- Reviewer-ready candidates: 7
-- Rejected candidates: 43
-- Shortlist size: 3
+- Candidate pool: 55
+- Viable candidates: 3
+- Reviewer-ready candidates: 2
+- Rejected candidates: 52
+- Shortlist size: 2
 
 ## Search Errors
 
-- 2026-04-17T16:22:54Z search via gh failed for off-by-one
+- 2026-04-17T16:40:35Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- anthropics/claude-code — score 186
-  title: [BUG] Custom keybindings in Chat context silently ignored since v2.1.105–2.1.107 (regression from 2.1.104)
-  url: https://github.com/anthropics/claude-code/issues/50020
-  signals: qol-regression
-  focus: repo false, org false, topics anthropic
-  fit: impact 60, change-size 32, merge 28, clarity 32, focus 6
-  repo: 115187 stars, Shell, pushed 2026-04-16T19:55:41Z
-- anthropics/claude-code — score 182
-  title: [BUG] Regression: /plugin command not recognized in v1.3109.0 on macOS
-  url: https://github.com/anthropics/claude-code/issues/46642
-  signals: qol-regression
-  focus: repo false, org false, topics ai, anthropic
-  fit: impact 44, change-size 38, merge 28, clarity 32, focus 12
-  repo: 115187 stars, Shell, pushed 2026-04-16T19:55:41Z
-- intel/compute-runtime — score 176
-  title: USM device allocation fails with UR_RESULT_ERROR_OUT_OF_DEVICE_MEMORY when Level Zero context spans 2 discrete Arc A770 GPUs (regression from 25.40 to 26.09)
-  url: https://github.com/intel/compute-runtime/issues/916
-  signals: micro-default, qol-regression
+- sgl-project/sglang — score 190
+  title: [Bug] EPD disaggregation silently drops requests under high load
+  url: https://github.com/sgl-project/sglang/issues/23082
+  signals: micro-default
+  focus: repo false, org false, topics ai, anthropic, llm, openai
+  fit: impact 60, change-size 32, merge 28, clarity 18, focus 24
+  repo: 25991 stars, Python, pushed 2026-04-17T16:37:04Z
+- bevyengine/bevy — score 174
+  title: TypeIdMap comment is wrong about iteration order
+  url: https://github.com/bevyengine/bevy/issues/23840
+  signals: micro-default
   focus: repo false, org false, topics ai
-  fit: impact 56, change-size 32, merge 28, clarity 22, focus 6
-  repo: 1370 stars, C++, pushed 2026-04-17T14:43:29Z
+  fit: impact 60, change-size 38, merge 28, clarity 14, focus 6
+  repo: 45623 stars, Rust, pushed 2026-04-17T16:26:48Z
 
 ## Follow-up Review
 
-- Reviewed at: 2026-04-17T18:33:00+02:00
-- Finder picked exactly one candidate for attack: `anthropics/claude-code#50020`
+- Reviewed at: 2026-04-17T18:43:30+02:00
+- Finder picked exactly one candidate for attack: `sgl-project/sglang#23082`
 - Reviewer verdict: reject before implementation
-- Exact reason: duplicate pressure and public-code ambiguity widened it from a crisp repro into a repeated TUI/keybinding regression with no obvious local micro-fix anchor
+- Exact reason: the issue widened immediately into distributed queueing, timeout, and process-model behavior under heavy load, with no credible micro-fix thesis
 - Evidence that killed it:
-  - GitHub Actions immediately flagged likely duplicate `#48023`
-  - issue `#48023` is itself still open but labeled `duplicate` after being linked to older keybinding issues
-  - quick public code skim surfaced only changelog entries for repeated keybinding fixes/regressions, not one obvious implementation file to patch
+  - issue body spans TokenizerManager, Scheduler, encoder event-queue blocking, port-registration ack flow, and 60s timeout behavior
+  - reporter’s own proposed direction is moving rank-0 encoder handling into a separate process and changing the waiting model
+  - repro economics require heavy multi-GPU high-load validation that is far beyond the current bounty bar
   - refresh was degraded by secondary rate limiting and one failed search lane, so weaker tails are not trustworthy enough to mine
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted

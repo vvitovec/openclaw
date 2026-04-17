@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#50020` died under reviewer because the issue is already duplicate-pressured toward older keybinding regressions and public code does not quickly narrow it to one obvious repo-local fix file. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `sgl-project/sglang#23082` died under reviewer because the issue itself describes a distributed high-load timeout/drop problem whose own proposed direction is process-model surgery, not a one-line repo-local fix. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #50020
-- URL: https://github.com/anthropics/claude-code/issues/50020
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T16:23:05Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: sgl-project/sglang #23082
+- URL: https://github.com/sgl-project/sglang/issues/23082
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T16:40:47Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - issue has a clean repro, but GitHub Actions immediately flagged likely duplicate `#48023`, and that older issue is itself labeled `duplicate` after being linked to even earlier keybinding problems
-  - the symptom class is regression-shaped, but public evidence still points broadly at TUI key handling / context dispatch rather than one clearly isolated local bug surface
-  - quick public-code skim only surfaced changelog history for repeated keybinding fixes and regressions, not one obvious implementation file or one-line patch point
-  - in a very large active repo, repeated regressions plus duplicate pressure and no clear patch anchor is enough to kill it before coding
+  - the bug is real and well-documented, but the symptom is silent request loss under high concurrent load in a distributed EP disaggregation path
+  - the issue body itself widens the failure across TokenizerManager, Scheduler, encoder event-queue saturation, ZMQ port-registration ack flow, and timeout behavior
+  - the reporter’s own candidate fix is to move rank-0 encoder work into a separate process and change how encode waits, which is architectural rather than micro
+  - verification would require heavy multi-GPU high-load repro economics far beyond the current bounty bar
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
