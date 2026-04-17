@@ -253,6 +253,11 @@
   - Follow-up review at `2026-04-17T22:00:26+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on root-cause anchoring, solution ambiguity, and insufficient public evidence of a real repo bug before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T20:21:06Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was degraded by a GitHub secondary rate limit plus two 403-hit curl search lanes.
+  - Reviewer: reject before implementation. `google-gemini/gemini-cli#22232` is not bounty material. It is explicitly labeled `🔒 maintainer only` and `workstream-rollup`, framed as an enhancement, and requests multiple roadmap behaviors, automatic session takeover, orphan cleanup, and interactive recovery UX, instead of one corrective micro patch.
+  - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed immediately on category, contribution eligibility, and multi-surface scope before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.
