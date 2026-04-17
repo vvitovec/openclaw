@@ -4,17 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `langchain-ai/langgraph#7543` died under reviewer because the regression crosses LangGraph callback-manager behavior and OpenTelemetry monkey-patching, while the issue itself presents multiple plausible compatibility fixes instead of one obvious repo-local micro patch.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `mozilla-mobile/firefox-ios#33141` died under reviewer because the issue is an intermittent fast-scroll image-sizing glitch in a large iOS UI surface with no clear local fix anchor, sparse environment info, and active non-repro evidence. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: langchain-ai/langgraph #7543
-- URL: https://github.com/langchain-ai/langgraph/issues/7543
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T17:15:45Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: mozilla-mobile/firefox-ios #33141
+- URL: https://github.com/mozilla-mobile/firefox-ios/issues/33141
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T17:20:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the bug is real and the repro is crisp, but the failure surface crosses LangGraph callback-manager internals plus `opentelemetry-instrumentation-langchain` monkey-patching
-  - the issue body itself proposes multiple materially different fixes, including skipping non-graph handlers at registration or filtering them only at dispatch time
-  - that means the solution is not yet narrow enough to defend as one obvious micro patch
+  - the symptom is intermittent and tied to stories refresh timing plus fast scrolling, which already widens the failure across image loading, caching, reuse, and layout timing
+  - the issue is missing basic reproduction anchors like concrete device/build/version data
+  - an existing tester comment says they could not reproduce it, which further weakens issue clarity and merge confidence
+  - no obvious one-file patch anchor is visible from the public evidence, so this is not defendable micro-bounty surface
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

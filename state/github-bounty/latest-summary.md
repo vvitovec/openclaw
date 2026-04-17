@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-17T16:40:47Z
+- Generated at: 2026-04-17T17:20:43Z
 - Scout mode: gh-auth
 - Search window start: 2026-03-27
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,49 +8,50 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 1
-- Candidate pool: 55
-- Viable candidates: 3
-- Reviewer-ready candidates: 2
-- Rejected candidates: 52
-- Shortlist size: 2
+- Candidate pool: 52
+- Viable candidates: 6
+- Reviewer-ready candidates: 3
+- Rejected candidates: 46
+- Shortlist size: 3
 
 ## Search Errors
 
-- 2026-04-17T16:40:35Z search via gh failed for off-by-one
+- 2026-04-17T17:20:33Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- sgl-project/sglang — score 190
-  title: [Bug] EPD disaggregation silently drops requests under high load
-  url: https://github.com/sgl-project/sglang/issues/23082
-  signals: micro-default
-  focus: repo false, org false, topics ai, anthropic, llm, openai
-  fit: impact 60, change-size 32, merge 28, clarity 18, focus 24
-  repo: 25991 stars, Python, pushed 2026-04-17T16:37:04Z
-- bevyengine/bevy — score 174
-  title: TypeIdMap comment is wrong about iteration order
-  url: https://github.com/bevyengine/bevy/issues/23840
-  signals: micro-default
+- mozilla-mobile/firefox-ios — score 192
+  title: [Homepage Stories] Hero image on stories cards sometimes appears very small
+  url: https://github.com/mozilla-mobile/firefox-ios/issues/33141
+  signals: micro-fallback
   focus: repo false, org false, topics ai
-  fit: impact 60, change-size 38, merge 28, clarity 14, focus 6
-  repo: 45623 stars, Rust, pushed 2026-04-17T16:26:48Z
+  fit: impact 60, change-size 38, merge 28, clarity 32, focus 6
+  repo: 12883 stars, Swift, pushed 2026-04-17T16:12:00Z
+- misskey-dev/misskey — score 180
+  title: Dependency Dashboard
+  url: https://github.com/misskey-dev/misskey/issues/15478
+  signals: locale-output
+  focus: repo false, org false, topics agent, ai, llm
+  fit: impact 60, change-size 32, merge 28, clarity 22, focus 18
+  repo: 11123 stars, TypeScript, pushed 2026-04-17T17:20:11Z
+- JuliaIO/HDF5.jl — score 174
+  title: HDF5.jl 0.17.3 crashes with external Intel MPI in pure MPI+HDF5 script; 0.17.2 passes
+  url: https://github.com/JuliaIO/HDF5.jl/issues/1226
+  signals: qol-regression
+  focus: repo false, org false, topics ai
+  fit: impact 52, change-size 32, merge 28, clarity 28, focus 6
+  repo: 411 stars, Julia, pushed 2026-04-13T04:24:55Z
 
 ## Follow-up Review
 
-- Reviewed at: 2026-04-17T18:43:30+02:00
-- Finder picked exactly one candidate for attack: `sgl-project/sglang#23082`
+- Reviewed at: 2026-04-17T19:26:00+02:00
+- Finder picked exactly one candidate for attack: `mozilla-mobile/firefox-ios#33141`
 - Reviewer verdict: reject before implementation
-- Exact reason: the issue widened immediately into distributed queueing, timeout, and process-model behavior under heavy load, with no credible micro-fix thesis
+- Exact reason: the issue is an intermittent fast-scroll image-sizing glitch with sparse environment info, active non-repro evidence, and no credible micro-fix anchor
 - Evidence that killed it:
-  - issue body spans TokenizerManager, Scheduler, encoder event-queue blocking, port-registration ack flow, and 60s timeout behavior
-  - reporter’s own proposed direction is moving rank-0 encoder handling into a separate process and changing the waiting model
-  - repro economics require heavy multi-GPU high-load validation that is far beyond the current bounty bar
-  - refresh was degraded by secondary rate limiting and one failed search lane, so weaker tails are not trustworthy enough to mine
+  - repro depends on stories refresh timing plus fast scrolling
+  - issue body leaves device, build version, and first-seen version as `N/A`
+  - another tester explicitly reported they could not reproduce it
+  - public evidence does not narrow the fault below a broad async image-loading / layout-timing surface
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
-
-## Follow-up Freshness Check
-
-- Checked at: 2026-04-17T19:00:24+02:00
-- Decision: no rerun
-- Reason: snapshot `2026-04-17T16:40:47Z` was still inside the 45-minute freshness window and no new public evidence justified re-opening exhausted tails
