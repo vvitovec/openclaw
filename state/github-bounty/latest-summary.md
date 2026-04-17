@@ -1,6 +1,7 @@
 # GitHub Micro-Bounty Snapshot
 
 - Generated at: 2026-04-17T22:15:43Z
+- Reviewed at: 2026-04-18T00:20:26+02:00
 - Scout mode: gh-auth
 - Search window start: 2026-03-27
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -27,6 +28,7 @@
   focus: repo false, org false, topics agent, agents, ai, anthropic
   fit: impact 60, change-size 34, merge 28, clarity 32, focus 24
   repo: 115247 stars, Shell, pushed 2026-04-17T19:34:41Z
+  review: rejected, because public evidence points to permissions/trust-boundary policy and config-level WebFetch allowlisting rather than one obvious repo-owned micro patch
 - anthropics/claude-code — score 198
   title: [BUG] Switching branches despite memory to NOT
   url: https://github.com/anthropics/claude-code/issues/33481

@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T22:00:43Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `github/copilot-cli#2812`, failed because the reported crash lives in a shipped native binary package that the visible public repo does not clearly own or expose for micro-patch verification.
+4. Snapshot `2026-04-17T22:15:43Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `anthropics/claude-code#33583`, failed because the issue reads as permission-policy / trust-boundary work, while the public repo still does not expose one obvious Explore-subagent runtime file or permission gate that can be micro-patched and verified here.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -82,7 +82,11 @@
    - reject issues whose likely root cause depends on GitHub App subscriptions, webhook/event delivery, or server-side trigger plumbing not visible in public repo code
    - reject bugs where the user-facing symptom is in the client surface but the probable fix owner is platform infrastructure
    - reject unless public code quickly narrows the issue to one local file under repo control
-16. Add a docs-surface / distribution-drift gate before implementation:
+16. Add a permissions-policy / trust-boundary gate before implementation:
+   - reject when the issue sounds tiny but the actual public fix sketch is policy wiring, allowlisting, or security posture rather than one clear bug in repo-owned runtime code
+   - reject when the strongest public mitigation is a config or hook example instead of an obvious product code patch
+   - reject stale security-flavored reports unless public code quickly narrows the problem to one module and one verifiable behavior change
+17. Add a docs-surface / distribution-drift gate before implementation:
    - reject when public repo code already encodes the correct behavior or requirement and the reported mismatch mainly lives in external docs, package naming, or install messaging
    - reject when the likely patch is just version-floor wording unless the repo-owned docs change is clearly the canonical user entry point and the value is unusually high
    - reject when issue instructions and current repo packaging already disagree in ways that make fix ownership ambiguous

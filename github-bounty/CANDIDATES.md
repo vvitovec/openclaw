@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `github/copilot-cli#2812` died under reviewer because the public repo does not appear to own the failing code path. The issue is a macOS arm64 native binary crash in `@github/copilot-darwin-arm64`, while current public `github/copilot-cli` looks mostly like install/docs/workflow surface and does not expose the native runtime implementation needed for a defensible micro patch. That makes the weaker tails a bad bet for this snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#33583` died under reviewer because the public evidence does not narrow it to one obvious repo-owned micro patch. The issue is a permission / prompt-injection risk report around Explore subagents fetching web content, but the public repo still looks mostly like plugins, examples, and issue-automation surface, and the issue thread itself already leans toward configuration-level WebFetch allowlisting rather than one clear local fix. That makes the weaker tails a bad bet for this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: github/copilot-cli #2812
-- URL: https://github.com/github/copilot-cli/issues/2812
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T22:00:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: anthropics/claude-code #33583
+- URL: https://github.com/anthropics/claude-code/issues/33583
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T22:15:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is clear and user-visible, but the actual failure is a SIGSEGV inside the shipped native package `@github/copilot-darwin-arm64`, not an obvious script-level bug in the visible repo
-  - current public repo clone surfaced mostly `install.sh`, docs, and issue/workflow automation, with no exposed native binary source or wrapper implementation file to patch and verify
-  - the reporter's suggested fallback/error-path change is plausible, but repo ownership is still fuzzy because the crashing artifact itself is outside the visible code surface
-  - direct PR search found no exact collision, but missing collision is irrelevant when ownership and patch anchoring already fail
+  - the issue is security-relevant, but the fix thesis is not clearly one repo-local bug. The thread itself points toward permission-policy and domain-allowlist controls for WebFetch in Explore subagents
+  - current public repo clone again surfaced mostly plugins, examples, and issue/workflow automation, not an obvious Explore-subagent runtime file where a micro permission-gate patch could be anchored and verified
+  - labels and age also cut against the bounty thesis: it is already marked `stale`, and no maintainer-side public code anchor makes merge likelihood strong enough for the bar
+  - direct PR search found no exact collision, but missing collision is irrelevant when ownership, patch anchoring, and solution clarity already fail
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
