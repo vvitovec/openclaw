@@ -50,3 +50,10 @@
 - Exact reason: real regression, but too broad for the micro-bounty bar. Public evidence does not narrow the failing layer to one obvious tiny fix, and local verification is weakened by API-key-gated repro requirements.
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
+
+## Follow-up Review 2
+
+- Reviewed at: 2026-04-17T16:00:30+02:00
+- Refresh gate check: snapshot still inside 45-minute freshness window, so no rerun
+- New public evidence: none
+- Outcome: explicit defer, no implementer activation, no final-validator pass, no PR, no notification
