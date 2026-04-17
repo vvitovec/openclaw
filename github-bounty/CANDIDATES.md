@@ -4,19 +4,19 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot did produce new shortlist items, but its top hit `i18next/next-i18next#2340` died immediately under reviewer because it is README/example drift rather than a high-value repo-code micro fix. No remaining item from this snapshot is strong enough to justify implementation without first beating that low bar.
+The newest refreshed snapshot produced exactly one shortlist item, `MadAppGang/claudish#90`, and it died immediately under reviewer because the issue already has a maintainer/member diagnosis plus an open PR `#92` on the exact model-catalog fix surface. No implementable candidate remains from this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: i18next/next-i18next #2340
-- URL: https://github.com/i18next/next-i18next/issues/2340
-- Finder verdict: top-ranked fresh shortlist item from snapshot `2026-04-17T12:40:50Z`, so it was the only candidate worth direct review before touching weaker tails.
+- Repo / issue: MadAppGang/claudish #90
+- URL: https://github.com/MadAppGang/claudish/issues/90
+- Finder verdict: the only reviewer-ready candidate from snapshot `2026-04-17T13:00:53Z`, so it was the only item worth direct attack.
 - Reviewer kill shot:
-  - the issue is explicitly a documentation issue in `README.md`
-  - the proposed change is example/docs drift, not a product-code bug fix
-  - value is real for readers but not disproportionate enough to clear the micro-bounty publish bar
-  - if the best candidate in a refreshed snapshot is docs-only churn, the rest of that shortlist is probably not where this workflow should spend implementation effort
-- Outcome for this turn: reject before implementation, stop instead of mining weaker tails
+  - member comment already says the real bugs were identified and fixed
+  - the same comment names the actual fix surface: wrong GLM context-window values plus missing `glm-5.1` model-catalog entry
+  - open PR `#92` (`fix: add glm-5.1 to model catalog`) already claims that exact surface
+  - any new implementation would be pure collision churn
+- Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
 

@@ -182,6 +182,11 @@
   - Reviewer: direct review killed the top-ranked candidate immediately. `i18next/next-i18next#2340` is an explicit README/example correction, not a repo-code micro bug fix. The remaining shortlist tails are even worse on bounty shape: `llvm/llvm-project#190146` is a compiler correctness bug with obviously non-micro implementation scope, and `larksuite/cli#543` is explicit feature work.
   - Exact defer reason: fresh snapshot, but no candidate survived the first serious reviewer pass, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T13:00:53Z`
+  - Finder: refresh was required again after the previous snapshot aged past the 45-minute gate.
+  - Reviewer: direct review killed the only shortlist item immediately. `MadAppGang/claudish#90` already has a member comment saying the real bugs were identified and fixed, and open PR `#92` already targets the exact model-catalog surface (`glm-5.1` entry plus corrected context-window values).
+  - Exact defer reason: fresh snapshot, but the only believable candidate was already actively claimed and effectively solved, so the snapshot is exhausted without implementation.
+
 - MervinPraison/PraisonAI #1445
   - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
   - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.
