@@ -4,20 +4,19 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest snapshot still has not produced a publishable target. Its only shortlist item was `anthropics/claude-code#49865`, which had already been directly rejected earlier for duplicate-tainted, tmux/IPC/render-path ambiguity. This refresh therefore adds no new implementation surface.
+The freshest reviewed snapshot already produced a shipped result: `openclaw/openclaw#68101` survived reviewer, survived final-validator, and became PR `#68106`. There is no remaining active shortlist item from that run that deserves implementation churn after the winner was published.
 
 ## Last reviewed candidate
 
-- Repo / issue: t3-oss/create-t3-turbo #1232
-- URL: https://github.com/t3-oss/create-t3-turbo/issues/1232
-- Finder verdict: still the strongest candidate in the current local shortlist because it is inside a preferred repo family, the issue remains open, the dependency is still present in `tooling/eslint/package.json`, the shared React config still does not wire `jsx-a11y`, and no open PR or issue comment currently claims the fix.
-- Reviewer kill shot:
-  - value is still mostly DX / guardrail value, not a user-visible bug
-  - issue is old, unlabeled, and has no maintainer response, which weakens merge-likelihood confidence
-  - maintainer preference is still ambiguous between wiring the plugin in versus deleting the dependency
-  - open draft PR `#1462` is explicitly experimental and not a direct claim, but it still touches `tooling/eslint/react.ts`, which adds avoidable merge-path noise
-  - under the stricter publish bar, this no longer clears the threshold for a PR-worthy micro-bounty
-- Outcome for this turn: reject for implementation, keep as historical evidence only, not an active shortlist item
+- Repo / issue: openclaw/openclaw #68101
+- URL: https://github.com/openclaw/openclaw/issues/68101
+- Finder verdict: strongest candidate in the fresh shortlist because the issue is current, user-visible, clearly repo-owned, and public code narrows the fault to one local wrapper file.
+- Reviewer survival points:
+  - `detectWorkflowFile()` in `extensions/lobster/src/lobster-runner.ts` was swallowing workflow-resolution errors and silently falling back to pipeline parsing
+  - the patch stayed micro: one production file plus one regression test
+  - no open PR or issue-thread soft claim owned `#68101` or the same fix surface
+  - verification was achievable on this machine with a focused repo test path
+- Outcome for this turn: implemented, validated, and published as PR `#68106`
 
 ## Precise patch sketch
 

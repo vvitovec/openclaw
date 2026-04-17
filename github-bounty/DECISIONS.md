@@ -2,6 +2,21 @@
 
 ## Accepted
 
+- openclaw/openclaw #68101
+  - URL: https://github.com/openclaw/openclaw/issues/68101
+  - Finder: fresh shortlist winner. The bug is current, clearly user-visible, and public code quickly narrows the failure to the Lobster wrapper in `extensions/lobster/src/lobster-runner.ts`.
+  - Reviewer: survives. Challenge on size, value, issue clarity, repo ownership, merge likelihood, and collision risk all held up. The actual bug is that workflow-resolution failures for workflow-looking filenames were swallowed and reinterpreted as pipeline commands.
+  - Implementer: disposable clone at `/tmp/github-bounty-openclaw-PY7Q4Z/repo`, branch `fix/lobster-relative-workflow-path-error`, commit `7a13c7f`.
+  - Verification:
+    - `corepack pnpm install --filter @openclaw/lobster... --ignore-scripts --frozen-lockfile`
+    - `corepack pnpm exec vitest run --project extensions extensions/lobster/src/lobster-runner.test.ts`
+    - result: passed, `1` file and `13` tests green
+  - Final-validator: APPROVE. Diff stayed clearly micro, value is immediate, repo ownership is clear, no open PR/soft claim collision was found, and the PR body explains the fix crisply.
+  - PR:
+    - URL: https://github.com/openclaw/openclaw/pull/68106
+    - Title: `fix(lobster): surface workflow path errors`
+  - Exact acceptance reason: exceptional micro-bounty by current standards. One repo-owned behavior bug, one small local fix, one focused regression test, clear user value, and proportional verification.
+
 - t3-oss/create-t3-turbo #1232
   - URL: https://github.com/t3-oss/create-t3-turbo/issues/1232
   - Finder: strong replacement candidate inside a preferred repo family. The issue points to a specific inconsistency, and public code matches it: `eslint-plugin-jsx-a11y` is installed in the shared lint package, but the shared React config does not visibly consume it.

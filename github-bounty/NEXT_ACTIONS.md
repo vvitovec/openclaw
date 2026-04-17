@@ -6,6 +6,12 @@
    - the repo clearly owns the bug
    - there is no open PR, soft claim, or merge-collision that makes the effort low leverage
    - local verification is strong enough to justify publishing
+2. Newly shipped proof point: `openclaw/openclaw#68101` cleared the bar and became PR `#68106`. Use it as the positive reference shape:
+   - one-file bug surface under obvious repo ownership
+   - one small regression test
+   - immediate user-facing value, not cleanup or policy churn
+   - focused repo-level verification that actually ran here
+3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value

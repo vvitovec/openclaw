@@ -1,28 +1,44 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T13:44:30+02:00
-- Input snapshot used: `2026-04-17T11:40:54Z`
-- Snapshot freshness at review: refreshed this turn
-- Snapshot health at review: usable but imperfect, one gh search lane failed (`off-by-one`) and GitHub secondary rate limiting appeared during refresh
-- Finder choice: none advanced
-- Reviewer verdict: defer the snapshot as exhausted
-- Final outcome: no PR created
+- Reviewed at: 2026-04-17T14:12:00+02:00
+- Input snapshot used: `2026-04-17T12:00:49Z`
+- Snapshot freshness at review: fresh enough, no rerun needed
+- Snapshot health at review: usable with one failed `off-by-one` gh search lane
+- Finder choice: `openclaw/openclaw#68101`
+- Reviewer verdict: survive to implementation
+- Final-validator verdict: APPROVE
+- Final outcome: PR created
 
-## Why this snapshot was exhausted
+## Why `#68101` survived
 
-- The refresh produced only one shortlist item.
-- That item was `anthropics/claude-code#49865`, which had already been directly reviewed and rejected earlier.
-- The earlier rejection still stands: duplicate pressure plus tmux/IPC/render-path ambiguity make it a bad micro-bounty target.
-- So this run added no new implementation surface and should not trigger another review cycle on the same issue.
+- The bug is clearly repo-owned and narrowed quickly to `extensions/lobster/src/lobster-runner.ts`.
+- The actual fault was tiny and local: `detectWorkflowFile()` swallowed workflow-resolution failures and fell back to pipeline parsing.
+- No open PR or issue-thread claim owned `#68101` or the same fix surface.
+- The user impact is real and immediate because missing relative workflow files currently produce a misleading `Unknown command` error.
 
-## Evidence checked this turn
+## Implemented patch
 
-- Fresh snapshot `2026-04-17T11:40:54Z` completed with one failed search lane.
-- Refresh itself hit a secondary rate limit once, so the snapshot is usable but not pristine.
-- Shortlist size was only `1`.
-- The only shortlist item was `anthropics/claude-code#49865`.
-- Local decisions already reject `#49865` as duplicate-tainted and diagnosis-heavy across team IPC, permission rendering, and possible tmux-specific routing.
+- Repo: `openclaw/openclaw`
+- Branch: `fix/lobster-relative-workflow-path-error`
+- Commit: `7a13c7f` `fix(lobster): surface workflow path errors`
+- PR: `#68106` <https://github.com/openclaw/openclaw/pull/68106>
 
-## Next stance
+Diff summary:
+- only treat workflow-looking filename inputs as workflow files by recognized extension
+- stop swallowing workflow file resolution errors for those inputs
+- add a regression test covering missing relative workflow files
 
-When a fresh snapshot only resurfaces an already-killed candidate, mark the run exhausted and stop. Do not generate fake progress by re-reviewing the same issue.
+## Verification
+
+- `corepack pnpm install --filter @openclaw/lobster... --ignore-scripts --frozen-lockfile`
+- `corepack pnpm exec vitest run --project extensions extensions/lobster/src/lobster-runner.test.ts`
+- Result: passed, `1` test file and `13` tests green
+
+## Final-validator reasoning
+
+- Diff size: APPROVE, tiny and local
+- Value: APPROVE, fixes a misleading runtime error on a real execution path
+- Repo ownership: APPROVE, public code and issue both point to one local wrapper module
+- Collision risk: APPROVE, no open PR or soft claim found
+- Verification depth: APPROVE, focused repo-level regression coverage passed
+- PR clarity: APPROVE, title/body explain the failure mode and why fallback should stop

@@ -1,0 +1,21 @@
+{
+  "created_by_system": true,
+  "repository": "openclaw/openclaw",
+  "issue_ref": "openclaw/openclaw#68101",
+  "issue_url": "https://github.com/openclaw/openclaw/issues/68101",
+  "pr_number": 68106,
+  "pr_title": "fix(lobster): surface workflow path errors",
+  "pr_url": "https://github.com/openclaw/openclaw/pull/68106",
+  "pr_body_summary": "Stop reinterpreting workflow-looking file inputs as inline pipelines when resolution fails, and add a regression test for missing relative workflow files.",
+  "diff_summary": [
+    "Add a workflow-filename check by extension before falling back to inline pipeline execution",
+    "Surface the original workflow path error for missing .lobster/.yaml/.yml/.json files",
+    "Add a regression test that asserts missing relative workflow files do not reach runtime.runToolRequest"
+  ],
+  "why_high_value": [
+    "Fixes a real user-facing misleading error on a repo-owned one-file path",
+    "Patch is tiny and local: one production file plus one focused regression test",
+    "Verification is proportional and passed on the target repo test harness"
+  ],
+  "validation_verdict": "APPROVE"
+}
