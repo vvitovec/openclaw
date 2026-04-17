@@ -99,5 +99,9 @@
    - reject when a bug only reproduces behind a proxy or custom base URL and disappears under `/debug` or another alternate execution path
    - reject when the issue's own theory depends on env propagation differences, wrapped provider behavior, or hidden request routing rather than one visible local file
    - reject unless public code or maintainer comments quickly narrow the failure to a single repo-owned module with no proxy-specific ambiguity
-22. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-23. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+22. Add a recycled-shortlist gate after refresh:
+   - if the freshest snapshot's only believable candidate was already directly rejected in local decisions, mark the snapshot exhausted and stop
+   - do not spend another review turn re-litigating previously killed issues just because the scorer resurfaced them
+   - prefer waiting for a genuinely new candidate over generating duplicate rejection churn
+23. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+24. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

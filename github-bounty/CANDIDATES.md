@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest snapshot still has not produced a publishable target. Its top hit `anthropics/claude-code#49885` also died under direct review: the reporter found a real skill-execution failure, but the issue is duplicate-tainted and the likely fault surface spans debug-mode execution differences, env propagation, and Bedrock/LiteLLM proxy behavior rather than one clear repo-local micro fix.
+The newest snapshot still has not produced a publishable target. Its only shortlist item was `anthropics/claude-code#49865`, which had already been directly rejected earlier for duplicate-tainted, tmux/IPC/render-path ambiguity. This refresh therefore adds no new implementation surface.
 
 ## Last reviewed candidate
 
@@ -93,7 +93,8 @@ Likely supporting evidence lines:
 - Snapshot `2026-04-17T10:40:13Z` failed its first reviewer pass because the top hit was duplicate-tainted and widened into tmux/IPC/render-path diagnosis rather than a defendable micro fix.
 - Snapshot `2026-04-17T11:01:01Z` also failed its first reviewer pass because the top hit widened into schema-plus-storage-plus-runtime behavior, then picked up immediate duplicate pressure.
 - Snapshot `2026-04-17T11:20:44Z` also failed its first reviewer pass because the top hit depended on debug-path versus normal-path behavior under LiteLLM/Bedrock proxying, plus duplicate pressure, rather than one visible local fix surface.
-- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems and verifiable on this machine without missing toolchain boundaries, duplicate pressure, proxy/integration ambiguity, or existing claim collisions.
+- Snapshot `2026-04-17T11:40:54Z` was fresh but exhausted immediately because its only shortlist item recycled previously rejected `anthropics/claude-code#49865`.
+- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems and verifiable on this machine without missing toolchain boundaries, duplicate pressure, proxy/integration ambiguity, recycled shortlist noise, or existing claim collisions.
 
 ## Search gap now fixed
 

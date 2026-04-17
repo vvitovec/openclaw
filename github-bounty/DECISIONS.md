@@ -367,6 +367,11 @@
     - `langchain-ai/langchain#36744` was killed because the issue thread already points to open PR `#36843`
   - Exact defer reason: current snapshot fully mined, no implementation-worthy candidate survived review, and rerunning inside the freshness window would only create noise.
 
+- Snapshot `2026-04-17T11:40:54Z`
+  - Finder: refresh was required because the prior reviewed snapshot had aged out.
+  - Reviewer: defer using this run for candidate advancement. The scan was fresh enough to inspect, but its only shortlist item was `anthropics/claude-code#49865`, which had already been directly rejected earlier for duplicate-tainted, tmux/IPC/render-path ambiguity.
+  - Exact defer reason: recycled shortlist noise. Fresh run, but it produced no new candidate worth review because the only surfaced item was already killed.
+
 ## Scan health rules in force
 
 - Preserve the previous valid shortlist when a run degrades with rate limits, repeated 403s, or repeated 5xx search failures.
