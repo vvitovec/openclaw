@@ -2,20 +2,179 @@
 
 ## Accepted
 
-No accepted candidates yet.
+- t3-oss/create-t3-turbo #1232
+  - URL: https://github.com/t3-oss/create-t3-turbo/issues/1232
+  - Finder: strong replacement candidate inside a preferred repo family. The issue points to a specific inconsistency, and public code matches it: `eslint-plugin-jsx-a11y` is installed in the shared lint package, but the shared React config does not visibly consume it.
+  - Reviewer: this survives. The value is more DX/guardrail than user-facing, but the likely patch is still very small, local, and mergeable enough to matter.
+  - Public evidence:
+    - issue says `eslint-plugin-jsx-a11y` is installed but not used
+    - current `main` still contains `eslint-plugin-jsx-a11y` in `tooling/eslint/package.json`
+    - current `main` still has no jsx-a11y wiring in `tooling/eslint/react.ts`
+    - upstream README for `eslint-plugin-jsx-a11y@6.10.2` explicitly documents `flatConfigs.recommended`
+    - upstream source confirms the plugin exports `flatConfigs.recommended`
+    - upstream source shows the flat recommended config has no `files` matcher and only lightweight JSX parserOptions in `languageOptions`
+    - `reactConfig` is reused by multiple apps/packages, so the fix point is centralized
+    - issue thread has no comments or soft claims
+    - no open PR was found that references `#1232`, `jsx-a11y`, or the obvious fix phrasing
+    - one open draft PR `#1462` touches `tooling/eslint/react.ts`, but its body explicitly says `EXPERIMENTAL DO NOT USE` and `not intended to be merged`, so it does not materially stale out this issue on current `main`
+  - Exact acceptance reason: preferred-repo alignment, precise config-level inconsistency, a likely 2 to 4 line fix surface, and a clean current-main signal. Remaining uncertainty is mostly maintainer preference plus mild merge-path overlap from unrelated draft tooling work.
 
 ## Rejected
+
+- 2026-04-17 publish-gate review: t3-oss/create-t3-turbo #1232
+  - URL: https://github.com/t3-oss/create-t3-turbo/issues/1232
+  - Finder: this remained the best candidate to interrogate because it is in a preferred repo family, the issue is still open, `tooling/eslint/package.json` still includes `eslint-plugin-jsx-a11y`, `tooling/eslint/react.ts` still does not wire it in, and no open PR or issue comment currently claims the exact fix surface.
+  - Reviewer: reject before implementation. The patch thesis is still technically plausible and probably tiny, but the value is mostly lint-coverage / DX, not an obvious immediate user-facing win. The issue is old, unlabeled, and has no maintainer response, so merge-likelihood confidence is weaker than the publish bar requires. Maintainer intent is also still ambiguous because they may prefer deleting the unused dependency instead of enabling the plugin. Open draft PR `#1462` is not a direct collision, but it does touch the same config file and adds unnecessary merge-path noise.
+  - Final-validator-equivalent conclusion: REJECT. Too much uncertainty relative to the value.
+  - Exact rejection reason: candidate is micro enough, but not clearly high-value enough and not clearly merge-safe enough to justify implementation under the current bar.
 
 - Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, or too close to feature work.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
-## Deferred
+- anthropics/claude-code #49719
+  - URL: https://github.com/anthropics/claude-code/issues/49719
+  - Finder: scorer liked the high-impact MCP outage framing and strong topic match (`ai`, `anthropic`, `mcp`).
+  - Reviewer: reject as a micro-bounty target. The issue is labeled `needs-info`, already has a duplicate-bot comment pointing to older root issues, and describes a persistent 502 against Anthropic MCP infrastructure rather than a narrow local code path.
+  - Public evidence:
+    - duplicate-bot comment points to existing issues `#48291` and `#48277`
+    - issue label includes `needs-info`
+    - body frames the failure as persistent `502 api.anthropic.com` / Gmail connector outage, which is more service or integration reliability than tiny repo-local logic
+  - Exact rejection reason: duplicate-tainted external-service/MCP outage, not a clean super-light repo fix.
+
+- anthropics/claude-code #49322
+  - URL: https://github.com/anthropics/claude-code/issues/49322
+  - Finder: on the surface this looked tighter than the Gmail issue because it names a specific VS Code extension behavior regression.
+  - Reviewer: still reject. The issue already has a duplicate-bot pointer to root issue `#49268`, has grown into a broad product-thread discussion, and includes workarounds rather than a tiny isolated patch plan.
+  - Public evidence:
+    - duplicate-bot comment points to `#49268` and `#48065`
+    - linked root issue `#49268` title already narrows the problem to harness/display behavior
+    - thread contains workaround discussion via `--thinking-display summarized` and wrapper scripts, which suggests broader product wiring rather than a one-line micro-bounty from this issue alone
+  - Exact rejection reason: duplicate-tainted discussion magnet around a broader behavior change, not a clean patch-next issue.
+
+- dagster-io/dagster #29343
+  - URL: https://github.com/dagster-io/dagster/issues/29343
+  - Finder: the scorer liked this because the UI ask mentioned a fallback bucket and the repo is active, which can look micro-ish from the title line alone.
+  - Reviewer: reject hard. The issue is explicitly labeled `type: feature-request`, asks for a new timeline grouping mode plus tag-key selection UX, and just got an automated stale comment. This is product work, not a micro-fix.
+  - Public evidence:
+    - issue label: `type: feature-request`
+    - body asks for a new `Group by` option, a specific tag-key selector, and grouping behavior changes in the Activity Timeline UI
+    - issue also carries a `stale` label and fresh stale-bot comment
+  - Exact rejection reason: broad feature request with stale signals, not a tiny bug fix.
+
+- getsentry/publish #7837
+  - URL: https://github.com/getsentry/publish/issues/7837
+  - Finder: the scorer treated this like a compact operational default/fallback item.
+  - Reviewer: reject immediately. This is a release-approval ticket in a publish automation repo, not a defect report and not a code-fix opportunity.
+  - Public evidence:
+    - issue title is `publish: getsentry/junior@0.24.1`
+    - body says to assign the `accepted` label to approve the release
+    - the repo description says it exists to publish prepared releases with approvals and without secrets
+    - labels are `accepted` and `ci-pending`, which are release workflow states, not bug triage
+  - Exact rejection reason: release-management automation noise, not bounty material.
+
+- openclaw/openclaw #67927
+  - URL: https://github.com/openclaw/openclaw/issues/67927
+  - Finder: snapshot scorer pushed this to the top because it is a fresh regression in a very active AI-adjacent repo with apparent user impact.
+  - Reviewer: reject as a micro-bounty target. The report itself describes a frontend regression with unclear root cause across paste handling, drag-drop handling, and possible websocket attachment formatting. That is bug-triage territory, not a super-light patch bet.
+  - Public evidence:
+    - the issue body explicitly lists multiple competing root-cause hypotheses instead of a narrow failing line or file
+    - the recommendation section asks for audit of recent control UI attachment handling changes, websocket format verification, and integration tests
+    - reproduction requires version comparison between `2026.3.13` and `2026.4.15`, which is a regression investigation pattern, not a tiny isolated fix surface
+    - current focus still biases hard toward `t3-oss/create-t3-app` and `t3-oss/create-t3-turbo`, where a stronger tiny fix already exists
+  - Exact rejection reason: high-impact regression, but unclear and likely non-micro change surface. Good bug, bad bounty.
+
+- raineorshine/npm-check-updates #1674
+  - URL: https://github.com/raineorshine/npm-check-updates/issues/1674
+  - Finder: the title looked like possible docs or config wording churn, which could have hidden a tiny fix.
+  - Reviewer: reject as a micro-bounty target. Public discussion and public code show this is really a config-loader semantics bug spanning ESM `.js`, `.mjs`, default-export normalization, and missing test coverage, not a one-line typo or isolated logic tweak.
+  - Public evidence:
+    - maintainer-side comment says "there are some bugs" and "There are missing test to catch all these errors"
+    - contributor comment says they can start working on it, which weakens freshness even without an open PR
+    - `src/lib/getNcuRc.ts` loads config through `rc-config-loader` with `defaultExtension: ['.json', '.yml', '.js']`, which helps explain why `.mjs` is ignored
+    - the reported ESM failure exposes `__esModule, default` as unknown options, which points to config-shape normalization rather than a trivial message typo
+    - no open PR collision was found, but the fix surface still appears multi-path
+  - Exact rejection reason: superficially small title, but public evidence shows a broader config-loading bug with likely test work and soft claim pressure. Bad micro-bounty economics.
 
 - anthropics/claude-code #49591
-  - Deferred instead of accepted because the user pain is obvious, but the tiny-fix thesis is still unproven.
-  - Next validation should focus on maintainer signals, duplicate reports, and whether the likely root cause sits in this repo with a genuinely small patch surface.
+  - URL: https://github.com/anthropics/claude-code/issues/49591
+  - Finder: at first glance it looked attractive because it described a fresh user-facing regression on a very active AI repo.
+  - Reviewer: reject. The repository is explicitly for a terminal coding tool, while the report is about Claude Desktop on Windows. That makes repo ownership unclear at best and likely wrong.
+  - Public evidence:
+    - `gh repo view` description: "Claude Code is an agentic coding tool that lives in your terminal"
+    - the issue is already labeled `invalid`
+    - a GitHub Actions duplicate check linked issues #37346, #49494, and #49551 and says this report will auto-close as a duplicate in 3 days
+    - linked duplicate candidate #49551 is also labeled `invalid`
+  - Exact rejection reason: out-of-scope product surface for this repo, duplicate pressure already present, and no credible super-light patch thesis remains.
+
+- TheSmuks/pike-lsp #2092
+  - URL: https://github.com/TheSmuks/pike-lsp/issues/2092
+  - Finder: the issue names a concrete file and a plausible null-check fix, so it superficially looks like a classic micro-bounty.
+  - Reviewer: reject for priority, not because the bug is impossible. It is off-focus, the repo is extremely low-signal at 3 stars, and the issue acceptance bar explicitly calls for tests, typecheck, and smoke tests, which makes the total work less micro than the headline suggests.
+  - Public evidence:
+    - repo description: Pike LSP with VS Code support, no focus alignment with preferred repos or orgs
+    - repo stars: 3
+    - issue acceptance checklist requires tests, `bun run typecheck`, and `scripts/test-agent.sh --fast`
+  - Exact rejection reason: weaker operator leverage and weaker merge-economics than the preferred-repo candidates, despite a plausible small code diff.
+
+- google-gemini/gemini-cli #15018
+  - URL: https://github.com/google-gemini/gemini-cli/issues/15018
+  - Finder: the scorer favored it because the repo is huge, active, and AI-adjacent, and the title sounds concise.
+  - Reviewer: reject hard. This is enterprise roadmap feature work, not a micro-fix.
+  - Public evidence:
+    - labels include `🔒 maintainer only`
+    - labels include `area/enterprise`
+    - labels include `workstream-rollup`
+    - the body proposes extending rule definitions and override priority behavior
+  - Exact rejection reason: maintainer-only feature request with internal-roadmap signals and a change surface that is conceptually broader than a tiny logical fix.
+
+## Deferred
+
+- Qiskit/qiskit #16053
+  - URL: https://github.com/Qiskit/qiskit/issues/16053
+  - Finder: this was the only fresh snapshot item that briefly looked legitimately strong. Maintainers isolated the true trigger, produced a minimal repro, and a linked PR appears to fix it.
+  - Reviewer: defer, not accept, because the work is already actively claimed by open PR `#16054` from a repo member.
+  - Public evidence:
+    - maintainer comment isolates the trigger to `ParameterVectorElement` in `QuantumCircuit.global_phase`
+    - maintainer explicitly asks reporter to test PR `#16054`
+    - open PR `https://github.com/Qiskit/qiskit/pull/16054`
+    - PR title: `Fix panic in RemoveIdentityEquivalent with ParameterVector global phase`
+    - PR modifies the exact Rust pass plus test coverage and release notes
+  - Exact defer reason: technically strong bug, but already claimed by an in-flight maintainer PR, so not a clean fresh micro-bounty.
+
+- t3-oss/create-t3-app #2185
+  - URL: https://github.com/t3-oss/create-t3-app/issues/2185
+  - Finder: still an excellent tiny fix on its own merits, with exact file path, strong public evidence, and a high-signal repo.
+  - Reviewer: defer as a bounty target because the work is already claimed by open PR `#2186`, which says `Closes #2185` and changes the exact target file.
+  - Public evidence:
+    - open PR `https://github.com/t3-oss/create-t3-app/pull/2186`
+    - PR title: `fix(a11y): Add aria-label to clipboard copy button`
+    - PR modifies `www/src/components/landingPage/ClipboardSelect.tsx`
+    - PR is open, non-draft, `mergeStateStatus=BLOCKED`, `reviewDecision=REVIEW_REQUIRED`
+    - CI is mostly green, but `Run Prettier` failed
+  - Exact defer reason: superseded by an existing PR, so it is no longer a clean fresh micro-bounty even though the underlying fix remains strong.
+
+- Snapshot `2026-04-16T23:40:41Z`
+  - Finder: the refresh was required because the prior snapshot was stale.
+  - Reviewer: defer using this run for candidate advancement. The run hit GitHub secondary rate limiting and then produced repeated 403 failures during repo fetches, so the resulting zero-candidate outcome is not trustworthy enough to drive shortlist conclusions.
+  - Exact defer reason: infrastructure-degraded scan, not a real absence of opportunities.
+
+- Snapshot `2026-04-17T03:40:13Z`
+  - Finder: this run looked healthy on freshness and error count, and even claimed `reviewer-ready candidates: 2`.
+  - Reviewer: defer using the shortlist at face value. Both advertised shortlist items were rejected immediately on direct validation: `dagster-io/dagster#29343` is explicit feature work and `getsentry/publish#7837` is release workflow noise.
+  - Exact defer reason: summary-scoring inflation. Fresh run, but shortlist quality signals were overstated.
+
+- Snapshot `2026-04-17T04:40:14Z`
+  - Finder: this run looked even stronger on paper, with `reviewer-ready candidates: 5` and a high-scoring shortlist.
+  - Reviewer: defer using the shortlist at face value. Two top Anthropics issues were duplicate-tainted external-service/product-thread items, and the only technically strong fresh item, `Qiskit/qiskit#16053`, was already claimed by maintainer PR `#16054`.
+  - Exact defer reason: summary-scoring inflation again. Fresh run, but the apparent shortlist strength did not survive direct review.
+
+- Snapshot `2026-04-17T05:41:23Z`
+  - Finder: this run surfaced fresh-looking shortlist items in AI-adjacent repos.
+  - Reviewer: defer the run itself before candidate review because the search layer is degraded. Error count is 8 and multiple curl search lanes failed with HTTP 504 (`micro-default`, `micro-fallback`, `locale-output`, `typo-fix`), so shortlist coverage is incomplete and biased.
+  - Exact defer reason: infrastructure-degraded scan via repeated 504 search failures. Freshness is not enough when several search slices never returned.
 
 ## Scan health rules in force
 
-- Preserve the previous valid shortlist when a run degrades with rate limits or repeated 403s.
+- Preserve the previous valid shortlist when a run degrades with rate limits, repeated 403s, or repeated 5xx search failures.
+- But still kill preserved candidates immediately once direct validation shows they are out of scope, invalid, duplicate-tainted, or already claimed by an open PR.
 - Do not promote new candidates or clear old ones from a degraded run alone.

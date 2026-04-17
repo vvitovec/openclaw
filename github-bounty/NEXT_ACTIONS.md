@@ -1,28 +1,40 @@
 # GitHub Micro-Bounty Next Actions
 
-1. Keep `workspace/state/github-bounty/latest-summary.md` fresh. Refresh if older than 45 minutes.
-2. Treat the current search as a candidate market scan, not a quota.
-3. On each turn, do one highest-leverage step:
-   - tighten or apply the current focus from `FOCUS.json`
-   - tighten the search queries
-   - validate the best current candidate
-   - reject a weak candidate explicitly
-   - prepare a precise patch plan for one exceptional candidate
-4. Add an early scope gate before patch thinking:
-   - confirm the reported product surface actually belongs to the repo
-   - strongly downrank issues already labeled `invalid`
-   - strongly downrank issues with duplicate-bot auto-close comments unless the root issue still suggests a tiny patch in-repo
-5. Prioritize issues that combine:
-   - obvious user or maintainer pain
-   - very small change surface
-   - active maintainers and recent repo activity
-   - low ambiguity about the intended behavior
-   - clear repo ownership of the bug
-6. Reject anything that smells like:
-   - refactor bait
-   - feature work disguised as a bug
-   - stale issue archaeology
-   - low-value cleanup
-   - downstream or sibling-product bugs filed against the wrong repo
-7. Ping only when reviewer confirms a candidate is worth patching now, or when a blocker truly needs the operator.
-8. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+1. Keep the bar extremely high. A candidate should die unless the final validator can defend all of these at once:
+   - the diff is genuinely micro
+   - the value is obvious and immediate
+   - the repo clearly owns the bug
+   - there is no open PR, soft claim, or merge-collision that makes the effort low leverage
+   - local verification is strong enough to justify publishing
+2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
+   - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
+   - the value thesis improves beyond mostly DX / lint guardrail value
+   - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
+3. Expand search again, but only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
+4. Before any implementation or PR creation, run a PR-collision gate:
+   - search for open PRs referencing the issue number
+   - search for open PRs with the same fix phrase or target file path
+   - reject the candidate if an existing PR already owns the surface
+5. Before any implementation or PR creation, run a soft-claim gate:
+   - if a maintainer or contributor says they are already working on it, reject unless the signal is stale and clearly abandoned
+6. Before any implementation or PR creation, run a micro-scope gate:
+   - reject anything that needs broad audit, integration-matrix work, or multi-file design decisions
+   - reject anything whose issue body suggests multiple plausible root causes
+   - reject anything whose best defense is "still probably small"
+7. Final-validator rules:
+   - default to reject
+   - treat uncertainty as failure
+   - reject cleanup-only, cosmetic-only, or speculative wins
+   - reject if verification is narrow but the blast radius is broad
+   - reject if the PR body cannot explain the value crisply in a few sentences
+8. Scan-health rules:
+   - treat repeated 403 repo-fetch failures as degraded metadata
+   - treat repeated 5xx search failures as degraded search coverage
+   - do not trust shortlist rankings or reviewer-ready counts from degraded runs
+   - preserve the previously validated candidate when a fresh run is incomplete
+9. Discord rules:
+   - never send candidate, blocker, or periodic summary messages from the automated loop
+   - only send a message after a PR URL exists
+   - the PR message must say what changed, why it matters, and why the patch is high value
+10. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+11. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

@@ -2,21 +2,79 @@
 
 ## Active Shortlist
 
-- Repo / issue: anthropics/claude-code #49591
-- URL: https://github.com/anthropics/claude-code/issues/49591
-- Value thesis: user-visible regression on a very active repo, with obvious pain if the desktop app closes seconds after launch
-- Why the fix still looks super-light: it might be startup guard / platform-specific crash handling / packaging regression, but that is still unproven
-- Reviewer objections: issue title is low-signal, repro details are weak, and the likely fix surface may not actually be tiny
-- Evidence still needed:
-  - confirm the issue is in scope for the repo, not just downstream packaging
-  - check whether maintainers acknowledged root cause or linked duplicates
-  - check whether a minimal repro exists
-  - check whether a tiny patch plan is realistic without Windows-specific local reproduction
-- Patch plan status: not ready, validation needed first
+No implementation-worthy candidate is active right now.
 
-## Degraded-run note
+## Last reviewed candidate
 
-The latest gh-auth scan returned repeated 403 errors and a temporary empty shortlist. That run is treated as degraded, so it does not replace the previously valid shortlist.
+- Repo / issue: t3-oss/create-t3-turbo #1232
+- URL: https://github.com/t3-oss/create-t3-turbo/issues/1232
+- Finder verdict: still the strongest candidate in the current local shortlist because it is inside a preferred repo family, the issue remains open, the dependency is still present in `tooling/eslint/package.json`, the shared React config still does not wire `jsx-a11y`, and no open PR or issue comment currently claims the fix.
+- Reviewer kill shot:
+  - value is still mostly DX / guardrail value, not a user-visible bug
+  - issue is old, unlabeled, and has no maintainer response, which weakens merge-likelihood confidence
+  - maintainer preference is still ambiguous between wiring the plugin in versus deleting the dependency
+  - open draft PR `#1462` is explicitly experimental and not a direct claim, but it still touches `tooling/eslint/react.ts`, which adds avoidable merge-path noise
+  - under the stricter publish bar, this no longer clears the threshold for a PR-worthy micro-bounty
+- Outcome for this turn: reject for implementation, keep as historical evidence only, not an active shortlist item
+
+## Precise patch sketch
+
+Target file: `tooling/eslint/react.ts`
+
+Current public shape:
+- one leading config object with `files`, spread-in React flat configs, and merged `languageOptions`
+- one trailing config object from `reactHooks.configs.flat["recommended-latest"]!`
+
+Most likely minimal diff:
+
+```diff
++import jsxA11y from "eslint-plugin-jsx-a11y";
+ import reactPlugin from "eslint-plugin-react";
+ import reactHooks from "eslint-plugin-react-hooks";
+ import { defineConfig } from "eslint/config";
+ 
+ export const reactConfig = defineConfig(
+   {
+     files: ["**/*.ts", "**/*.tsx"],
+     ...reactPlugin.configs.flat.recommended,
+     ...reactPlugin.configs.flat["jsx-runtime"],
+     languageOptions: {
+       ...reactPlugin.configs.flat.recommended?.languageOptions,
+       ...reactPlugin.configs.flat["jsx-runtime"]?.languageOptions,
+       globals: {
+         React: "writable",
+       },
+     },
+   },
++  jsxA11y.flatConfigs.recommended,
+   reactHooks.configs.flat["recommended-latest"]!,
+ );
+```
+
+Why this is now the preferred patch shape:
+- it preserves the repo's existing pattern for React config composition instead of rewriting more than needed
+- upstream source shows `flatConfigs.recommended` has no `files` matcher, so inserting it as its own config entry is compatible with the existing lead matcher object
+- upstream source shows its only language-options contribution is JSX parserOptions, which is compatible with the existing React flat config layering
+- it avoids unnecessary churn from rearranging the existing React plugin config entries
+
+Likely supporting evidence lines:
+- dependency present in `tooling/eslint/package.json`
+- shared React config currently lacks any jsx-a11y import in `tooling/eslint/react.ts`
+- `reactConfig` is reused in multiple app/package ESLint configs
+- upstream plugin source builds `flatConfigs.recommended` from `flat-config-base.js` plus plugin registration and rules
+
+## Search gap now fixed
+
+- Snapshot scorer can still overrate broad regressions in active AI repos even when the fix surface is obviously not micro.
+- Snapshot scorer can also overrate issues whose title sounds tiny while the body and public code show multiple failure modes or config-loader semantics.
+- Snapshot scorer can also leak explicit feature requests and release-approval automation into the shortlist if it overweights freshness or superficial fallback signals.
+- Examples now explicitly killed: `openclaw/openclaw#67927`, `raineorshine/npm-check-updates#1674`, `dagster-io/dagster#29343`, and `getsentry/publish#7837`.
+- Why this matters: high-impact regressions, config-loader bugs, feature requests, and release-management tickets can all score deceptively well while still being terrible micro-bounty patch targets.
+
+## Why the last top candidate was cleared
+
+- Former candidate: `t3-oss/create-t3-app#2185`
+- Reason it is no longer active: open PR `#2186` already claims the exact fix path and says `Closes #2185`
 
 ## Candidate Template
 
