@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-The queue still shows enough product breadth, but the usable Pinterest inventory is thin because most of the mix is blocked before publish.
+The queue still has enough product coverage, but actual Pinterest-ready inventory remains thin because most of the mix is blocked before publish.
 
 - 8 total items
 - 1 published
@@ -12,37 +12,37 @@ The queue still shows enough product breadth, but the usable Pinterest inventory
 - 0 ready to queue
 - 0 pending asset jobs
 
-The active product set is still broad enough: BB krém, brow serum, cleansing foam, vanilla mist, and natural deodorant are all represented. The problem is not missing hero products. The problem is that publishability remains narrow. Three items cannot go live because their targets are unpublished, three more are stuck in cooldown after publish-rate limits, and BB krém is still blocked by quality review. Queue variety exists on paper, but the near-term Pinterest surface is still too constrained.
+The current hero-product set is still broad enough: BB krém, brow serum, cleansing foam, vanilla mist, and natural deodorant are all represented. The core problem is not product scarcity. The core problem is publishability. Three items cannot go live because their targets are unpublished, three more are stuck in cooldown after rate limits, and BB krém still sits behind quality review. So the workflow keeps producing conceptual variety while the near-term Pinterest surface stays narrow.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still overused relative to what can publish. The social factory assigns 3 Pinterest-format slots to education-card output while 3 queue items remain blocked specifically because their targets are not public.
-- The “Kdy dává X smysl?” hook family is stale. It now repeats across BB krém, brow serum, cleanser, and deodorant variants, so it reads like template fallback copy rather than a differentiated content lane.
-- Soft-lifestyle treatment is close to saturation for this cycle. Brow serum and vanilla mist already occupy that territory, and more gentle editorial product mood pins would likely blend together.
-- Existing product-asset reliance is still creating a publish blocker when the asset is not truly vertical-safe. Prompt review keeps surfacing the same issue family: tiny label text, weak mobile readability, non-vertical composition, and low-resolution inputs. BB krém remains the clearest example.
-- Comparison lane is no longer the biggest gap. Deodorant already landed a strong comparison-led post, and BB krém versus makeup is sitting blocked in reserve, so another immediate comparison push would be lower leverage.
+- `education_card` is still overused relative to what can actually publish. It takes 3 Pinterest-format slots while 3 queue items remain blocked because their targets are not public yet.
+- The “Kdy dává X smysl?” hook family is stale. It now repeats across BB krém, cleanser, brow serum, and deodorant variants, so it reads like system-default copy rather than a differentiated angle.
+- Soft-lifestyle treatment is close to saturation for this cycle. Brow serum and vanilla mist already occupy that lane, so more gentle editorial mood pins would likely blur together.
+- Existing product-asset dependence is still a blocker when the active asset is not truly Pinterest-safe. Prompt review keeps surfacing the same weakness family: tiny label text, weak mobile readability, low resolution, and non-vertical composition. BB krém remains the clearest example.
+- Comparison lane is no longer the biggest gap. Deodorant already produced a strong comparison-led publish, and BB krém versus makeup is sitting blocked in reserve, so another immediate comparison push is lower leverage.
 
 ## Underused Lanes
 
 The strongest underused opportunities now are:
 
-- Cleansing foam in a true routine-led lane. The cleanest unused space is a vertical evening-reset or step-by-step routine concept, not another general explainer.
-- Brow serum in sharper expectation-setting. “Komu se vyplatí” is still too broad. Better angles are sparse brows, overplucked recovery, or reducing daily brow-pencil effort.
+- Cleansing foam in a true routine-led lane. The cleanest open space is a vertical evening-reset or step-by-step routine concept, not another broad explainer.
+- Brow serum in sharper expectation-setting. “Komu se vyplatí” is still too generic. Better territory is sparse brows, overplucked recovery, or reducing daily brow-pencil effort.
 - Vanilla mist in broader utility contexts. It should move beyond the handbag-only frame into desk reset, commute refresh, after-work reset, gifting, or low-effort ritual use.
-- BB krém in clearer decision-support framing. The underused angle is “when lighter coverage is enough” or “when BB krém beats full makeup on normal days,” not another recycled question-led benefit post.
-- Product-led pins with materially different overlay logic. With cooldown and duplicate pressure, freshness has to come from real framing and composition changes, not just switching product names.
+- BB krém in clearer decision-support framing. The underused angle is “when lighter coverage is enough” or “when BB krém beats full makeup on ordinary days,” not another recycled question hook.
+- Product-led pins with materially different overlay logic. With cooldown and duplicate pressure, freshness has to come from real framing and composition changes, not just switching hero products.
 
 ## Recommended Mix
 
 Next 3-5 content directions:
 
 1. **Cleanser foam, evening reset routine**  
-   Push a true routine-style vertical concept around clean skin without the stripped-feeling frame.
+   Push a true routine-style vertical concept built around clean skin without the stripped-feeling frame.
 
 2. **Brow serum, specific fit / expectation-setting**  
-   Shift from broad “for who” copy into sparse areas, overplucked brows, or less daily brow-makeup effort.
+   Move from broad “for who” copy into sparse areas, overplucked brows, or less daily brow-makeup effort.
 
 3. **Vanilla mist, transition-moment utility**  
    Expand beyond handbag positioning into desk, commute, after-work, or quick-refresh contexts.
