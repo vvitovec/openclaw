@@ -1,61 +1,49 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-17T20:21:06Z
+- Generated at: 2026-04-17T20:43:54Z
 - Scout mode: gh-auth
 - Search window start: 2026-03-27
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
 - Preferred orgs: t3-oss
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
-- Error count: 5
-- Candidate pool: 38
-- Viable candidates: 11
-- Reviewer-ready candidates: 4
-- Rejected candidates: 27
-- Shortlist size: 3
+- Error count: 1
+- Candidate pool: 53
+- Viable candidates: 6
+- Reviewer-ready candidates: 2
+- Rejected candidates: 47
+- Shortlist size: 2
 
 ## Search Errors
 
-- 2026-04-17T20:20:59Z search via gh failed for off-by-one
-- curl: (22) The requested URL returned error: 403
-- 2026-04-17T20:21:00Z search via curl failed for typo-fix
-- curl: (22) The requested URL returned error: 403
-- 2026-04-17T20:21:00Z search via curl failed for good-first-bugs
+- 2026-04-17T20:43:45Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- google-gemini/gemini-cli — score 152
-  title: Enhance browser_agent resilience: Automatic session takeover and lock recovery
-  url: https://github.com/google-gemini/gemini-cli/issues/22232
-  signals: micro-fallback
-  focus: repo false, org false, topics agent, ai, mcp
-  fit: impact 30, change-size 38, merge 28, clarity 14, focus 18
-  repo: 101591 stars, TypeScript, pushed 2026-04-17T19:54:42Z
-- coddingtonbear/obsidian-local-rest-api — score 148
-  title: Server not starting (no process on port 27124, curl fails to connect)
-  url: https://github.com/coddingtonbear/obsidian-local-rest-api/issues/238
+- godotengine/godot — score 202
+  title: Web export: GLES3 scene forward fragment shader fails to compile on WebGL 2.0 (ANGLE)
+  url: https://github.com/godotengine/godot/issues/118684
+  signals: micro-default, qol-regression
+  focus: repo false, org false, topics ai, mcp
+  fit: impact 60, change-size 38, merge 28, clarity 32, focus 12
+  repo: 109576 stars, C++, pushed 2026-04-17T02:50:26Z
+- huggingface/diffusers — score 156
+  title: Insufficient trust check for custom_pipeline parameter of DiffusionPipeline.from_pretrained method
+  url: https://github.com/huggingface/diffusers/issues/13446
   signals: micro-default
   focus: repo false, org false, topics ai
-  fit: impact 26, change-size 38, merge 22, clarity 28, focus 6
-  repo: 2056 stars, TypeScript, pushed 2026-04-09T23:41:32Z
-- google-gemini/gemini-cli — score 148
-  title: browser subagent fails in wayland
-  url: https://github.com/google-gemini/gemini-cli/issues/21983
-  signals: micro-fallback
-  focus: repo false, org false, topics agent, ai
-  fit: impact 30, change-size 32, merge 28, clarity 22, focus 12
-  repo: 101591 stars, TypeScript, pushed 2026-04-17T19:54:42Z
+  fit: impact 44, change-size 28, merge 28, clarity 22, focus 6
+  repo: 33366 stars, Python, pushed 2026-04-17T11:59:00Z
 
 ## Follow-up Review
 
-- Reviewed at: 2026-04-17T22:22:00+02:00
-- Finder picked exactly one candidate for attack: `google-gemini/gemini-cli#22232`
+- Reviewed at: 2026-04-17T22:45:00+02:00
+- Finder picked exactly one candidate for attack: `godotengine/godot#118684`
 - Reviewer verdict: reject before implementation
-- Exact reason: the issue is maintainer-only roadmap feature work, not a micro bug fix
+- Exact reason: hard PR collision on the exact fix path
 - Evidence that killed it:
-  - labeled `🔒 maintainer only`
-  - labeled `workstream-rollup`
-  - issue body is an enhancement request, not a bug report
-  - requested scope spans session takeover, orphan-process cleanup, and interactive recovery UX
+  - member comment says the relevant error locations were fixed by `#118695`
+  - direct PR search confirms open PR `godotengine/godot#118695`
+  - PR title is `Fix GLES3 scene shader int literal type errors for WebGL`
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted

@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `google-gemini/gemini-cli#22232` died under reviewer because it is explicit roadmap feature work, not a repo-owned micro bug. The issue is labeled `🔒 maintainer only` and `workstream-rollup`, asks for automatic takeover/recovery UX plus remediation flow, and is therefore exactly the kind of multi-surface roadmap item the micro-bounty bar should reject immediately. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a cleaner shortlist, but its top hit `godotengine/godot#118684` died under reviewer because the exact fix surface is already owned by an open PR. A member comment on the issue explicitly points to `#118695`, and direct PR search confirms that PR is already open with title `Fix GLES3 scene shader int literal type errors for WebGL`. That makes the remaining shortlist tails a bad bet for this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: google-gemini/gemini-cli #22232
-- URL: https://github.com/google-gemini/gemini-cli/issues/22232
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T20:21:06Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: godotengine/godot #118684
+- URL: https://github.com/godotengine/godot/issues/118684
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T20:43:54Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is explicitly phrased as an enhancement, not a bug, and proposes multiple new behaviors rather than one narrow corrective patch
-  - labels include `🔒 maintainer only` and `workstream-rollup`, which is hard evidence that this is internal roadmap surface and not an open contribution target
-  - the requested scope spans automatic session takeover, orphaned-process cleanup, and interactive recovery UX via `ask_user`, which is many moving parts, not a one-line or one-file micro fix
-  - no relevant open PR collision mattered because category mismatch alone is enough to reject
+  - the issue is real and current, but a member comment already says the failing locations are being fixed by `#118695`
+  - direct PR search confirms open PR `godotengine/godot#118695` titled `Fix GLES3 scene shader int literal type errors for WebGL`
+  - that is a hard collision on the exact fix path, so there is no fresh leverage left
+  - because the strongest candidate already fails on collision alone, there is no reason to squeeze weaker tails from this snapshot
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

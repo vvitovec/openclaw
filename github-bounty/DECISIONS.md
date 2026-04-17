@@ -258,6 +258,11 @@
   - Reviewer: reject before implementation. `google-gemini/gemini-cli#22232` is not bounty material. It is explicitly labeled `🔒 maintainer only` and `workstream-rollup`, framed as an enhancement, and requests multiple roadmap behaviors, automatic session takeover, orphan cleanup, and interactive recovery UX, instead of one corrective micro patch.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed immediately on category, contribution eligibility, and multi-surface scope before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T20:43:54Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. This scan was healthier than the prior degraded run, with only one failed `off-by-one` search lane.
+  - Reviewer: reject before implementation. `godotengine/godot#118684` is a real regression, but it is already owned by an open PR on the exact fix surface. A member comment on the issue explicitly says the relevant error locations were fixed by `#118695`, and direct PR search confirms open PR `godotengine/godot#118695` titled `Fix GLES3 scene shader int literal type errors for WebGL`.
+  - Exact defer reason: fresh snapshot, but the strongest candidate failed immediately on hard PR collision, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.
