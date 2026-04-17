@@ -1,28 +1,28 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T11:21:30+02:00
-- Input snapshot used: `2026-04-17T09:15:44Z`
+- Reviewed at: 2026-04-17T11:44:30+02:00
+- Input snapshot used: `2026-04-17T09:40:50Z`
 - Snapshot freshness at review: refreshed this turn
 - Snapshot health at review: usable but imperfect, one gh search lane failed (`off-by-one`)
-- Finder choice: `anthropics/claude-code#49830`
+- Finder choice: `cline/kanban#357`
 - Reviewer verdict: reject before implementation
 - Final outcome: no PR created
 
-## Why `#49830` was rejected
+## Why `#357` was rejected
 
-- The bug is real enough and strongly aligned with current focus.
-- But the likely fix surface is not clearly local to the public repo.
-- The issue itself points toward GitHub App event subscriptions or hidden routine-trigger backend plumbing.
-- That makes it a platform/integration bug, not a clean micro-bounty candidate.
+- The mismatch is real, but the best public evidence already lives in current repo metadata.
+- `package.json` on `main` already declares Node `>=22`.
+- The conflicting claim is on an external docs page, and the issue's own install instructions also drift from the repo package name.
+- That makes this more like docs/distribution drift than an exceptional repo-owned micro-bounty.
 
 ## Evidence checked this turn
 
-- Reused the fresh snapshot `2026-04-17T09:15:44Z`.
-- Issue `anthropics/claude-code#49830` is open and clearly user-visible.
-- Reporter verified another trigger works, which narrows the symptom but not the local patch surface.
-- Reporter explicitly suspects missing `release` event subscription in the Claude GitHub App.
-- No open PR collision was found, but ownership ambiguity already kills the candidate.
+- Fresh snapshot `2026-04-17T09:40:50Z` completed with one failed search lane.
+- Issue `cline/kanban#357` is open and current.
+- External getting-started page still says `Node.js 18 or higher` and `npm i -g cline`.
+- Current `main` `package.json` says package name `kanban` and engines `>=22`.
+- No open PR collision was found on the obvious issue terms.
 
 ## Next stance
 
-Prefer bugs whose failure and fix both live in public repo code. Reject trigger-delivery issues when the probable owner is GitHub App configuration or service-side infrastructure.
+Prefer candidates where the bug and the fix both live in public repo code. Reject docs-floor mismatches when repo metadata already states the correct requirement and the remaining patch is mostly external docs or packaging-message cleanup.

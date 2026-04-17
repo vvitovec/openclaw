@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-A newer snapshot exists now, but it still has not produced a real target. The new top focus-aligned candidate `anthropics/claude-code#49830` also died under direct review because the likely fault lives in GitHub App event subscriptions or service-side routine plumbing, not in one obvious repo-local micro patch.
+The newest snapshot still has not produced a real target. Its top hit `cline/kanban#357` died under direct review because the issue is mostly docs/distribution drift: public repo code already declares `engines.node >=22`, while the report points at an external docs page claiming Node 18+ and install instructions that say `npm i -g cline` rather than the repo's published package `kanban`.
 
 ## Last reviewed candidate
 
@@ -76,12 +76,14 @@ Likely supporting evidence lines:
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
 - `qutebrowser/qutebrowser#8920` looked strong on user impact, but public evidence points toward upstream QtWebEngine or environment-specific rendering breakage, and the issue remains in triage rather than at one obvious local fix surface.
 - `anthropics/claude-code#49830` is focus-aligned and user-visible, but the issue itself points to GitHub App subscription or server-side routine-trigger wiring. That is platform/integration work, not a clean repo-local one-file fix.
+- `cline/kanban#357` is real and current, but public repo code already advertises Node 22 via `package.json` engines. What remains is external docs and packaging-message drift, not a clearly high-value repo-local micro patch.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
 - Snapshot `2026-04-17T09:00:14Z` failed its first real reviewer pass because the top non-dashboard candidate was upstream-looking triage work, not a micro repo fix.
-- Snapshot `2026-04-17T09:15:44Z` also failed its first real reviewer pass because the top focus-aligned candidate appears to depend on GitHub App subscription or service wiring outside a narrow repo-local patch.
-- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems instead of platform/integration failures with hidden backend ownership.
+- Snapshot `2026-04-17T09:15:44Z` failed its first real reviewer pass because the top focus-aligned candidate appears to depend on GitHub App subscription or service wiring outside a narrow repo-local patch.
+- Snapshot `2026-04-17T09:40:50Z` also failed its first real reviewer pass because the top hit was mostly docs/distribution drift rather than a clearly exceptional repo-code fix.
+- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems instead of platform/integration failures or docs-surface mismatches.
 
 ## Search gap now fixed
 

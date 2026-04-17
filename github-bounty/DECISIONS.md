@@ -90,6 +90,18 @@
     - duplicate-bot suggested issue `#48845`, which at minimum signals nearby trigger-routing complexity in the same product area
     - no open PR collision was found, but the repo-local fix surface is still unclear
   - Exact rejection reason: real product bug, wrong bounty shape. Likely GitHub App or backend event-plumbing work, not an obvious one-file repo patch.
+
+- cline/kanban #357
+  - URL: https://github.com/cline/kanban/issues/357
+  - Finder: fresh snapshot ranked this highest because the report is current, the failure is user-visible, the repo is active, and on the surface the fix looked micro.
+  - Reviewer: reject before implementation. The issue is real, but the strongest public evidence points to docs/distribution drift rather than an exceptional repo-code patch. Current `main` already declares `"engines": { "node": ">=22" }` in `package.json`, while the failing claim lives on the external docs page and the issue's install instructions use `npm i -g cline` even though the repo package is `kanban`.
+  - Public evidence:
+    - external getting-started page says `Node.js 18 or higher`
+    - same page says `npm i -g cline`
+    - current `main` `package.json` says `"name": "kanban"`
+    - current `main` `package.json` says `"engines": { "node": ">=22" }`
+    - no open PR collision was found, but the most obvious fix is still docs-surface correction rather than a high-value code change
+  - Exact rejection reason: real mismatch, weak bounty. Public repo already encodes the real runtime floor, so what remains is docs/package-message drift, which is too cosmetic and too unclear in ownership to clear the current bar.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

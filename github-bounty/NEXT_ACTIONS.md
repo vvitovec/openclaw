@@ -75,5 +75,9 @@
    - reject issues whose likely root cause depends on GitHub App subscriptions, webhook/event delivery, or server-side trigger plumbing not visible in public repo code
    - reject bugs where the user-facing symptom is in the client surface but the probable fix owner is platform infrastructure
    - reject unless public code quickly narrows the issue to one local file under repo control
-16. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-17. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+16. Add a docs-surface / distribution-drift gate before implementation:
+   - reject when public repo code already encodes the correct behavior or requirement and the reported mismatch mainly lives in external docs, package naming, or install messaging
+   - reject when the likely patch is just version-floor wording unless the repo-owned docs change is clearly the canonical user entry point and the value is unusually high
+   - reject when issue instructions and current repo packaging already disagree in ways that make fix ownership ambiguous
+17. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+18. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
