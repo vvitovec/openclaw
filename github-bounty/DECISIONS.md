@@ -171,6 +171,7 @@
 - Snapshot `2026-04-17T05:41:23Z`
   - Finder: this run surfaced fresh-looking shortlist items in AI-adjacent repos.
   - Reviewer: defer the run itself before candidate review because the search layer is degraded. Error count is 8 and multiple curl search lanes failed with HTTP 504 (`micro-default`, `micro-fallback`, `locale-output`, `typo-fix`), so shortlist coverage is incomplete and biased.
+  - Follow-up review at `2026-04-17T08:00:34+02:00`: snapshot was still fresh enough that no rerun was required by policy, but it remained degraded enough that no new candidate could be responsibly promoted from it.
   - Exact defer reason: infrastructure-degraded scan via repeated 504 search failures. Freshness is not enough when several search slices never returned.
 
 ## Scan health rules in force

@@ -10,8 +10,9 @@
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
-3. Expand search again, but only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
-4. Before any implementation or PR creation, run a PR-collision gate:
+3. As soon as the snapshot ages past 45 minutes, rerun `workspace/scripts/github-bounty-research.sh` and require a non-degraded result before promoting any new candidate.
+4. Expand search again only after that refresh, and only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
+5. Before any implementation or PR creation, run a PR-collision gate:
    - search for open PRs referencing the issue number
    - search for open PRs with the same fix phrase or target file path
    - reject the candidate if an existing PR already owns the surface

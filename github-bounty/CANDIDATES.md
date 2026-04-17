@@ -63,6 +63,12 @@ Likely supporting evidence lines:
 - `reactConfig` is reused in multiple app/package ESLint configs
 - upstream plugin source builds `flatConfigs.recommended` from `flat-config-base.js` plus plugin registration and rules
 
+## Current search gap
+
+- No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
+- The most valuable next gap is a healthy focus-biased scan with complete search coverage, because the freshest available snapshot still had repeated 504 failures across multiple search lanes.
+- Until a non-degraded scan lands, do not promote new shortlist items from the current snapshot alone.
+
 ## Search gap now fixed
 
 - Snapshot scorer can still overrate broad regressions in active AI repos even when the fix surface is obviously not micro.
