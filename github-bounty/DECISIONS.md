@@ -125,6 +125,17 @@
     - direct `gh pr list` also surfaced open PR `#7427` with the same `hermes pairing list` null-formatting fix
     - issue comment says `#7414` already includes the stronger version with a regression test
   - Exact rejection reason: excellent bug shape, zero leverage. The exact fix surface is already crowded by multiple open PRs, so publishing another one would be wasteful collision.
+
+- anthropics/claude-code #49865
+  - URL: https://github.com/anthropics/claude-code/issues/49865
+  - Finder: fresh snapshot ranked this highest because the report is current, the stack trace is explicit, the user impact is real, and the topic alignment is strong.
+  - Reviewer: reject before implementation. The stack trace looks narrow, but the issue body itself broadens the diagnosis surface. The likely failure path spans teammate-to-leader IPC, permission-prompt rendering, and possibly tmux-specific pane routing. On top of that, GitHub Actions already flagged likely duplicates and says the issue will auto-close unless contested.
+  - Public evidence:
+    - duplicate-bot comment points to issues `#49812`, `#49381`, and `#49763`
+    - issue explicitly says "This may be tmux-specific"
+    - issue's own root-cause guess depends on serialized `toolUseContext` losing methods across a team IPC boundary
+    - no open PR collision was found, but duplicate pressure plus multi-layer ambiguity already kills it
+  - Exact rejection reason: real crash, bad bounty. Duplicate-tainted, diagnosis-heavy team/IPC/tmux bug with no clear one-file patch thesis.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

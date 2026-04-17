@@ -87,5 +87,9 @@
    - reject immediately when the issue thread already enumerates open PRs for the same exact fix
    - reject when PR search reveals multiple parallel patches on the same one-line surface, even if none is merged yet
    - treat “good bug, many active PRs” as exhausted bounty surface, not as competition to join
-19. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-20. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+19. Add a duplicate-taint / team-routing gate before implementation:
+   - reject when duplicate automation already points to older root issues in the same area unless public evidence cleanly separates the new report
+   - reject team/leader/sub-agent permission bugs when the issue body itself widens the fault surface across IPC, rendering, tmux panes, or extension/remote-control transport layers
+   - reject unless public code or maintainer comments quickly narrow the failure to one local module under repo control
+20. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+21. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
