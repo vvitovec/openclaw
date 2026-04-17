@@ -2,7 +2,7 @@
 
 ## Winners
 
-The winner mix still looks broad on paper, but it is not broad enough in operational terms.
+The winner mix still looks broad on paper, but it is not broad enough in operational publish-next terms.
 
 Pinterest winners currently span:
 - `product_hero`: 2
@@ -25,14 +25,15 @@ The strongest current winners are still:
 
 My judgment:
 - TikTok winners are diverse enough for this batch.
-- Pinterest winners are still not diverse enough in practical publish-next terms, because there are zero ready items, three rate-limited items, three unpublished-target blockers, and the main active fallback path is still blocked by quality review.
-- Pinterest diversity therefore still looks better in the abstract winner spread than in the actual usable queue.
+- Pinterest winners are still not diverse enough in practical terms, because there are zero ready items, three rate-limited items, three unpublished-target blockers, and the main active fallback path is still blocked by quality review.
+- So Pinterest diversity still looks better in the abstract winner spread than in the real usable queue.
 
 ## Weak Spots
 
 - Candidate selection is still too narrow around `product_hero` logic, especially when paired with `question_hook` and `existing_product_asset`.
 - `bb-krem-lehke-sjednoceni` is still a weak active Pinterest winner. It remains blocked by quality review, and it still depends on a product-hero structure that is already overrepresented.
-- There is now a state-integrity problem: `bb-krem-lehke-sjednoceni` shows `render_ready: true` while still carrying `blocked_quality_review` and `quality_gate: needs_revision`. That directly conflicts with the workflow readiness contract and makes winner quality harder to trust.
+- There is still a readiness-contract conflict in the queue state: `bb-krem-lehke-sjednoceni` shows `render_ready: true` while also carrying `blocked_quality_review` and `quality_gate: needs_revision`. That makes the operational winner state less trustworthy.
+- The new review-cache metadata is useful, but it does not fix the core issue that Pinterest publishability is still narrower than the format counts suggest.
 - `education_card` winners still inflate Pinterest diversity on paper, but blocked unpublished targets mean they do not improve near-term output.
 - The planner recommendation to prefer `product_hero_lane` next is still the wrong bias. Recent fingerprints already show enough hero-product coverage, while comparison and contextual lanes would improve real channel variety more.
 - TikTok selection is healthier, but it should still avoid sliding back into more `voiceover_product_explainer` choices just because they are easy to ship.
@@ -55,7 +56,7 @@ Priority order for promotion:
    - Prefer `ugc_like_story`, `voiceover_story`, or `voiceover_comparison` for the next meaningful TikTok lift.
 
 Selection upgrades that would improve the mix:
-- Penalize Pinterest candidates that depend on `existing_product_asset` when the active asset is already in a quality-review conflict.
+- Penalize Pinterest candidates that depend on `existing_product_asset` when the active asset is still in a quality-review conflict.
 - Penalize repeated `product_hero + question_hook` combinations after recent coverage.
 - Discount blocked `education_card` winners when judging current winner diversity.
 - Reward publishable diversity more than nominal queue diversity.
