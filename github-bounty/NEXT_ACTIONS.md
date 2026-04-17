@@ -54,5 +54,9 @@
    - never send candidate, blocker, or periodic summary messages from the automated loop
    - only send a message after a PR URL exists
    - the PR message must say what changed, why it matters, and why the patch is high value
-10. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-11. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+10. Add an automation-noise gate before implementation:
+   - reject dependency dashboards, release approval tickets, stale-bot housekeeping, and other repo-ops workflow artifacts immediately
+   - reject bot-authored issues whose body is only checkbox/control-plane maintenance rather than a user bug report
+   - treat renovate/mend/release-management dashboards as scoring failures, not near-miss candidates
+11. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+12. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

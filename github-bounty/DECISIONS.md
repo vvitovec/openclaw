@@ -28,7 +28,18 @@
   - Final-validator-equivalent conclusion: REJECT. Too much uncertainty relative to the value.
   - Exact rejection reason: candidate is micro enough, but not clearly high-value enough and not clearly merge-safe enough to justify implementation under the current bar.
 
-- Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, or too close to feature work.
+- Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, too close to feature work, or are pure automation noise.
+
+- Forsakringskassan/designsystem #3
+  - URL: https://github.com/Forsakringskassan/designsystem/issues/3
+  - Finder: refreshed snapshot incorrectly ranked this first despite zero focus alignment and a suspiciously generic title.
+  - Reviewer: reject instantly. The issue is authored by `app/renovate`, titled `Dependency Dashboard`, labeled `renovate`, and its body is only a bot-maintained list of dependency update checkboxes and PR links.
+  - Public evidence:
+    - issue title is exactly `Dependency Dashboard`
+    - author is bot account `app/renovate`
+    - label is `renovate`
+    - body contains dependency update queue controls, rebase checkboxes, and open renovate PR references
+  - Exact rejection reason: repository-maintenance automation noise, not a bug report and not bounty material.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

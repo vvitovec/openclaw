@@ -4,6 +4,8 @@
 
 No implementation-worthy candidate is active right now.
 
+Latest refresh also failed to produce a real target. The scorer promoted `Forsakringskassan/designsystem#3`, but direct review showed it is just a Renovate dependency dashboard issue, not a bug fix candidate.
+
 ## Last reviewed candidate
 
 - Repo / issue: t3-oss/create-t3-turbo #1232
@@ -65,7 +67,8 @@ Likely supporting evidence lines:
 
 ## Current search gap
 
-- The newest `gh-auth` refresh again produced a plausible top candidate, but it still died under reviewer pressure.
+- The newest `gh-auth` refresh again produced a nominal top candidate, but it died immediately under direct review.
+- `Forsakringskassan/designsystem#3` is only a Renovate dependency dashboard issue maintained by `app/renovate`, so it is workflow noise rather than a micro-bounty patch target.
 - `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
 - `github/copilot-cli#2790` remains dead because the actual fault line is still diagnosis-heavy.
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
