@@ -12,8 +12,8 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T23:20:48Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `google-gemini/gemini-cli#25216`, failed because it is duplicate-tainted Windows virtual-drive edge behavior under noisy `workstream-rollup` labeling, without one clearly anchored micro patch.
-2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
+4. Snapshot `2026-04-17T23:44:07Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `coder/mux#3182`, failed because it is a LiteLLM + Bedrock integration report that widens across proxy behavior, tool-call sequencing, and fallback handling without one clearly anchored micro patch.
+5. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
@@ -114,7 +114,11 @@
    - reject when a bug only reproduces behind a proxy or custom base URL and disappears under `/debug` or another alternate execution path
    - reject when the issue's own theory depends on env propagation differences, wrapped provider behavior, or hidden request routing rather than one visible local file
    - reject unless public code or maintainer comments quickly narrow the failure to a single repo-owned module with no proxy-specific ambiguity
-22. Add a shared-surface gate before implementation:
+22. Add a multi-error integration gate before implementation:
+   - reject when one issue report mixes different failure modes, such as stream-part mismatches plus tool-call count mismatches, without proving one shared local root cause
+   - reject when the report is mostly setup/configuration narrative for a proxy stack like LiteLLM + Bedrock rather than a narrowed repo defect
+   - reject unless direct code search quickly collapses the blame surface to one file and one tiny behavior change
+23. Add a shared-surface gate before implementation:
    - reject when the issue's own fix sketch says the logic should be moved into shared core handling for multiple commands or runtimes
    - reject when public code shows the current behavior already spans parser plus loader/resolver surfaces, even if the symptom sounds like one missing validate check
    - reject parser/resolver/LSP reuse work unless the diff is still obviously one-file and verification remains tiny

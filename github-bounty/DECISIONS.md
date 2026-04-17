@@ -43,6 +43,17 @@
   - Final-validator-equivalent conclusion: REJECT. Too much uncertainty relative to the value.
   - Exact rejection reason: candidate is micro enough, but not clearly high-value enough and not clearly merge-safe enough to justify implementation under the current bar.
 
+- Snapshot `2026-04-17T23:44:07Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `coder/mux#3182` looks focus-adjacent on title alone, but the public issue is an integration report across LiteLLM, Bedrock, tool-call sequencing, and fallback behavior. Current public repo search exposes multiple plausible message-transform and fallback surfaces rather than one obvious tiny fix file.
+  - Public evidence:
+    - issue title is only `LiteLLM + Bedrock issue`, which is already a weak patch-shape signal
+    - issue body is a setup/support-style report with two alternative LiteLLM configs, intermittent behavior, and two different error modes
+    - reporter errors include both missing streamed text-part state and Bedrock `toolResult` / `toolUse` count mismatch, which points to more than one plausible failing layer
+    - direct repo search found multiple candidate paths under message transform and fallback handling instead of one clearly anchored local defect
+    - open PR search found no hard collision for `#3182`, `LiteLLM`, or `Bedrock`, but ambiguity alone is enough to reject
+  - Exact rejection reason: real user pain, wrong bounty shape. Proxy/integration ambiguity plus multiple plausible repo surfaces make this unfit for a defensible micro patch.
+
 - Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, too close to feature work, or are pure automation noise.
 
 - Forsakringskassan/designsystem #3

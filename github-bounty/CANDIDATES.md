@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `google-gemini/gemini-cli#25216` died under reviewer because it is duplicate-tainted Windows edge behavior with weak micro-patch confidence. The report is about an `EISDIR` crash on virtual drive `A:\`, already picked up a duplicate-bot pointer to `#21975`, and sits under `workstream-rollup` labeling in a repo that is currently surfacing a lot of noisy Gemini CLI shortlist items. That makes the weaker tails a bad bet for this snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `coder/mux#3182` died under reviewer because it is an integration report, not a clean repo-owned micro bug. The issue mixes LiteLLM proxying, Bedrock behavior, tool-call / tool-result sequencing, and model fallback behavior in one symptom report. Direct code search found many fallback and message-transform surfaces, but no single obvious local patch anchor that a final validator could defend as exceptional. That makes the weaker tails a bad bet for this snapshot too.
 
 ## Last reviewed candidate
 
-- Repo / issue: google-gemini/gemini-cli #25216
-- URL: https://github.com/google-gemini/gemini-cli/issues/25216
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T23:20:48Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: coder/mux #3182
+- URL: https://github.com/coder/mux/issues/3182
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T23:44:07Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is user-visible, but it is a Windows virtual-drive edge case with only a bundled-stack trace and a user-suggested local try/catch workaround, not one clearly anchored repo-local micro fix
-  - duplicate automation already points to older issue `#21975`, which is enough to taint freshness before implementation
-  - labels include `workstream-rollup`, which is recurring scorer noise in this repo and weakens confidence that this is clean standalone bounty surface
-  - direct PR search command failed on shell quoting, but collision certainty was not needed because duplicate pressure, edge-case scope, and patch-anchoring ambiguity already kill it
+  - the issue is user-visible, but the failure surface spans LiteLLM proxying, AWS Bedrock behavior, tool-call sequencing, and fallback behavior instead of one clear repo-local defect
+  - the issue body is a setup/support-style integration report with no narrowed patch thesis, no maintainer confirmation, and no public evidence that one tiny change would actually fix it
+  - direct repo search surfaced multiple plausible message-transform and fallback paths, which makes diagnosis ambiguity too high for the current micro-bounty bar
+  - open PR search found only unrelated LiteLLM/auth work, so there was no hard collision, but ambiguity alone is enough to reject
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
