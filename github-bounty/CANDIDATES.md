@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Latest refresh also failed to produce a real target. The scorer promoted `Forsakringskassan/designsystem#3`, but direct review showed it is just a Renovate dependency dashboard issue, not a bug fix candidate.
+Latest refresh also failed to produce a real target. The scorer again promoted `Forsakringskassan/designsystem#3`, which remains pure Renovate dashboard noise. The next actually plausible candidate, `openchoreo/openchoreo#3217`, also died in reviewer because the issue itself points to a multi-surface OAuth metadata and 401-header fix rather than a truly micro patch.
 
 ## Last reviewed candidate
 
@@ -71,6 +71,7 @@ Likely supporting evidence lines:
 - `Forsakringskassan/designsystem#3` is only a Renovate dependency dashboard issue maintained by `app/renovate`, so it is workflow noise rather than a micro-bounty patch target.
 - `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
 - `github/copilot-cli#2790` remains dead because the actual fault line is still diagnosis-heavy.
+- `openchoreo/openchoreo#3217` looked better than the scorer's top hit and current public code confirms both protected-resource metadata handlers return `scopes_supported: []`, but the issue still requires coordinated behavior across control-plane metadata, observer metadata, and MCP auth challenge handling. That is too many moving parts for the current micro-bounty bar.
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.

@@ -40,6 +40,19 @@
     - label is `renovate`
     - body contains dependency update queue controls, rebase checkboxes, and open renovate PR references
   - Exact rejection reason: repository-maintenance automation noise, not a bug report and not bounty material.
+
+- openchoreo/openchoreo #3217
+  - URL: https://github.com/openchoreo/openchoreo/issues/3217
+  - Finder: after discarding the bogus Renovate dashboard top hit, this was the strongest remaining shortlist item because it matches current MCP/OAuth focus, the issue is fresh, repo ownership is clear, and public code confirms one core complaint: both protected-resource metadata handlers currently emit `scopes_supported: []`.
+  - Reviewer: reject before implementation. The issue body itself frames the problem as a combination of missing `WWW-Authenticate` scope hints, empty protected-resource metadata on control-plane and observer surfaces, and Cognito/OpenID discovery fallback behavior in the client. That is a real bug, but not a clearly micro repo fix.
+  - Public evidence:
+    - issue says the failing behavior is a combination of three scope-selection gaps, not one isolated line
+    - contributor comment offers a config-level client workaround and suggests the long-term solution should make `scopes_supported` configurable
+    - current `main` in `internal/openchoreo-api/api/handlers/oauth_metadata.go` returns `ScopesSupported: []string{}`
+    - current `main` in `internal/server/oauth/metadata.go` also returns `ScopesSupported: []string{}`
+    - issue also calls for setting `scope=` on the 401 `WWW-Authenticate` path for `/mcp`, which is a separate behavior surface from the metadata handlers
+    - no open PR directly claiming `#3217`, `invalid_scope`, or the exact fix phrase was found before rate limiting kicked in, but ambiguity alone is enough to reject
+  - Exact rejection reason: good bug, wrong bounty shape. The smallest defensible fix still appears to span multiple files and protocol surfaces, with configuration/behavior ambiguity the final validator would kill.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

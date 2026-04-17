@@ -58,5 +58,9 @@
    - reject dependency dashboards, release approval tickets, stale-bot housekeeping, and other repo-ops workflow artifacts immediately
    - reject bot-authored issues whose body is only checkbox/control-plane maintenance rather than a user bug report
    - treat renovate/mend/release-management dashboards as scoring failures, not near-miss candidates
-11. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-12. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+11. Add a protocol-surface gate before implementation:
+   - reject issues whose own fix sketch spans metadata endpoints, auth headers, and client negotiation behavior
+   - reject protocol bugs that look small only because each individual change is small while the total correctness surface is not
+   - reject when the issue body says the bug is a combination of multiple scope-selection or fallback layers
+12. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+13. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
