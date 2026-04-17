@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `Azure/azure-sdk-for-net#58295` died under reviewer because current public code shows the double-slash scope shape comes from shared storage audience/resource handling, not one isolated blob typo. That makes the candidate broader and lower-value than it first looked, so the weaker tails are not worth mining from this snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#50020` died under reviewer because the issue is already duplicate-pressured toward older keybinding regressions and public code does not quickly narrow it to one obvious repo-local fix file. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: Azure/azure-sdk-for-net #58295
-- URL: https://github.com/Azure/azure-sdk-for-net/issues/58295
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T15:45:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: anthropics/claude-code #50020
+- URL: https://github.com/anthropics/claude-code/issues/50020
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T16:23:05Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - issue is crisp, but the reporter explicitly calls it a relatively minor bug that mainly affects a custom token-caching layer
-  - current public code already shows multiple storage audience constants ending in `https://storage.azure.com/`, while shared storage auth code also appends `/.default`
-  - that means the apparent typo is really a broader shared audience/scope-normalization behavior, not one obviously isolated blob-local typo
-  - the repo is huge, the issue is labeled `question`, and no maintainer has yet confirmed that changing the slash form is the intended fix rather than a semantic no-op or broader compatibility decision
+  - issue has a clean repro, but GitHub Actions immediately flagged likely duplicate `#48023`, and that older issue is itself labeled `duplicate` after being linked to even earlier keybinding problems
+  - the symptom class is regression-shaped, but public evidence still points broadly at TUI key handling / context dispatch rather than one clearly isolated local bug surface
+  - quick public-code skim only surfaced changelog history for repeated keybinding fixes and regressions, not one obvious implementation file or one-line patch point
+  - in a very large active repo, repeated regressions plus duplicate pressure and no clear patch anchor is enough to kill it before coding
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

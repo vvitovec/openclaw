@@ -212,6 +212,11 @@
   - Reviewer: reject before implementation. `Azure/azure-sdk-for-net#58295` looks like a tiny typo on first pass, but current public code shows multiple storage audience constants ending with `https://storage.azure.com/` while shared storage auth code also appends `/.default`. That widens the issue from an obvious blob-local typo into shared scope-normalization behavior across storage packages. The reporter also describes it as relatively minor, the issue is labeled `question`, and no maintainer has confirmed that changing the slash form is the intended fix.
   - Exact defer reason: fresh snapshot, but the strongest candidate failed on value, scope clarity, and solution ambiguity before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T16:23:05Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was degraded by a GitHub secondary rate limit during execution and still lost one `off-by-one` search lane.
+  - Reviewer: reject before implementation. `anthropics/claude-code#50020` has a crisp repro, but it immediately picked up duplicate pressure toward `#48023`, and that older issue is itself already labeled `duplicate` after being tied to even earlier keybinding regressions. Public code skim only surfaced changelog history for repeated keybinding fixes/regressions, not one obvious repo-local implementation file or micro patch point.
+  - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on duplicate taint, repo-surface ambiguity, and missing clear patch anchor before implementation, so the snapshot is exhausted without implementation.
+
 - MervinPraison/PraisonAI #1445
   - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
   - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.
