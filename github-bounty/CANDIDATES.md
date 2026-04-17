@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh focus-aligned shortlist, but its top hit `anthropics/claude-code#49987` died under reviewer because it is duplicate-tainted desktop-app behavior with no clear patch anchor in public repo code. The issue is against blank-window behavior after laptop sleep/wake inside the Claude desktop app on Windows, while duplicate automation already points to older nearby issues and the public repository does not expose an obvious desktop wake/reconnect implementation surface to defend a micro patch. That makes the weaker tails a bad bet for this snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `github/copilot-cli#2812` died under reviewer because the public repo does not appear to own the failing code path. The issue is a macOS arm64 native binary crash in `@github/copilot-darwin-arm64`, while current public `github/copilot-cli` looks mostly like install/docs/workflow surface and does not expose the native runtime implementation needed for a defensible micro patch. That makes the weaker tails a bad bet for this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #49987
-- URL: https://github.com/anthropics/claude-code/issues/49987
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T21:20:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: github/copilot-cli #2812
+- URL: https://github.com/github/copilot-cli/issues/2812
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T22:00:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is user-visible and focus-aligned, but it targets Windows desktop app sleep/wake behavior rather than one clearly exposed repo-local file
-  - duplicate automation already points to older issues `#23637`, `#21803`, and `#49551`, which makes this surface duplicate-tainted before any coding
-  - the reporter's own fix sketch is still inference about WebSocket reconnect and rendered-state clearing, not repo-anchored evidence tied to one visible local module
-  - direct PR search found no exact patch PR, but missing collision is not enough when repo ownership and patch anchoring are still weak
+  - the issue is clear and user-visible, but the actual failure is a SIGSEGV inside the shipped native package `@github/copilot-darwin-arm64`, not an obvious script-level bug in the visible repo
+  - current public repo clone surfaced mostly `install.sh`, docs, and issue/workflow automation, with no exposed native binary source or wrapper implementation file to patch and verify
+  - the reporter's suggested fallback/error-path change is plausible, but repo ownership is still fuzzy because the crashing artifact itself is outside the visible code surface
+  - direct PR search found no exact collision, but missing collision is irrelevant when ownership and patch anchoring already fail
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

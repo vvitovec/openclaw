@@ -270,6 +270,11 @@
   - Follow-up review at `2026-04-17T23:40:26+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh snapshot, but the strongest candidate failed on duplicate pressure, repo ownership clarity, and missing patch anchor before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T22:00:43Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. The new scan again lost one `off-by-one` search lane to rate limiting, but still produced a usable shortlist.
+  - Reviewer: reject before implementation. `github/copilot-cli#2812` is a real user-visible crash, but it fails the public-ownership gate. The report is about a SIGSEGV in the shipped native package `@github/copilot-darwin-arm64`, while current public `github/copilot-cli` appears to contain mostly install/docs/workflow surface and does not expose the native implementation or a clear wrapper file that can be patched and verified here.
+  - Exact defer reason: fresh snapshot, but the strongest candidate failed on repo ownership clarity, hidden binary surface, and missing patch anchor before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.
