@@ -261,6 +261,7 @@
 - Snapshot `2026-04-17T20:43:54Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. This scan was healthier than the prior degraded run, with only one failed `off-by-one` search lane.
   - Reviewer: reject before implementation. `godotengine/godot#118684` is a real regression, but it is already owned by an open PR on the exact fix surface. A member comment on the issue explicitly says the relevant error locations were fixed by `#118695`, and direct PR search confirms open PR `godotengine/godot#118695` titled `Fix GLES3 scene shader int literal type errors for WebGL`.
+  - Follow-up review at `2026-04-17T23:00:28+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh snapshot, but the strongest candidate failed immediately on hard PR collision, so the snapshot is exhausted without implementation.
 
 - Snapshot `2026-04-17T17:15:45Z`
