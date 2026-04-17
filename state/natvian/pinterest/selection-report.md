@@ -33,7 +33,7 @@ Current judgment:
 
 - Candidate selection is still too narrow around `product_hero` choices, especially when combined with `question_hook` and `existing_product_asset`.
 - `bb-krem-lehke-sjednoceni` remains the main weak point. It is still the active Pinterest fallback even though it is blocked by quality review and has no publish-safe asset ready.
-- The current selector is still choosing the weakest practical Pinterest path: `bb-krem-lehke-sjednoceni` at `78.0`, even while stronger lane proof already exists from published comparison and contextual winners.
+- The current selector is still choosing the weakest practical Pinterest path, `bb-krem-lehke-sjednoceni` at `78.0`, even while stronger lane proof already exists from published comparison and contextual winners.
 - The active BB cream asset is still known-bad for near-term publishing, with `render_ready: false` and `quality_gate: needs_revision`, so repeated preference here is even less justified.
 - Pinterest format diversity is overstated by `education_card` candidates that remain blocked behind unpublished targets.
 - The current selector bias still favors safe hero-product continuity over stronger comparison, routine, and contextual winners.
