@@ -66,7 +66,8 @@ Likely supporting evidence lines:
 ## Current search gap
 
 - The newest `gh-auth` refresh again produced a plausible top candidate, but it still died under reviewer pressure.
-- `github/copilot-cli#2790` is fresh and high-signal, but the public evidence still leaves the actual fault line ambiguous: transport misclassification, bad negotiation, fallback logic, or session/bootstrap behavior. That is too much uncertainty for a micro-bounty.
+- `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
+- `github/copilot-cli#2790` remains dead because the actual fault line is still diagnosis-heavy.
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.

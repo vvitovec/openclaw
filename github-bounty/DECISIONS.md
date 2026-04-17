@@ -31,6 +31,17 @@
 - Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, or too close to feature work.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
+- MervinPraison/PraisonAI #1445
+  - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
+  - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.
+  - Reviewer: reject before implementation due to active soft claim. A contributor-side `praisonai-triage-agent` comment already says "I'll fix the bug", lists a detailed todo sequence through code change, tests, commit, push, and PR creation, and reports concrete analysis from the target file. Even though no open PR exists yet, the surface is already being actively worked.
+  - Public evidence:
+    - issue body identifies exact failing line in `praisonaiagents/session/store.py`
+    - issue proposes a one-line fix and names sibling methods to audit
+    - contributor comment includes an in-progress checklist and says "Working on the fix now..."
+    - no open PR directly claiming `#1445` was found, but the soft-claim signal is already strong enough to kill leverage
+  - Exact rejection reason: excellent micro fix, bad ownership economics. Active soft claim from the repo's own contributor/triage flow means low leverage and high collision risk.
+
 - github/copilot-cli #2790
   - URL: https://github.com/github/copilot-cli/issues/2790
   - Finder: latest refreshed shortlist surfaced this as the strongest candidate because it is squarely inside the current AI/MCP focus, the report is very fresh, the reproduction is concrete, the user provides protocol-level evidence, and the apparent fix size initially looked small.

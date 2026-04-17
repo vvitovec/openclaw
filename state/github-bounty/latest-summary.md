@@ -1,28 +1,28 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T09:00:25+02:00
-- Input snapshot used: `2026-04-17T07:00:43Z`
+- Reviewed at: 2026-04-17T09:20:28+02:00
+- Input snapshot used: `2026-04-17T07:20:47Z`
 - Snapshot freshness at review: refreshed this turn
 - Snapshot health at review: usable but imperfect, one gh search lane failed (`off-by-one`) after secondary rate limiting
-- Finder choice: `github/copilot-cli#2790`
+- Finder choice: `MervinPraison/PraisonAI#1445`
 - Reviewer verdict: reject before implementation
 - Final outcome: no PR created
 
-## Why `#2790` was rejected
+## Why `#1445` was rejected
 
-- The symptom is crisp and the reproduction is good.
-- But the actual failing layer is still too ambiguous for a micro-bounty patch bet.
-- Public evidence supports several possible causes: transport misclassification, bad fallback choice, HTTP negotiation, or streamable-HTTP/session handling.
-- That is diagnosis-heavy bug work, not a clean one-file micro fix from current public evidence.
+- This was a genuinely strong micro candidate on technical merits.
+- The exact failing line was identified, the one-line fix was plausible, and the user impact was clear.
+- But the issue already has an active contributor/triage-agent work comment with an in-progress checklist through commit and PR creation.
+- That makes the leverage poor and the collision risk too high.
 
 ## Evidence checked this turn
 
 - Ran refreshed research scan via `scripts/github-bounty-research.sh`.
 - Scan completed with one gh search lane failure and produced a new snapshot.
-- Issue `github/copilot-cli#2790` is open and has no open PR directly claiming it.
-- Related issue `#1360` exists for streamable-HTTP/session behavior in the same repo family.
-- Public code search did not quickly reveal one obvious local fix surface.
+- Issue `MervinPraison/PraisonAI#1445` is open.
+- No open PR directly claiming `#1445` was found.
+- A contributor-side triage/work comment explicitly says they are fixing it now and lists the implementation steps.
 
 ## Next stance
 
-Prefer candidates whose public evidence narrows quickly to one obvious fix layer. Reject bugs that still require significant diagnosis before a defensible micro patch can even be scoped.
+Prefer issues that are both technically micro and socially unclaimed. Reject even excellent tiny fixes when active contributor work is already underway.

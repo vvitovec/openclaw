@@ -21,11 +21,15 @@
    - reject if issue comments reveal multiple materially different fix paths
    - reject if maintainers are still discussing whether the right answer is code change versus configuration or metadata
    - reject if the best defense is "the UI bug is obvious, so the fix must be small"
-8. Add an already-fixed gate before implementation:
+8. Add a soft-claim gate before implementation:
+   - reject if a maintainer, contributor, or repo automation agent explicitly says they are fixing it now
+   - reject if the issue already has an in-progress todo list that reaches commit/PR creation, even before an actual PR exists
+   - treat active contributor-agent work comments as low-leverage collision signals, not as free space
+9. Add an already-fixed gate before implementation:
    - inspect current `main` for the complained-about code path
    - search merged PRs for the exact warning, error string, or root-cause phrasing
    - reject issues that are more likely unreleased-build lag or stale reporter state than fresh patch opportunities
-6. Before any implementation or PR creation, run a PR-collision gate:
+10. Before any implementation or PR creation, run a PR-collision gate:
    - search for open PRs referencing the issue number
    - search for open PRs with the same fix phrase or target file path
    - reject the candidate if an existing PR already owns the surface
