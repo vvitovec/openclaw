@@ -1,29 +1,28 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T11:02:05+02:00
-- Input snapshot used: `2026-04-17T09:00:14Z`
+- Reviewed at: 2026-04-17T11:21:30+02:00
+- Input snapshot used: `2026-04-17T09:15:44Z`
 - Snapshot freshness at review: refreshed this turn
-- Snapshot health at review: clean on paper, no reported search errors
-- Finder choice: `qutebrowser/qutebrowser#8920`
+- Snapshot health at review: usable but imperfect, one gh search lane failed (`off-by-one`)
+- Finder choice: `anthropics/claude-code#49830`
 - Reviewer verdict: reject before implementation
 - Final outcome: no PR created
 
-## Why `#8920` was rejected
+## Why `#49830` was rejected
 
-- The bug is severe and real enough to matter.
-- But repo ownership is fuzzy and the issue is still in diagnosis.
-- The maintainer explicitly says it is probably not a qutebrowser issue.
-- Labels still say `status: can't reproduce` and `status: needs triage`.
-- The thread is gathering platform and environment evidence across QtWebEngine, Wayland/X11, and distro packaging, not converging on a tiny repo-local patch.
+- The bug is real enough and strongly aligned with current focus.
+- But the likely fix surface is not clearly local to the public repo.
+- The issue itself points toward GitHub App event subscriptions or hidden routine-trigger backend plumbing.
+- That makes it a platform/integration bug, not a clean micro-bounty candidate.
 
 ## Evidence checked this turn
 
-- Reused the newly generated snapshot.
-- Issue `qutebrowser/qutebrowser#8920` is open and user-visible.
-- Maintainer comment says the problem is likely somewhere else.
-- Labels include `component: QtWebEngine`, `status: can't reproduce`, and `status: needs triage`.
-- No open PR collision was found, but the ownership and diagnosis ambiguity already kill it.
+- Reused the fresh snapshot `2026-04-17T09:15:44Z`.
+- Issue `anthropics/claude-code#49830` is open and clearly user-visible.
+- Reporter verified another trigger works, which narrows the symptom but not the local patch surface.
+- Reporter explicitly suspects missing `release` event subscription in the Claude GitHub App.
+- No open PR collision was found, but ownership ambiguity already kills the candidate.
 
 ## Next stance
 
-Prefer candidates where the repo clearly owns the defect and public evidence already points to one local fix surface. Avoid upstream-looking rendering crashes until a maintainer or code trail narrows them sharply.
+Prefer bugs whose failure and fix both live in public repo code. Reject trigger-delivery issues when the probable owner is GitHub App configuration or service-side infrastructure.

@@ -71,5 +71,9 @@
    - reject when maintainers explicitly say the problem is likely elsewhere
    - reject `can't reproduce` plus `needs triage` crash reports unless public evidence already narrows the fix to one repo-local file
    - reject environment-sensitive Qt/Chromium/rendering failures that still look like dependency or platform breakage rather than app logic
-15. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-16. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+15. Add a hidden-backend/integration gate before implementation:
+   - reject issues whose likely root cause depends on GitHub App subscriptions, webhook/event delivery, or server-side trigger plumbing not visible in public repo code
+   - reject bugs where the user-facing symptom is in the client surface but the probable fix owner is platform infrastructure
+   - reject unless public code quickly narrows the issue to one local file under repo control
+16. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+17. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

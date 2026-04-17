@@ -78,6 +78,18 @@
     - current thread is still gathering environment bisect data, not converging on a fix file or patch plan
     - no open PR collision was found, but ambiguity alone is enough to reject
   - Exact rejection reason: serious bug, bad bounty. Upstream-looking crash/hang triage with fuzzy ownership and no obvious micro patch surface.
+
+- anthropics/claude-code #49830
+  - URL: https://github.com/anthropics/claude-code/issues/49830
+  - Finder: latest snapshot ranked this highest because it is fresh, inside the current AI/agents focus, user-visible, and the symptom looks narrower than the older Anthropic outage-style issues.
+  - Reviewer: reject before implementation. The likely failure surface is not a small repo-local logic bug. The issue itself suspects the Claude GitHub App may not subscribe to `release` events, and the symptom could also live in hidden service-side routine trigger plumbing. That is integration/platform ownership, not a clearly patchable local defect.
+  - Public evidence:
+    - issue says other triggers work but `Release published` never fires
+    - reporter explicitly suspects the Claude GitHub App is not subscribed to the `release` event
+    - the symptom depends on GitHub App installation behavior and routine backend processing, not just local CLI logic
+    - duplicate-bot suggested issue `#48845`, which at minimum signals nearby trigger-routing complexity in the same product area
+    - no open PR collision was found, but the repo-local fix surface is still unclear
+  - Exact rejection reason: real product bug, wrong bounty shape. Likely GitHub App or backend event-plumbing work, not an obvious one-file repo patch.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

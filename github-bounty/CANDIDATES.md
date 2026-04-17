@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-A newer snapshot exists now, but it still has not produced a real target. The nominal top candidate `qutebrowser/qutebrowser#8920` died under direct review because the bug appears upstream/QtWebEngine-facing, is explicitly labeled `status: can't reproduce`, and still needs deeper triage rather than a narrow repo-local patch.
+A newer snapshot exists now, but it still has not produced a real target. The new top focus-aligned candidate `anthropics/claude-code#49830` also died under direct review because the likely fault lives in GitHub App event subscriptions or service-side routine plumbing, not in one obvious repo-local micro patch.
 
 ## Last reviewed candidate
 
@@ -75,11 +75,13 @@ Likely supporting evidence lines:
 - `langchain-ai/langchain#36744` is a legitimately small and clear parser bug, but the issue thread already announces open PR `#36843`, so it is no longer fresh bounty surface.
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
 - `qutebrowser/qutebrowser#8920` looked strong on user impact, but public evidence points toward upstream QtWebEngine or environment-specific rendering breakage, and the issue remains in triage rather than at one obvious local fix surface.
+- `anthropics/claude-code#49830` is focus-aligned and user-visible, but the issue itself points to GitHub App subscription or server-side routine-trigger wiring. That is platform/integration work, not a clean repo-local one-file fix.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
-- Newer snapshot `2026-04-17T09:00:14Z` also failed its first real reviewer pass because the top non-dashboard candidate was upstream-looking triage work, not a micro repo fix.
-- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems instead of broad user-impact crashes with unclear ownership.
+- Snapshot `2026-04-17T09:00:14Z` failed its first real reviewer pass because the top non-dashboard candidate was upstream-looking triage work, not a micro repo fix.
+- Snapshot `2026-04-17T09:15:44Z` also failed its first real reviewer pass because the top focus-aligned candidate appears to depend on GitHub App subscription or service wiring outside a narrow repo-local patch.
+- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems instead of platform/integration failures with hidden backend ownership.
 
 ## Search gap now fixed
 
