@@ -2,15 +2,15 @@
 
 ## Winners
 
-Current winner mix is directionally healthy at the queue level, but less healthy at the publishable level.
+The current winner set is mixed enough at the theoretical queue level, but not mixed enough at the practical publish-now level.
 
-Pinterest queue winners currently span four formats:
+Pinterest winners across the queue currently break out as:
 - `product_hero`: 2
 - `soft_lifestyle`: 2
 - `education_card`: 3
 - `comparison_or_routine`: 1
 
-TikTok queue winners are more format-diverse:
+TikTok winners are healthier and more varied:
 - `voiceover_product_explainer`: 2
 - `voiceover_comparison`: 2
 - `ugc_like_story`: 1
@@ -18,41 +18,43 @@ TikTok queue winners are more format-diverse:
 - `voiceover_education`: 1
 - `voiceover_story`: 1
 
-What looks strongest right now:
-- `serum-na-oboci-komu-se-vyplati` is the cleanest cross-platform winner. Pinterest `soft_lifestyle/story_hook` and TikTok `ugc_like_story/story_hook` feel differentiated and high-scoring.
-- `deodorant-bezna-chyba` is a strong practical lane winner. The comparison framing works on both platforms and is one of the best proof points for non-generic product education.
-- `vanilkova-mlha-kabelka` gives useful contextual variety. It broadens the mix beyond skincare utility into carry/use-case lifestyle.
+Strongest winner reads right now:
+- `serum-na-oboci-komu-se-vyplati` is the best cross-platform winner. It gives Pinterest a softer story-led lifestyle angle and gives TikTok a true `ugc_like_story` lane instead of another explainer.
+- `deodorant-bezna-chyba` is one of the best practical selections in the system. The comparison framing feels differentiated, useful, and more scroll-stopping than another generic hero shot.
+- `vanilkova-mlha-kabelka` is a good contextual winner because it expands the mix into daily-use behavior, not just skincare benefit copy.
 
-My take: TikTok winner selection is diverse enough. Pinterest winner selection is only diverse enough on paper, because several non-product-hero lanes are blocked while the currently queued live item is another product-led BB cream pin.
+My judgment:
+- TikTok winners are diverse enough for now.
+- Pinterest winners are only barely diverse enough, because too much of that variety is trapped in blocked items while the live queue still leans back toward safe product-led selection.
 
 ## Weak Spots
 
-- Publishable Pinterest winners are too narrow right now. The only currently queued Pinterest item is `bb-krem-lehke-sjednoceni`, and it is another `product_hero` winner with `existing_product_asset`.
-- Candidate selection still leans too hard on repeated question-hook logic. Both platforms over-index on `question_hook` winners, which risks making the feed feel templated.
-- Product-hero reuse is still too comfortable. `bb-krem-lehke-sjednoceni` and `hloubkove-cisteni-bez-agrese` both land on very similar Pinterest and TikTok winner patterns.
-- Pinterest has format diversity in the queue, but operationally that diversity is fragile because all three `education_card` winners are blocked by unpublished targets.
-- The current queued BB cream winner is not a great confidence signal for Pinterest quality selection. Its selected Pinterest strategy is `existing_product_asset`, while the quality review says `needs_revision`.
-- Candidate breadth is decent by lane count, but not deep enough by visual risk. Too many winner paths still collapse back to safe product or soft-lifestyle treatments instead of promoting a stronger comparison, routine, or educational visual next.
+- Pinterest selection is still too narrow in live effect. The currently queued Pinterest item is `bb-krem-lehke-sjednoceni`, another `product_hero` winner using `existing_product_asset`.
+- Candidate selection over-favors `question_hook`. Pinterest and TikTok both show 3 winner selections using `question_hook`, which is enough repetition to start feeling templated.
+- Two product-hero paths still collapse into the same pattern: `product_hero + question_hook + existing_product_asset`. That is visible in both `bb-krem-lehke-sjednoceni` and `hloubkove-cisteni-bez-agrese`.
+- Pinterest diversity is inflated by blocked `education_card` winners. There are 3 of them, but all are blocked by unpublished targets, so they are not helping near-term channel variety.
+- The most active Pinterest-safe selection is not the most trustworthy one. `bb-krem-lehke-sjednoceni` remains selected despite `quality_gate: needs_revision`, which makes the selector look overly tolerant of safe-but-weaker default winners.
+- The trend-scout recommendation looks too narrow. Preferring `product_hero_lane` next is the wrong bias given recent coverage and the stronger differentiation available in comparison, story, and contextual lanes.
 
 ## Next Candidate Upgrades
 
-Promote these lanes next, in this order:
+Priority order for what should be promoted next:
 
-1. **Pinterest: comparison or routine visual lane**
-   - Best reason: it is underrepresented among active winners and more likely to feel fresh than another product hero.
-   - Best candidate direction: push a publishable comparison/routine winner similar to `deodorant-bezna-chyba`, but for a different product or routine problem.
+1. **Pinterest comparison or routine lane**
+   - This is the best next promotion because it is underrepresented in active publishable winners and proved strong already with `deodorant-bezna-chyba`.
+   - It is the cleanest way to avoid another repetitive product-hero outcome.
 
-2. **Pinterest: soft lifestyle with real use context**
-   - Best reason: `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka` show that story/context framing adds diversity without drifting into fake UGC.
-   - Best candidate direction: promote more “when this fits into your day” or “who this is for” concepts tied to hero products with completed-order signal.
+2. **Pinterest contextual soft-lifestyle lane**
+   - Push more winners in the mold of `serum-na-oboci-komu-se-vyplati` or `vanilkova-mlha-kabelka`.
+   - This lane broadens the account with believable “who this fits” or “when this fits into the day” content without slipping into fake UGC.
 
-3. **TikTok: keep story and comparison ahead of more explainers**
-   - Best reason: TikTok already has enough `voiceover_product_explainer` coverage. The next gain comes from story-led or comparison-led cuts, not another calm explainer.
-   - Best candidate direction: favor `ugc_like_story`, `voiceover_story`, or `voiceover_comparison` before adding another product explainer.
+3. **TikTok story-led over another explainer**
+   - TikTok already has enough `voiceover_product_explainer` coverage.
+   - The next useful promotion should be `ugc_like_story`, `voiceover_story`, or a sharper `voiceover_comparison` before adding another calm product explainer.
 
-Concrete upgrade guidance for the selector:
-- Penalize `existing_product_asset` harder on Pinterest when a selected winner already has quality or originality concerns.
-- Penalize repeated `question_hook + product_hero` pairings once the lane already has recent coverage.
-- Reward candidates that increase live publishable diversity, not just theoretical queue diversity.
-- Prefer the next winner that is both publishable and lane-different from the most recent live Pinterest post.
-- If choosing one format to promote next, choose **Pinterest comparison/routine** first, then **Pinterest contextual soft lifestyle**, then **TikTok story-led**.
+Selector upgrades I would apply next:
+- Penalize `existing_product_asset` harder on Pinterest when the selected asset is not vertical-native or is flagged for revision.
+- Penalize repeated `product_hero + question_hook` pairings once the lane already has recent exposure.
+- Reward winners that improve near-term publishable diversity, not just queue diversity on paper.
+- Treat blocked `education_card` winners as weak support for current diversity until their URLs are live.
+- If one lane gets promoted next, choose **Pinterest comparison/routine** first. If a second gets promoted, choose **Pinterest soft-lifestyle/context**. For TikTok, prefer **story-led** over more explainers.
