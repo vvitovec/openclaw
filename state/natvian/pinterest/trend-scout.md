@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-The queue still has enough product coverage, but actual Pinterest-ready inventory remains thin because most of the mix is blocked before publish.
+The queue still covers enough hero products, but the real Pinterest-ready surface remains thin because most of the mix is blocked before publish.
 
 - 8 total items
 - 1 published
@@ -12,17 +12,17 @@ The queue still has enough product coverage, but actual Pinterest-ready inventor
 - 0 ready to queue
 - 0 pending asset jobs
 
-The current hero-product set is still broad enough: BB krém, brow serum, cleansing foam, vanilla mist, and natural deodorant are all represented. The core problem is not product scarcity. The core problem is publishability. Three items cannot go live because their targets are unpublished, three more are stuck in cooldown after rate limits, and BB krém still sits behind quality review. So the workflow keeps producing conceptual variety while the near-term Pinterest surface stays narrow.
+The represented hero-product set is broad enough: BB krém, brow serum, cleansing foam, vanilla mist, and natural deodorant all have queue presence. Product breadth is not the problem. The bottleneck is publishability. Three items still cannot go live because their targets are unpublished, three more are cooling behind rate limits, and BB krém remains blocked by quality review. With cached transport noise now filtered out, the blocker picture is cleaner: the queue has enough ideas, but not enough immediately publishable inventory.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still overused relative to what can actually publish. It takes 3 Pinterest-format slots while 3 queue items remain blocked because their targets are not public yet.
-- The “Kdy dává X smysl?” hook family is stale. It now repeats across BB krém, cleanser, brow serum, and deodorant variants, so it reads like system-default copy rather than a differentiated angle.
-- Soft-lifestyle treatment is close to saturation for this cycle. Brow serum and vanilla mist already occupy that lane, so more gentle editorial mood pins would likely blur together.
-- Existing product-asset dependence is still a blocker when the active asset is not truly Pinterest-safe. Prompt review keeps surfacing the same weakness family: tiny label text, weak mobile readability, low resolution, and non-vertical composition. BB krém remains the clearest example.
-- Comparison lane is no longer the biggest gap. Deodorant already produced a strong comparison-led publish, and BB krém versus makeup is sitting blocked in reserve, so another immediate comparison push is lower leverage.
+- `education_card` is still overused relative to what can actually publish. It takes 3 Pinterest-format slots while 3 queue items are blocked because their targets are not public.
+- The “Kdy dává X smysl?” hook family is stale. It repeats across BB krém, cleanser, brow serum, and deodorant variants, so it now reads like fallback system copy instead of a fresh angle.
+- Soft-lifestyle treatment is close to saturation for this cycle. Brow serum and vanilla mist already occupy that territory, so more gentle editorial mood pins would blur together.
+- Existing product-asset dependence is still a blocker when the active asset is not truly Pinterest-safe. Prompt review now shows the real recurring creative issues more clearly: tiny label text, low resolution, and non-vertical composition, with BB krém still the clearest example.
+- Comparison lane is no longer underused. Deodorant already produced the strongest recent comparison-led publish, and BB krém versus makeup is already waiting in reserve, so another immediate comparison repeat is lower leverage.
 
 ## Underused Lanes
 
@@ -32,7 +32,7 @@ The strongest underused opportunities now are:
 - Brow serum in sharper expectation-setting. “Komu se vyplatí” is still too generic. Better territory is sparse brows, overplucked recovery, or reducing daily brow-pencil effort.
 - Vanilla mist in broader utility contexts. It should move beyond the handbag-only frame into desk reset, commute refresh, after-work reset, gifting, or low-effort ritual use.
 - BB krém in clearer decision-support framing. The underused angle is “when lighter coverage is enough” or “when BB krém beats full makeup on ordinary days,” not another recycled question hook.
-- Product-led pins with materially different overlay logic. With cooldown and duplicate pressure, freshness has to come from real framing and composition changes, not just switching hero products.
+- Product-led pins with materially different overlay logic. With cooldown and duplicate pressure, freshness has to come from real framing and composition changes, not just rotating hero products.
 
 ## Recommended Mix
 
