@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest snapshot still has not produced a publishable target. Its top hit `anthropics/claude-code#49865` also died under direct review: the symptom is sharp, but the issue is already duplicate-tainted and the likely fault surface spans team IPC, permission rendering, and possibly tmux-specific pane routing rather than one obvious repo-local micro fix.
+The newest snapshot still has not produced a publishable target. Its top hit `anthropics/claude-code#49870` also died under direct review: although the user-facing symptom is clear, the issue spans MCP schema, task storage/round-trip, and scheduled-run model resolution, and it was duplicate-tainted almost immediately.
 
 ## Last reviewed candidate
 
@@ -80,6 +80,7 @@ Likely supporting evidence lines:
 - `coleam00/Archon#1102` is the cleanest bug in the current snapshot and likely does want a tiny dependency bump plus regression test, but Archon pins `telegramify-markdown@1.3.2` in committed `bun.lock`. Without `bun`, the patch cannot be fully locked or repo-tested here, so it fails the verification gate.
 - `NousResearch/hermes-agent#7392` is a clean micro bug, but it is no longer fresh surface. The issue thread explicitly names open PRs `#7414` and `#7493`, and direct PR search also shows additional open PR `#7427` on the same exact fix.
 - `anthropics/claude-code#49865` looks crisp from the stack trace, but the issue itself says reproduction may be tmux-specific and points toward serialized `toolUseContext` crossing a teammate/team-leader boundary. That is diagnosis-heavy and duplicate-tainted, not a clean micro patch.
+- `anthropics/claude-code#49870` has a clear symptom, but the issue itself and first comment already widen the work across `update_scheduled_task` schema, persisted task state, `list_scheduled_tasks` round-trip, and scheduler model inheritance. That is not a one-file micro bounty.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
@@ -88,7 +89,8 @@ Likely supporting evidence lines:
 - Snapshot `2026-04-17T09:40:50Z` first failed on `cline/kanban#357` because the top hit was mostly docs/distribution drift rather than a clearly exceptional repo-code fix.
 - The same snapshot's next-best candidate `coleam00/Archon#1102` survived review longer, but died at final validation because the repo's bun-locked dependency state could not be updated or tested from this environment.
 - The next candidate `NousResearch/hermes-agent#7392` died even faster because it already has multiple open PRs on the exact same null-handling fix path.
-- Snapshot `2026-04-17T10:40:13Z` also failed its first reviewer pass because the top hit was duplicate-tainted and widened into tmux/IPC/render-path diagnosis rather than a defendable micro fix.
+- Snapshot `2026-04-17T10:40:13Z` failed its first reviewer pass because the top hit was duplicate-tainted and widened into tmux/IPC/render-path diagnosis rather than a defendable micro fix.
+- Snapshot `2026-04-17T11:01:01Z` also failed its first reviewer pass because the top hit widened into schema-plus-storage-plus-runtime behavior, then picked up immediate duplicate pressure.
 - The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems and verifiable on this machine without missing toolchain boundaries, duplicate pressure, or existing claim collisions.
 
 ## Search gap now fixed

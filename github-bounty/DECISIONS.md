@@ -136,6 +136,18 @@
     - issue's own root-cause guess depends on serialized `toolUseContext` losing methods across a team IPC boundary
     - no open PR collision was found, but duplicate pressure plus multi-layer ambiguity already kills it
   - Exact rejection reason: real crash, bad bounty. Duplicate-tainted, diagnosis-heavy team/IPC/tmux bug with no clear one-file patch thesis.
+
+- anthropics/claude-code #49870
+  - URL: https://github.com/anthropics/claude-code/issues/49870
+  - Finder: fresh snapshot ranked this highest because the user impact is clear, focus alignment is strong, and the issue body appears at first glance to name a concrete missing field.
+  - Reviewer: reject before implementation. The issue is not one bug with one fix surface. The body and first comment already broaden it across at least three layers: missing `model` in `update_scheduled_task`, no model in `list_scheduled_tasks` output / stored task state, and scheduled execution still defaulting to Sonnet instead of honoring configured model. Then GitHub Actions immediately flagged likely duplicates.
+  - Public evidence:
+    - issue body says `list_scheduled_tasks` contains no model field
+    - issue body says `update_scheduled_task` schema has no model parameter
+    - first comment says fix requires both schema/storage work and list round-trip, and also suspects scheduler sessions ignore model settings independently
+    - duplicate-bot comment points to issues `#36496`, `#48976`, and `#44768`
+    - no open PR collision was found, but duplicate pressure plus multi-surface behavior already kills it
+  - Exact rejection reason: real product bug, wrong bounty shape. Schema plus persistence plus runtime model-resolution bug with duplicate pressure, not a defendable micro patch.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445
