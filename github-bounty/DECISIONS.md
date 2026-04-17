@@ -223,6 +223,16 @@
   - Follow-up review at `2026-04-17T19:00:24+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on scope, architecture breadth, and verification economics before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T17:15:45Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
+  - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.
+  - Public evidence:
+    - issue body ties the regression to PR `#7429` and the new strict `GraphCallbackHandler` registration behavior
+    - crash path crosses LangGraph callback managers plus `opentelemetry-instrumentation-langchain` monkey-patching behavior
+    - issue body itself proposes at least two different compatibility strategies, which fails the solution-ambiguity gate
+    - open PR search for `7543` returned no open PRs, so collision was not the problem
+  - Exact rejection reason: real regression, but not a defendable micro-bounty patch. The failure is integration-heavy and the right fix shape is still ambiguous before code-level validation.
+
 - MervinPraison/PraisonAI #1445
   - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
   - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.

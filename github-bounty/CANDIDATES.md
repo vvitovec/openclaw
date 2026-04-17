@@ -4,18 +4,17 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `sgl-project/sglang#23082` died under reviewer because the issue itself describes a distributed high-load timeout/drop problem whose own proposed direction is process-model surgery, not a one-line repo-local fix. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `langchain-ai/langgraph#7543` died under reviewer because the regression crosses LangGraph callback-manager behavior and OpenTelemetry monkey-patching, while the issue itself presents multiple plausible compatibility fixes instead of one obvious repo-local micro patch.
 
 ## Last reviewed candidate
 
-- Repo / issue: sgl-project/sglang #23082
-- URL: https://github.com/sgl-project/sglang/issues/23082
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T16:40:47Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: langchain-ai/langgraph #7543
+- URL: https://github.com/langchain-ai/langgraph/issues/7543
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T17:15:45Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the bug is real and well-documented, but the symptom is silent request loss under high concurrent load in a distributed EP disaggregation path
-  - the issue body itself widens the failure across TokenizerManager, Scheduler, encoder event-queue saturation, ZMQ port-registration ack flow, and timeout behavior
-  - the reporter’s own candidate fix is to move rank-0 encoder work into a separate process and change how encode waits, which is architectural rather than micro
-  - verification would require heavy multi-GPU high-load repro economics far beyond the current bounty bar
+  - the bug is real and the repro is crisp, but the failure surface crosses LangGraph callback-manager internals plus `opentelemetry-instrumentation-langchain` monkey-patching
+  - the issue body itself proposes multiple materially different fixes, including skipping non-graph handlers at registration or filtering them only at dispatch time
+  - that means the solution is not yet narrow enough to defend as one obvious micro patch
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
