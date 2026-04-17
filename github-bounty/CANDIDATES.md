@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced exactly one shortlist item, `MadAppGang/claudish#90`, and it died immediately under reviewer because the issue already has a maintainer/member diagnosis plus an open PR `#92` on the exact model-catalog fix surface. No implementable candidate remains from this snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `flutter/flutter#185171` died immediately under reviewer because it is a large-surface web/maps regression with API-key-gated repro and no public evidence that narrows it to a micro fix. That already makes the weaker tails a bad bet for this workflow.
 
 ## Last reviewed candidate
 
-- Repo / issue: MadAppGang/claudish #90
-- URL: https://github.com/MadAppGang/claudish/issues/90
-- Finder verdict: the only reviewer-ready candidate from snapshot `2026-04-17T13:00:53Z`, so it was the only item worth direct attack.
+- Repo / issue: flutter/flutter #185171
+- URL: https://github.com/flutter/flutter/issues/185171
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T13:40:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - member comment already says the real bugs were identified and fixed
-  - the same comment names the actual fix surface: wrong GLM context-window values plus missing `glm-5.1` model-catalog entry
-  - open PR `#92` (`fix: add glm-5.1 to model catalog`) already claims that exact surface
-  - any new implementation would be pure collision churn
+  - this is a first-party `google_maps_flutter` web regression inside the massive `flutter/flutter` surface, not a clearly isolated one-file bug
+  - issue comments explicitly say local verification is blocked by API key requirements
+  - public evidence confirms repro and ownership direction, but does not narrow the failing layer to one obvious repo-local micro patch
+  - for this workflow, a large repo + plugin/web/runtime interaction + weak local verification is enough to kill it before coding
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

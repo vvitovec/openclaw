@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-17T13:00:53Z
+- Generated at: 2026-04-17T13:40:46Z
 - Scout mode: gh-auth
 - Search window start: 2026-03-27
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,38 +8,45 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 1
-- Candidate pool: 53
-- Viable candidates: 5
-- Reviewer-ready candidates: 1
-- Rejected candidates: 48
-- Shortlist size: 1
+- Candidate pool: 48
+- Viable candidates: 4
+- Reviewer-ready candidates: 3
+- Rejected candidates: 44
+- Shortlist size: 3
 
 ## Search Errors
 
-- 2026-04-17T13:00:40Z search via gh failed for off-by-one
+- 2026-04-17T13:40:36Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- MadAppGang/claudish — score 142
-  title: [bug] status line  not displaying correct model and context usage 0
-  url: https://github.com/MadAppGang/claudish/issues/90
-  signals: micro-fallback
+- flutter/flutter — score 184
+  title: [google_maps_flutter][web] Use of the parameter `style` has no effect on the Map on the Web platform
+  url: https://github.com/flutter/flutter/issues/185171
+  signals: locale-output, micro-default, qol-regression
+  focus: repo false, org false, topics ai
+  fit: impact 60, change-size 32, merge 28, clarity 22, focus 6
+  repo: 176004 stars, Dart, pushed 2026-04-17T12:37:34Z
+- anthropics/claude-code — score 178
+  title: [BUG]  Enlarging terminal window causes duplicate Claude UI instances to stack vertically
+  url: https://github.com/anthropics/claude-code/issues/46462
+  signals: qol-regression
+  focus: repo false, org false, topics ai, anthropic
+  fit: impact 60, change-size 28, merge 28, clarity 22, focus 12
+  repo: 115133 stars, Shell, pushed 2026-04-16T19:55:41Z
+- adcontextprotocol/adcp — score 144
+  title: Storyboard runner: brand/account inconsistent across steps — sessions diverge, create→get fails
+  url: https://github.com/adcontextprotocol/adcp/issues/2264
+  signals: micro-default, micro-fallback
   focus: repo false, org false, topics agent, ai
-  fit: impact 26, change-size 34, merge 28, clarity 14, focus 12
-  repo: 726 stars, TypeScript, pushed 2026-04-17T04:03:22Z
+  fit: impact 22, change-size 32, merge 28, clarity 18, focus 12
+  repo: 210 stars, TypeScript, pushed 2026-04-17T12:21:19Z
 
 ## Follow-up Review
 
-- Reviewed at: 2026-04-17T15:00:31+02:00
-- Finder picked exactly one candidate for attack: `MadAppGang/claudish#90`
+- Reviewed at: 2026-04-17T15:40:28+02:00
+- Finder picked exactly one candidate for attack: `flutter/flutter#185171`
 - Reviewer verdict: reject before implementation
-- Exact reason: a member comment already says the real bugs were identified and fixed, and open PR `#92` already claims the exact model-catalog surface.
+- Exact reason: real regression, but too broad for the micro-bounty bar. Public evidence does not narrow the failing layer to one obvious tiny fix, and local verification is weakened by API-key-gated repro requirements.
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
-
-## Follow-up Review 2
-
-- Reviewed at: 2026-04-17T15:20:31+02:00
-- Refresh gate check: snapshot still inside 45-minute freshness window, so no rerun
-- New public evidence: none
-- Outcome: explicit defer, no implementer activation, no final-validator pass, no PR, no notification

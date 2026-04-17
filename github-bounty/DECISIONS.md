@@ -188,6 +188,11 @@
   - Follow-up review at `2026-04-17T15:20:31+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh snapshot, but the only believable candidate was already actively claimed and effectively solved, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T13:40:46Z`
+  - Finder: refresh was required after the previous snapshot aged past the 45-minute gate.
+  - Reviewer: direct review killed the top-ranked candidate immediately. `flutter/flutter#185171` is a real regression, but it fails the micro-bounty bar: the issue lives in a huge repo/package surface, web/maps behavior is involved, local reproduction is partially blocked by API key requirements, and public evidence does not narrow the fault to one obvious micro patch.
+  - Exact defer reason: fresh snapshot, but the strongest candidate was too broad and weakly verifiable to justify implementation, so the snapshot is exhausted without implementation.
+
 - MervinPraison/PraisonAI #1445
   - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
   - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.
