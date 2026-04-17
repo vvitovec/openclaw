@@ -246,6 +246,11 @@
   - Reviewer: reject before implementation. `dotnet/runtime#96798` is a bad fit for the micro-bounty bar. It is an old `Known Build Error` issue in giant CI infrastructure, centered on intermittent Azure/PipelineArtifact hostname resolution and recurring hosted-build noise rather than one obvious repo-local micro patch. The issue thread and labels frame it as long-lived infra triage, not as a fresh, mergeable tiny fix.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on scope, infrastructure ownership, age/staleness, and patch anchoring before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T19:22:39Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
+  - Reviewer: reject before implementation. `openclaw/openclaw#68251` looks promising on freshness and issue clarity, but public code does not support the issue's core thesis. The repo intentionally still defaults Gemini memory embeddings to `gemini-embedding-001`, current docs document that default, and config already exposes `memorySearch.model` override. The issue body suggests three materially different fixes, configurable model selection, graceful fallback, or auto-detection, so the actual change surface is solution-ambiguous before any code work.
+  - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on root-cause anchoring, solution ambiguity, and insufficient public evidence of a real repo bug before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.

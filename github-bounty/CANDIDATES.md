@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `dotnet/runtime#96798` died under reviewer because it is an old known build-infrastructure error in a huge repo with repeated Azure-hosted failures, not a defendable micro patch surface. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `openclaw/openclaw#68251` died under reviewer because the reporter's root-cause thesis does not match current public code. The repo intentionally still defaults Gemini memory embeddings to `gemini-embedding-001`, already allows explicit model override, and the issue provides no logs or code anchor proving a repo bug instead of config/provider behavior. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: dotnet/runtime #96798
-- URL: https://github.com/dotnet/runtime/issues/96798
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T19:01:05Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: openclaw/openclaw #68251
+- URL: https://github.com/openclaw/openclaw/issues/68251
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T19:22:39Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is a long-running `Known Build Error` in build/test infrastructure, not a crisp repo-owned product bug with one obvious local fix
-  - public evidence points to flaky or environment-dependent Azure/PipelineArtifact host resolution against `vsblobprodcus3.vsblob.visualstudio.com`, which is exactly the kind of infra surface the micro-bounty bar should avoid
-  - the issue is old, broad, and explicitly tracked as recurring CI noise rather than a fresh, high-leverage patch opportunity
-  - a repo member already removed `blocking-clean-ci` after the failures stopped for a period, which weakens urgency and fix anchoring further
+  - the issue is fresh and user-visible, but the claimed root cause is still reporter inference without logs or a repo-anchored failing code path
+  - current public code in `extensions/google/embedding-provider.ts` still intentionally sets `DEFAULT_GEMINI_EMBEDDING_MODEL = "gemini-embedding-001"`, and docs still advertise that as the default Gemini memory model
+  - current public config code in `src/agents/memory-search.ts` already allows explicit `memorySearch.model` override, which weakens the thesis that OpenClaw is hard-wired to an obsolete hidden model with no workaround surface
+  - the suggested fixes in the issue span at least three materially different directions, configurable model selection, graceful fallback, or provider auto-detection, which fails the solution-ambiguity gate before implementation
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
