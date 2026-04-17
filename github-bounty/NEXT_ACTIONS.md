@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. While snapshot `2026-04-17T12:00:49Z` is still inside the freshness window, do not mine weaker tails from it just to keep the loop busy. The winner from that run already shipped.
+4. Snapshot `2026-04-17T12:40:50Z` is now exhausted. Do not mine weaker tails from it just to keep the loop busy. Its top believable hit was docs-only churn, and the remaining shortlist tails are obviously worse on micro-bounty shape.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -106,9 +106,9 @@
    - reject when a bug only reproduces behind a proxy or custom base URL and disappears under `/debug` or another alternate execution path
    - reject when the issue's own theory depends on env propagation differences, wrapped provider behavior, or hidden request routing rather than one visible local file
    - reject unless public code or maintainer comments quickly narrow the failure to a single repo-owned module with no proxy-specific ambiguity
-22. Add a recycled-shortlist gate after refresh:
-   - if the freshest snapshot's only believable candidate was already directly rejected in local decisions, mark the snapshot exhausted and stop
-   - do not spend another review turn re-litigating previously killed issues just because the scorer resurfaced them
+22. Add a shortlist-shape gate after refresh:
+   - if the top believable candidate is docs-only drift, explicit feature work, or obviously non-micro compiler/runtime work, mark the snapshot exhausted and stop
+   - do not keep squeezing weaker tails once the best item already fails the bar on category alone
    - prefer waiting for a genuinely new candidate over generating duplicate rejection churn
 23. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
 24. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

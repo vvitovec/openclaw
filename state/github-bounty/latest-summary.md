@@ -1,51 +1,52 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T14:12:00+02:00
-- Input snapshot used: `2026-04-17T12:00:49Z`
-- Snapshot freshness at review: fresh enough, no rerun needed
-- Snapshot health at review: usable with one failed `off-by-one` gh search lane
-- Finder choice: `openclaw/openclaw#68101`
-- Reviewer verdict: survive to implementation
-- Final-validator verdict: APPROVE
-- Final outcome: PR created
+- Generated at: 2026-04-17T12:40:50Z
+- Scout mode: gh-auth
+- Search window start: 2026-03-27
+- Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
+- Preferred orgs: t3-oss
+- Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
+- Require topic match: false
+- Error count: 1
+- Candidate pool: 53
+- Viable candidates: 3
+- Reviewer-ready candidates: 3
+- Rejected candidates: 50
+- Shortlist size: 3
 
-## Why `#68101` survived
+## Search Errors
 
-- The bug is clearly repo-owned and narrowed quickly to `extensions/lobster/src/lobster-runner.ts`.
-- The actual fault was tiny and local: `detectWorkflowFile()` swallowed workflow-resolution failures and fell back to pipeline parsing.
-- No open PR or issue-thread claim owned `#68101` or the same fix surface.
-- The user impact is real and immediate because missing relative workflow files currently produce a misleading `Unknown command` error.
+- 2026-04-17T12:40:39Z search via gh failed for off-by-one
 
-## Implemented patch
+## Top Shortlist
 
-- Repo: `openclaw/openclaw`
-- Branch: `fix/lobster-relative-workflow-path-error`
-- Commit: `7a13c7f` `fix(lobster): surface workflow path errors`
-- PR: `#68106` <https://github.com/openclaw/openclaw/pull/68106>
+- i18next/next-i18next — score 180
+  title: Docs: README getting current langage from getT is incorrect
+  url: https://github.com/i18next/next-i18next/issues/2340
+  signals: locale-output, micro-default
+  focus: repo false, org false, topics ai
+  fit: impact 60, change-size 32, merge 22, clarity 28, focus 6
+  repo: 6138 stars, TypeScript, pushed 2026-04-08T07:17:06Z
+- llvm/llvm-project — score 156
+  title: Clang fails to resolve namespace alias in dependent member access (Two-Phase Lookup divergence from GCC)
+  url: https://github.com/llvm/llvm-project/issues/190146
+  signals: micro-default
+  focus: repo false, org false, topics ai
+  fit: impact 30, change-size 32, merge 28, clarity 32, focus 6
+  repo: 37906 stars, LLVM, pushed 2026-04-17T12:36:04Z
+- larksuite/cli — score 142
+  title: Feature request: Support delete or replace attachment files in records
+  url: https://github.com/larksuite/cli/issues/543
+  signals: typo-fix
+  focus: repo false, org false, topics ai
+  fit: impact 14, change-size 38, merge 28, clarity 28, focus 6
+  repo: 8121 stars, Go, pushed 2026-04-17T12:24:32Z
 
-Diff summary:
-- only treat workflow-looking filename inputs as workflow files by recognized extension
-- stop swallowing workflow file resolution errors for those inputs
-- add a regression test covering missing relative workflow files
+## Follow-up Review
 
-## Verification
-
-- `corepack pnpm install --filter @openclaw/lobster... --ignore-scripts --frozen-lockfile`
-- `corepack pnpm exec vitest run --project extensions extensions/lobster/src/lobster-runner.test.ts`
-- Result: passed, `1` test file and `13` tests green
-
-## Final-validator reasoning
-
-- Diff size: APPROVE, tiny and local
-- Value: APPROVE, fixes a misleading runtime error on a real execution path
-- Repo ownership: APPROVE, public code and issue both point to one local wrapper module
-- Collision risk: APPROVE, no open PR or soft claim found
-- Verification depth: APPROVE, focused repo-level regression coverage passed
-- PR clarity: APPROVE, title/body explain the failure mode and why fallback should stop
-
-## Follow-up review at 2026-04-17T14:20:38+02:00
-
-- Snapshot status: still fresh, no rerun allowed yet under the 45-minute gate
-- Finder choice: no new candidate selected
-- Reviewer verdict: defer, not reject
-- Exact defer reason: the current freshness window already produced PR `#68106`, and there is no remaining shortlist item from this same snapshot that clearly beats the existing bar. Re-mining the same run would be duplicate churn, not leverage.
+- Reviewed at: 2026-04-17T14:40:28+02:00
+- Finder picked exactly one candidate for attack: `i18next/next-i18next#2340`
+- Reviewer verdict: reject before implementation
+- Exact reason: the top-ranked issue is explicitly a README/example correction, not a repo-code micro bug fix. The remaining shortlist tails are worse on category alone: one is an obviously non-micro compiler correctness bug and one is explicit feature work.
+- Outcome: no implementer activation, no final-validator pass, no PR, no notification
+- Snapshot status: exhausted

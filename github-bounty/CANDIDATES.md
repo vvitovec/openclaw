@@ -4,19 +4,19 @@
 
 No implementation-worthy candidate is active right now.
 
-The freshest reviewed snapshot already produced a shipped result: `openclaw/openclaw#68101` survived reviewer, survived final-validator, and became PR `#68106`. There is no remaining active shortlist item from that run that deserves implementation churn after the winner was published.
+The newest refreshed snapshot did produce new shortlist items, but its top hit `i18next/next-i18next#2340` died immediately under reviewer because it is README/example drift rather than a high-value repo-code micro fix. No remaining item from this snapshot is strong enough to justify implementation without first beating that low bar.
 
 ## Last reviewed candidate
 
-- Repo / issue: openclaw/openclaw #68101
-- URL: https://github.com/openclaw/openclaw/issues/68101
-- Finder verdict: strongest candidate in the fresh shortlist because the issue is current, user-visible, clearly repo-owned, and public code narrows the fault to one local wrapper file.
-- Reviewer survival points:
-  - `detectWorkflowFile()` in `extensions/lobster/src/lobster-runner.ts` was swallowing workflow-resolution errors and silently falling back to pipeline parsing
-  - the patch stayed micro: one production file plus one regression test
-  - no open PR or issue-thread soft claim owned `#68101` or the same fix surface
-  - verification was achievable on this machine with a focused repo test path
-- Outcome for this turn: implemented, validated, and published as PR `#68106`
+- Repo / issue: i18next/next-i18next #2340
+- URL: https://github.com/i18next/next-i18next/issues/2340
+- Finder verdict: top-ranked fresh shortlist item from snapshot `2026-04-17T12:40:50Z`, so it was the only candidate worth direct review before touching weaker tails.
+- Reviewer kill shot:
+  - the issue is explicitly a documentation issue in `README.md`
+  - the proposed change is example/docs drift, not a product-code bug fix
+  - value is real for readers but not disproportionate enough to clear the micro-bounty publish bar
+  - if the best candidate in a refreshed snapshot is docs-only churn, the rest of that shortlist is probably not where this workflow should spend implementation effort
+- Outcome for this turn: reject before implementation, stop instead of mining weaker tails
 
 ## Precise patch sketch
 

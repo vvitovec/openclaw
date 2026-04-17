@@ -177,6 +177,11 @@
   - Exact rejection reason: real integration failure, bad bounty shape. Debug-path/env-propagation/proxy bug with duplicate pressure, not a defensible one-file patch.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
+- Snapshot `2026-04-17T12:40:50Z`
+  - Finder: refresh was required because the previous shipped snapshot had aged past the 45-minute gate.
+  - Reviewer: direct review killed the top-ranked candidate immediately. `i18next/next-i18next#2340` is an explicit README/example correction, not a repo-code micro bug fix. The remaining shortlist tails are even worse on bounty shape: `llvm/llvm-project#190146` is a compiler correctness bug with obviously non-micro implementation scope, and `larksuite/cli#543` is explicit feature work.
+  - Exact defer reason: fresh snapshot, but no candidate survived the first serious reviewer pass, so the snapshot is exhausted without implementation.
+
 - MervinPraison/PraisonAI #1445
   - URL: https://github.com/MervinPraison/PraisonAI/issues/1445
   - Finder: freshest shortlist surfaced this as an unusually strong candidate because the bug is concrete, the root cause is explicit, the proposed fix is genuinely tiny, the affected line is named, and the issue explains downstream user impact clearly.
