@@ -83,5 +83,9 @@
    - reject dependency-bump candidates when the repo commits a package-manager lockfile that cannot be updated from the current environment
    - reject if the repo's primary test runner or installer is missing and there is no equally credible local verification path
    - treat independent package repros as supporting evidence, not as a substitute for repo-level lock/test validation
-18. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-19. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+18. Strengthen the collision gate for crowded micro-bugs:
+   - reject immediately when the issue thread already enumerates open PRs for the same exact fix
+   - reject when PR search reveals multiple parallel patches on the same one-line surface, even if none is merged yet
+   - treat “good bug, many active PRs” as exhausted bounty surface, not as competition to join
+19. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+20. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

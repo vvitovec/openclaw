@@ -115,6 +115,16 @@
     - independent package-level repro confirmed `1.3.3` produces valid `"> hi\\.\n"`
   - Final-validator-equivalent conclusion: REJECT.
   - Exact rejection reason: the patch is not publishable from this environment. Archon commits `bun.lock`, but this machine has no `bun`, so the dependency resolution cannot be updated in the repo lockfile and the repo's own bun-based tests cannot be run. A `package.json`-only PR would be incomplete and weakly verified relative to the blast radius.
+
+- NousResearch/hermes-agent #7392
+  - URL: https://github.com/NousResearch/hermes-agent/issues/7392
+  - Finder: after killing the first two candidates from snapshot `2026-04-17T09:40:50Z`, this was the strongest remaining live issue because the bug is crisp, the fix is tiny, the repo is active, and Python verification would have been easy on this machine.
+  - Reviewer: reject before implementation due to hard collision. The issue thread itself contains a contributor triage note explicitly naming two open PRs for the same fix, and direct PR search shows a third open PR on the identical null-handling surface.
+  - Public evidence:
+    - issue comment says open PRs `#7414` and `#7493` already target this issue
+    - direct `gh pr list` also surfaced open PR `#7427` with the same `hermes pairing list` null-formatting fix
+    - issue comment says `#7414` already includes the stronger version with a regression test
+  - Exact rejection reason: excellent bug shape, zero leverage. The exact fix surface is already crowded by multiple open PRs, so publishing another one would be wasteful collision.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445
