@@ -66,5 +66,6 @@
    - reject when a commenter explicitly says they opened a PR, even if `gh pr list --search` misses it
    - treat issue-thread PR links and assignment requests as hard collision evidence
    - do not rely on search indexing alone for freshness claims
-13. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-14. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+13. When the top believable shortlist items from a fresh snapshot have all been directly invalidated, record the snapshot as exhausted and stop. Do not keep squeezing weaker tails just to produce motion.
+14. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+15. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

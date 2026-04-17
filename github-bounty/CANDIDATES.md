@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Latest refresh still has not produced a real target. After discarding the recurring Renovate dashboard junk and rejecting `openchoreo/openchoreo#3217` as too multi-surface, the remaining plausible shortlist item `langchain-ai/langchain#36744` also died because the issue thread now explicitly points to already-open PR `#36843`.
+Latest refresh still has not produced a real target. After discarding the recurring Renovate dashboard junk, rejecting `openchoreo/openchoreo#3217` as too multi-surface, and killing `langchain-ai/langchain#36744` on an issue-thread PR collision, the believable shortlist from snapshot `2026-04-17T08:00:45Z` is exhausted.
 
 ## Last reviewed candidate
 
@@ -76,7 +76,8 @@ Likely supporting evidence lines:
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
-- The next gap is still better direct validation of refreshed shortlist items before trusting scorer output.
+- The believable shortlist from snapshot `2026-04-17T08:00:45Z` is now exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
+- The next gap is no longer candidate review inside this snapshot. It is obtaining a genuinely new snapshot or a focus change that surfaces stronger repo-owned one-file fixes.
 
 ## Search gap now fixed
 

@@ -263,6 +263,15 @@
   - Follow-up review at `2026-04-17T08:23:57+02:00`: no rerun was allowed yet because the snapshot was still inside the 45-minute freshness window, and no stronger candidate had emerged from the already-reviewed shortlist.
   - Exact defer reason: fresh snapshot, no new public evidence, and no remaining candidate that clears the current bar.
 
+- Snapshot `2026-04-17T08:00:45Z`
+  - Finder: this refresh initially looked usable enough for direct review despite one failed search lane.
+  - Reviewer: the believable shortlist is now exhausted.
+  - Direct outcomes:
+    - `Forsakringskassan/designsystem#3` was killed as Renovate dashboard noise
+    - `openchoreo/openchoreo#3217` was killed as a multi-surface OAuth/protocol fix, not a micro patch
+    - `langchain-ai/langchain#36744` was killed because the issue thread already points to open PR `#36843`
+  - Exact defer reason: current snapshot fully mined, no implementation-worthy candidate survived review, and rerunning inside the freshness window would only create noise.
+
 ## Scan health rules in force
 
 - Preserve the previous valid shortlist when a run degrades with rate limits, repeated 403s, or repeated 5xx search failures.
