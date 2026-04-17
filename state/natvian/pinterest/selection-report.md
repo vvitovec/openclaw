@@ -2,7 +2,7 @@
 
 ## Winners
 
-The current winner mix is still healthier on TikTok than on Pinterest, but Pinterest is slightly better than the prior pass because published coverage is now broader.
+The current winner mix is still healthier on TikTok than on Pinterest, even though Pinterest now has two published items instead of one.
 
 Pinterest shows nominal format variety:
 - `product_hero`: 2
@@ -10,11 +10,11 @@ Pinterest shows nominal format variety:
 - `soft_lifestyle`: 2
 - `education_card`: 3
 
-Operationally, Pinterest is still constrained:
+But the practical Pinterest picture is still constrained:
 - zero items are ready to queue
 - three candidates are blocked by unpublished targets
 - three are blocked by publish rate limit
-- published count is now `2`, which is better than before, but next-publish diversity is still thin
+- published count is `2`, which is better than before, but next-publish diversity is still thin
 
 TikTok still has the stronger practical spread:
 - `voiceover_product_explainer`: 2
@@ -25,21 +25,21 @@ TikTok still has the stronger practical spread:
 - `voiceover_story`: 1
 
 Strongest current winners:
-- `deodorant-bezna-chyba`, because it remains the clearest live proof that comparison framing works on both Pinterest and TikTok, with published status on both channels and the cleanest cross-platform format fit.
+- `deodorant-bezna-chyba`, because it remains the clearest live proof that comparison framing works on both Pinterest and TikTok, with published status on both channels and the strongest cross-platform format fit.
 - `serum-na-oboci-komu-se-vyplati`, because it still adds real cross-platform variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
 - `vanilkova-mlha-kabelka`, because it adds contextual lifestyle coverage instead of another plain hero-product post.
-- `bb-krem-lehke-sjednoceni`, only as evidence that hero-product coverage already exists. Its published status should not be mistaken for proof that it is the best next selection pattern.
+- `bb-krem-lehke-sjednoceni`, only as evidence that hero-product coverage already exists, not as proof that hero-product should be promoted again.
 
 Current judgment:
 - TikTok winners are diverse enough.
-- Pinterest winners are somewhat healthier than before because there are now two published items, not one.
-- Pinterest is still not diverse enough in practical publish-next terms, because the available next options remain blocked, cooling down, or unpublished.
+- Pinterest winners are healthier than earlier because there are now two published items.
+- Pinterest is still not diverse enough in practical publish-next terms, because the next options remain blocked, cooling down, or unpublished.
 
 ## Weak Spots
 
 - Candidate selection is still too narrow around `product_hero` continuity, especially when paired with `question_hook` and `existing_product_asset`.
-- `bb-krem-lehke-sjednoceni` remains the clearest selector weakness. It is still the selected Pinterest fallback at `78.0`, even though its review state still shows `quality_gate: needs_revision` with square, low-readiness creative characteristics.
-- There is a workflow mismatch in the current state: the snapshot says `blocked by quality review: 0`, while the BB cream queue item still carries a failing review record. That means winner health looks cleaner at snapshot level than it really is at item level.
+- `bb-krem-lehke-sjednoceni` remains the clearest selector weakness. It is still the selected Pinterest fallback at `78.0` even though its item-level review data still says `quality_gate: needs_revision`.
+- There is still a workflow mismatch in the current state: the snapshot says `blocked by quality review: 0`, while the BB cream item still carries a failing review record with square aspect ratio, low-resolution issues, and reviewer-rate-limit noise. That makes Pinterest look cleaner at snapshot level than it really is at item level.
 - Pinterest format diversity is inflated by `education_card` candidates that remain blocked behind unpublished targets.
 - The selector is still overvaluing familiar hero-product continuity versus stronger live proof from comparison and contextual lanes.
 - The trend-scout recommendation to prefer `product_hero_lane` next is still the wrong push. Recent publish fingerprints already show enough hero-product coverage, especially now that BB cream is published too.
@@ -64,7 +64,7 @@ Priority order for promotion:
 
 Selector upgrades that would improve winner quality:
 - Penalize repeated `product_hero + question_hook + existing_product_asset` combinations after recent coverage.
-- Penalize published winners that still carry weak review fingerprints, so “already published” does not become a false signal of future selection quality.
+- Penalize published winners that still carry weak review fingerprints, so `already published` does not become a false signal of future selection quality.
 - Discount blocked `education_card` winners when judging current Pinterest diversity.
 - Weight actual readiness and publishability more heavily than nominal format counts.
 - Override trend-scout lane preference when recent publish fingerprints already show hero-product saturation.
