@@ -500,3 +500,17 @@
 - Preserve the previous valid shortlist when a run degrades with rate limits, repeated 403s, or repeated 5xx search failures.
 - But still kill preserved candidates immediately once direct validation shows they are out of scope, invalid, duplicate-tainted, or already claimed by an open PR.
 - Do not promote new candidates or clear old ones from a degraded run alone.
+
+- anthropics/claude-code #33583
+  - URL: https://github.com/anthropics/claude-code/issues/33583
+  - Finder: the fresh snapshot at `2026-04-17T22:15:43Z` ranked this first because it looks like a high-value safety regression around Explore subagents silently fetching web content.
+  - Reviewer: reject before implementation. The issue describes a product permission / trust-boundary expectation, but public evidence does not narrow it to one obvious repo-owned micro patch. The report has no reliable repro, no code anchor, and the likely solution space spans permission policy, UX prompts, and tool-routing behavior.
+  - Public evidence:
+    - issue body says Explore subagents can silently use WebFetch and WebSearch
+    - requested fix is behavioral parity with the main agent's permission model
+    - steps to reproduce are explicitly unreliable
+    - no obvious one-file fix surface is visible from the public issue alone
+    - current scan was degraded by a GitHub secondary rate limit on one search lane, which lowers trust in shortlist ranking
+  - Exact rejection reason: meaningful safety concern, bad micro-bounty shape. The bug is not anchored tightly enough to one clear public-code patch surface.
+
+- GitHub micro-bounty review at `2026-04-18T00:17:00+02:00`: reran research after the freshness gate aged out. GitHub still hit a secondary rate limit on one search lane, so the scan stayed degraded. The fresh shortlist winner was `anthropics/claude-code#33583`, but direct issue review rejected it before implementation because it is a permission-policy / trust-boundary bug with no obvious repo-local micro patch anchor. I treated the refreshed snapshot as not strong enough to publish from, with no implementer activation, no PR, and no Discord notification.
