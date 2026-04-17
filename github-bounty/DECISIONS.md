@@ -204,6 +204,7 @@
 - Snapshot `2026-04-17T15:20:49Z`
   - Finder: refresh was required after the previous snapshot aged past the 45-minute gate. The scan still hit one failed `off-by-one` search lane, but coverage was healthier than the prior degraded run.
   - Reviewer: direct review killed the top-ranked candidate immediately. `coleam00/Archon#1172` looks like a clean low-effort bug on first pass, but the issue thread already contains a repo-owner investigation comment that narrows the exact fix, followed by a repo-owner resolution report naming PR `#1258` as complete. A collaborator then asked whether the issue overlaps with `#1171`, adding duplicate pressure.
+  - Follow-up review at `2026-04-17T17:40:27+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh snapshot, but the strongest candidate was already owned by a maintainer-side PR/resolution path and likely stale or duplicate-tainted, so the snapshot is exhausted without implementation.
 
 - MervinPraison/PraisonAI #1445
