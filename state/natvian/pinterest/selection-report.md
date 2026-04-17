@@ -2,7 +2,7 @@
 
 ## Winners
 
-The winner mix still looks broad on paper, but it is not broad enough in practical publishable terms.
+The winner mix still looks broad on paper, but it is not broad enough in operational terms.
 
 Pinterest winners currently span:
 - `product_hero`: 2
@@ -10,7 +10,7 @@ Pinterest winners currently span:
 - `soft_lifestyle`: 2
 - `education_card`: 3
 
-TikTok winners remain meaningfully more diverse:
+TikTok winners remain more genuinely diversified:
 - `voiceover_product_explainer`: 2
 - `voiceover_comparison`: 2
 - `ugc_like_story`: 1
@@ -19,32 +19,32 @@ TikTok winners remain meaningfully more diverse:
 - `voiceover_story`: 1
 
 The strongest current winners are still:
-- `deodorant-bezna-chyba`, because it is already published, clearly differentiated, and proves that comparison framing works better than repeating another hero-product selection.
+- `deodorant-bezna-chyba`, because it is already published, clearly differentiated, and proves that comparison framing works better than another generic hero-product repeat.
 - `serum-na-oboci-komu-se-vyplati`, because it adds real variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
-- `vanilkova-mlha-kabelka`, because it brings contextual and lifestyle variety instead of another generic benefit-led product post.
+- `vanilkova-mlha-kabelka`, because it brings contextual lifestyle variety instead of another benefit-led product post.
 
 My judgment:
 - TikTok winners are diverse enough for this batch.
-- Pinterest winners are not diverse enough in practical terms, because there are still zero ready-to-queue items, three rate-limited items, three unpublished-target blockers, and the main active fallback winner is still blocked by quality review.
-- So Pinterest diversity is currently stronger in the abstract winner spread than in the real publish-next set.
+- Pinterest winners are still not diverse enough in practical publish-next terms, because there are zero ready items, three rate-limited items, three unpublished-target blockers, and the main active fallback path is still blocked by quality review.
+- Pinterest diversity therefore still looks better in the abstract winner spread than in the actual usable queue.
 
 ## Weak Spots
 
-- Candidate selection is still too narrow around `product_hero` logic, especially when combined with `question_hook` and `existing_product_asset`.
-- `bb-krem-lehke-sjednoceni` is still a weak Pinterest winner in its current active state. It is blocked by quality review, uses a square asset, and keeps the system anchored to a path that is already overrepresented.
-- The social-factory lane counts look balanced, but the practical queue is not. Too much of the Pinterest spread is trapped behind blockers, which means the usable mix is much narrower than the report-level format counts suggest.
-- `education_card` winners inflate Pinterest diversity on paper, but blocked unpublished targets mean they do not help near-term publishing.
-- The current planner recommendation to prefer `product_hero_lane` next is the wrong bias. Recent fingerprints already show enough hero-product coverage, while comparison and contextual lanes would improve real channel variety more.
-- TikTok selection is healthier, but it should still resist sliding back toward more `voiceover_product_explainer` picks just because those are easy to ship.
+- Candidate selection is still too narrow around `product_hero` logic, especially when paired with `question_hook` and `existing_product_asset`.
+- `bb-krem-lehke-sjednoceni` is still a weak active Pinterest winner. It remains blocked by quality review, and it still depends on a product-hero structure that is already overrepresented.
+- There is now a state-integrity problem: `bb-krem-lehke-sjednoceni` shows `render_ready: true` while still carrying `blocked_quality_review` and `quality_gate: needs_revision`. That directly conflicts with the workflow readiness contract and makes winner quality harder to trust.
+- `education_card` winners still inflate Pinterest diversity on paper, but blocked unpublished targets mean they do not improve near-term output.
+- The planner recommendation to prefer `product_hero_lane` next is still the wrong bias. Recent fingerprints already show enough hero-product coverage, while comparison and contextual lanes would improve real channel variety more.
+- TikTok selection is healthier, but it should still avoid sliding back into more `voiceover_product_explainer` choices just because they are easy to ship.
 
 ## Next Candidate Upgrades
 
 Priority order for promotion:
 
 1. **Pinterest comparison or routine lane**
-   - This should be promoted next.
+   - This should still be promoted next.
    - It is underrepresented in practical Pinterest output.
-   - `deodorant-bezna-chyba` is already the clearest proof that comparison framing is more differentiated and commercially useful than another product-hero repeat.
+   - `deodorant-bezna-chyba` remains the clearest proof that comparison framing is stronger and more differentiated than another product-hero repeat.
 
 2. **Pinterest soft-lifestyle or contextual lane**
    - Promote more candidates shaped like `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`.
@@ -55,10 +55,11 @@ Priority order for promotion:
    - Prefer `ugc_like_story`, `voiceover_story`, or `voiceover_comparison` for the next meaningful TikTok lift.
 
 Selection upgrades that would improve the mix:
-- Penalize Pinterest candidates that depend on `existing_product_asset` when the asset is not vertical-native or is already flagged `needs_revision`.
+- Penalize Pinterest candidates that depend on `existing_product_asset` when the active asset is already in a quality-review conflict.
 - Penalize repeated `product_hero + question_hook` combinations after recent coverage.
 - Discount blocked `education_card` winners when judging current winner diversity.
 - Reward publishable diversity more than nominal queue diversity.
+- Treat readiness-contract violations as a hard trust penalty in winner assessment until state is internally consistent again.
 
 Bottom line:
 - TikTok winners are diverse enough.
