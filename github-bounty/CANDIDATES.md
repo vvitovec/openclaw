@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Latest refresh still has not produced a real target. After discarding the recurring Renovate dashboard junk, rejecting `openchoreo/openchoreo#3217` as too multi-surface, and killing `langchain-ai/langchain#36744` on an issue-thread PR collision, the believable shortlist from snapshot `2026-04-17T08:00:45Z` is exhausted.
+A newer snapshot exists now, but it still has not produced a real target. The nominal top candidate `qutebrowser/qutebrowser#8920` died under direct review because the bug appears upstream/QtWebEngine-facing, is explicitly labeled `status: can't reproduce`, and still needs deeper triage rather than a narrow repo-local patch.
 
 ## Last reviewed candidate
 
@@ -74,10 +74,12 @@ Likely supporting evidence lines:
 - `openchoreo/openchoreo#3217` looked better than the scorer's top hit and current public code confirms both protected-resource metadata handlers return `scopes_supported: []`, but the issue still requires coordinated behavior across control-plane metadata, observer metadata, and MCP auth challenge handling. That is too many moving parts for the current micro-bounty bar.
 - `langchain-ai/langchain#36744` is a legitimately small and clear parser bug, but the issue thread already announces open PR `#36843`, so it is no longer fresh bounty surface.
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
+- `qutebrowser/qutebrowser#8920` looked strong on user impact, but public evidence points toward upstream QtWebEngine or environment-specific rendering breakage, and the issue remains in triage rather than at one obvious local fix surface.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
-- The believable shortlist from snapshot `2026-04-17T08:00:45Z` is now exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
-- The next gap is no longer candidate review inside this snapshot. It is obtaining a genuinely new snapshot or a focus change that surfaces stronger repo-owned one-file fixes.
+- Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
+- Newer snapshot `2026-04-17T09:00:14Z` also failed its first real reviewer pass because the top non-dashboard candidate was upstream-looking triage work, not a micro repo fix.
+- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems instead of broad user-impact crashes with unclear ownership.
 
 ## Search gap now fixed
 

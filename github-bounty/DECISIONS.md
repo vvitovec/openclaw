@@ -65,6 +65,19 @@
     - later contributor comment explicitly says they already opened PR `https://github.com/langchain-ai/langchain/pull/36843`
     - direct `gh pr list` search did not surface the PR immediately, but the explicit issue comment is enough to trigger the collision gate
   - Exact rejection reason: excellent bug shape, already claimed by an open PR in the issue thread, so no fresh leverage remains.
+
+- qutebrowser/qutebrowser #8920
+  - URL: https://github.com/qutebrowser/qutebrowser/issues/8920
+  - Finder: latest fresh snapshot ranked this highest because the bug is severe, current, and clearly user-facing.
+  - Reviewer: reject before implementation. Repo ownership is not clean enough for a micro-bounty. The thread itself says it is most likely not a qutebrowser issue, labels it `status: can't reproduce` and `status: needs triage`, and the evidence points toward QtWebEngine / environment-specific rendering behavior rather than one obvious repo-local fix.
+  - Public evidence:
+    - maintainer comment says it is "most likely not a qutebrowser issue, but an issue somewhere else"
+    - labels include `status: can't reproduce` and `status: needs triage`
+    - issue is also labeled `component: QtWebEngine`
+    - reproductions vary across NixOS/Wayland and Arch/X11/Qt versions, which widens the diagnosis surface
+    - current thread is still gathering environment bisect data, not converging on a fix file or patch plan
+    - no open PR collision was found, but ambiguity alone is enough to reject
+  - Exact rejection reason: serious bug, bad bounty. Upstream-looking crash/hang triage with fuzzy ownership and no obvious micro patch surface.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445

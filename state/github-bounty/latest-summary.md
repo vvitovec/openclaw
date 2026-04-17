@@ -1,27 +1,29 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T10:41:10+02:00
-- Input snapshot used: `2026-04-17T08:00:45Z`
-- Snapshot freshness at review: still within the 45-minute window, so no rerun was needed
-- Snapshot health at review: usable but imperfect, one gh search lane had already failed (`off-by-one`) in the source snapshot
-- Finder choice: no further candidate promoted
-- Reviewer verdict: explicit defer after exhausting the believable shortlist
+- Reviewed at: 2026-04-17T11:02:05+02:00
+- Input snapshot used: `2026-04-17T09:00:14Z`
+- Snapshot freshness at review: refreshed this turn
+- Snapshot health at review: clean on paper, no reported search errors
+- Finder choice: `qutebrowser/qutebrowser#8920`
+- Reviewer verdict: reject before implementation
 - Final outcome: no PR created
 
-## Why this turn deferred
+## Why `#8920` was rejected
 
-- The fresh snapshot has now been fully mined for believable top candidates.
-- `Forsakringskassan/designsystem#3` was repository-maintenance bot noise.
-- `openchoreo/openchoreo#3217` was a real bug but not a micro fix because it spans metadata and auth-challenge surfaces.
-- `langchain-ai/langchain#36744` was a real micro bug, but the issue thread already linked open PR `#36843`.
-- That leaves no implementation-worthy candidate from this snapshot.
+- The bug is severe and real enough to matter.
+- But repo ownership is fuzzy and the issue is still in diagnosis.
+- The maintainer explicitly says it is probably not a qutebrowser issue.
+- Labels still say `status: can't reproduce` and `status: needs triage`.
+- The thread is gathering platform and environment evidence across QtWebEngine, Wayland/X11, and distro packaging, not converging on a tiny repo-local patch.
 
 ## Evidence checked this turn
 
-- Reused the still-fresh snapshot instead of rerunning.
-- Confirmed the top three believable paths from the snapshot have all been invalidated for distinct hard reasons: automation noise, non-micro scope, and explicit PR collision.
-- Did not descend into weaker tail candidates once the strong shortlist was exhausted.
+- Reused the newly generated snapshot.
+- Issue `qutebrowser/qutebrowser#8920` is open and user-visible.
+- Maintainer comment says the problem is likely somewhere else.
+- Labels include `component: QtWebEngine`, `status: can't reproduce`, and `status: needs triage`.
+- No open PR collision was found, but the ownership and diagnosis ambiguity already kill it.
 
 ## Next stance
 
-Treat snapshot `2026-04-17T08:00:45Z` as exhausted. The next productive move is a genuinely new snapshot or a focus shift, not more grinding on this one.
+Prefer candidates where the repo clearly owns the defect and public evidence already points to one local fix surface. Avoid upstream-looking rendering crashes until a maintainer or code trail narrows them sharply.

@@ -67,5 +67,9 @@
    - treat issue-thread PR links and assignment requests as hard collision evidence
    - do not rely on search indexing alone for freshness claims
 13. When the top believable shortlist items from a fresh snapshot have all been directly invalidated, record the snapshot as exhausted and stop. Do not keep squeezing weaker tails just to produce motion.
-14. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-15. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+14. Add an upstream-ownership gate before implementation:
+   - reject when maintainers explicitly say the problem is likely elsewhere
+   - reject `can't reproduce` plus `needs triage` crash reports unless public evidence already narrows the fix to one repo-local file
+   - reject environment-sensitive Qt/Chromium/rendering failures that still look like dependency or platform breakage rather than app logic
+15. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+16. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
