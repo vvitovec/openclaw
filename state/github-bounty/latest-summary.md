@@ -55,3 +55,6 @@
   - the issue body proposes multiple different remedies, override, fallback, or auto-detection, instead of one obvious micro patch
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
+- Follow-up at: 2026-04-17T21:40:28+02:00
+- Freshness gate: still inside 45 minutes, no rerun allowed
+- New evidence since last review: none

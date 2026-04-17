@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T19:22:39Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `openclaw/openclaw#68251`, failed because current public code and docs still intentionally default Gemini memory embeddings to `gemini-embedding-001`, while the issue body offers multiple fix directions instead of one defensible repo-local micro patch.
+4. Snapshot `2026-04-17T19:22:39Z` is still the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `openclaw/openclaw#68251`, failed because current public code and docs still intentionally default Gemini memory embeddings to `gemini-embedding-001`, while the issue body offers multiple fix directions instead of one defensible repo-local micro patch.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value

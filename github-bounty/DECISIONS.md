@@ -249,6 +249,7 @@
 - Snapshot `2026-04-17T19:22:39Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
   - Reviewer: reject before implementation. `openclaw/openclaw#68251` looks promising on freshness and issue clarity, but public code does not support the issue's core thesis. The repo intentionally still defaults Gemini memory embeddings to `gemini-embedding-001`, current docs document that default, and config already exposes `memorySearch.model` override. The issue body suggests three materially different fixes, configurable model selection, graceful fallback, or auto-detection, so the actual change surface is solution-ambiguous before any code work.
+  - Follow-up review at `2026-04-17T21:40:28+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on root-cause anchoring, solution ambiguity, and insufficient public evidence of a real repo bug before implementation, so the snapshot is exhausted without implementation.
 
 - Snapshot `2026-04-17T17:15:45Z`
