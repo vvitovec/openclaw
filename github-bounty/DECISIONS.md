@@ -241,6 +241,11 @@
   - Reviewer: reject before implementation. `anthropics/claude-code#50070` is much crisper than the prior web-only candidate, but it still fails the repo-ownership gate. The issue body suggests a tiny Windows `mkdir` regression, yet direct public repo inspection did not reveal the actual Bash/session-env runtime, any visible `session-env` code path, or a clear patch file to validate. The public repository surface looks mostly like plugins and issue-automation scripts rather than the product runtime implicated by the bug.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on public code anchoring, repo ownership clarity, and patch verifiability before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T19:01:05Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
+  - Reviewer: reject before implementation. `dotnet/runtime#96798` is a bad fit for the micro-bounty bar. It is an old `Known Build Error` issue in giant CI infrastructure, centered on intermittent Azure/PipelineArtifact hostname resolution and recurring hosted-build noise rather than one obvious repo-local micro patch. The issue thread and labels frame it as long-lived infra triage, not as a fresh, mergeable tiny fix.
+  - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on scope, infrastructure ownership, age/staleness, and patch anchoring before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.

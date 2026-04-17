@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#50070` died under reviewer because the report is Windows-specific and crisp while the public repository still does not expose the actual Bash/session-env implementation surface. That leaves no defendable repo-local micro patch from public evidence. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `dotnet/runtime#96798` died under reviewer because it is an old known build-infrastructure error in a huge repo with repeated Azure-hosted failures, not a defendable micro patch surface. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #50070
-- URL: https://github.com/anthropics/claude-code/issues/50070
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T18:40:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: dotnet/runtime #96798
+- URL: https://github.com/dotnet/runtime/issues/96798
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T19:01:05Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue itself is crisp and user-visible, but the proposed mkdir root cause is still reporter inference rather than repo-anchored evidence
-  - direct public repo inspection did not reveal any `session-env` implementation, Windows Bash executor code, or even a clear `mkdirSync`/equivalent patch surface to validate against
-  - the public repository currently looks dominated by plugins, scripts, and issue automation rather than the product runtime implicated by the bug
-  - without a visible code anchor, this fails the repo-ownership and patch-verifiability gates even if the symptom is real
+  - the issue is a long-running `Known Build Error` in build/test infrastructure, not a crisp repo-owned product bug with one obvious local fix
+  - public evidence points to flaky or environment-dependent Azure/PipelineArtifact host resolution against `vsblobprodcus3.vsblob.visualstudio.com`, which is exactly the kind of infra surface the micro-bounty bar should avoid
+  - the issue is old, broad, and explicitly tracked as recurring CI noise rather than a fresh, high-leverage patch opportunity
+  - a repo member already removed `blocking-clean-ci` after the failures stopped for a period, which weakens urgency and fix anchoring further
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
