@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#50058` died under reviewer because the issue is a vague web-only personal-skills visibility complaint with no logs, no concrete repro, and no public evidence that narrows it below product/back-end or account-scope behavior. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#50070` died under reviewer because the report is Windows-specific and crisp while the public repository still does not expose the actual Bash/session-env implementation surface. That leaves no defendable repo-local micro patch from public evidence. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #50058
-- URL: https://github.com/anthropics/claude-code/issues/50058
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T18:00:42Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: anthropics/claude-code #50070
+- URL: https://github.com/anthropics/claude-code/issues/50070
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T18:40:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is web-only and framed as personal skills in the customize tab not being reachable, which immediately points toward product/account/back-end scope ambiguity rather than one visible local file
-  - there are no logs, no concrete last-working version, and the reproduction is only "asking Claude to pull all my personal skills"
-  - public evidence does not narrow the failure to client rendering, indexing, permission filtering, sync, or prompt/path resolution, so there is no clear patch anchor
-  - in this repo shape, hidden web/product plumbing plus missing issue detail is enough to kill it before coding
+  - the issue itself is crisp and user-visible, but the proposed mkdir root cause is still reporter inference rather than repo-anchored evidence
+  - direct public repo inspection did not reveal any `session-env` implementation, Windows Bash executor code, or even a clear `mkdirSync`/equivalent patch surface to validate against
+  - the public repository currently looks dominated by plugins, scripts, and issue automation rather than the product runtime implicated by the bug
+  - without a visible code anchor, this fails the repo-ownership and patch-verifiability gates even if the symptom is real
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

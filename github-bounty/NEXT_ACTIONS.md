@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T18:00:42Z` is now the freshest reviewed snapshot and is already exhausted as of `2026-04-17T20:20:26+02:00`. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `anthropics/claude-code#50058`, failed because public evidence never narrowed it below vague web/product personal-skills visibility behavior with no obvious one-file patch anchor.
+4. Snapshot `2026-04-17T18:40:46Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `anthropics/claude-code#50070`, failed because the symptom was crisp but public repo code still did not expose the implicated Bash/session-env runtime or any obvious one-file patch anchor.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
