@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest snapshot still has not produced a real target. Its top hit `cline/kanban#357` died under direct review because the issue is mostly docs/distribution drift: public repo code already declares `engines.node >=22`, while the report points at an external docs page claiming Node 18+ and install instructions that say `npm i -g cline` rather than the repo's published package `kanban`.
+The newest snapshot still has not produced a publishable target. After killing `cline/kanban#357`, the next strongest live candidate `coleam00/Archon#1102` also died at final validation: the patch thesis is good, but this environment lacks `bun`, Archon commits `bun.lock`, and without a lockfile update plus bun-based repo verification the diff is incomplete.
 
 ## Last reviewed candidate
 
@@ -77,13 +77,15 @@ Likely supporting evidence lines:
 - `qutebrowser/qutebrowser#8920` looked strong on user impact, but public evidence points toward upstream QtWebEngine or environment-specific rendering breakage, and the issue remains in triage rather than at one obvious local fix surface.
 - `anthropics/claude-code#49830` is focus-aligned and user-visible, but the issue itself points to GitHub App subscription or server-side routine-trigger wiring. That is platform/integration work, not a clean repo-local one-file fix.
 - `cline/kanban#357` is real and current, but public repo code already advertises Node 22 via `package.json` engines. What remains is external docs and packaging-message drift, not a clearly high-value repo-local micro patch.
+- `coleam00/Archon#1102` is the cleanest bug in the current snapshot and likely does want a tiny dependency bump plus regression test, but Archon pins `telegramify-markdown@1.3.2` in committed `bun.lock`. Without `bun`, the patch cannot be fully locked or repo-tested here, so it fails the verification gate.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
 - Snapshot `2026-04-17T09:00:14Z` failed its first real reviewer pass because the top non-dashboard candidate was upstream-looking triage work, not a micro repo fix.
 - Snapshot `2026-04-17T09:15:44Z` failed its first real reviewer pass because the top focus-aligned candidate appears to depend on GitHub App subscription or service wiring outside a narrow repo-local patch.
-- Snapshot `2026-04-17T09:40:50Z` also failed its first real reviewer pass because the top hit was mostly docs/distribution drift rather than a clearly exceptional repo-code fix.
-- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems instead of platform/integration failures or docs-surface mismatches.
+- Snapshot `2026-04-17T09:40:50Z` first failed on `cline/kanban#357` because the top hit was mostly docs/distribution drift rather than a clearly exceptional repo-code fix.
+- The same snapshot's next-best candidate `coleam00/Archon#1102` survived review longer, but died at final validation because the repo's bun-locked dependency state could not be updated or tested from this environment.
+- The next gap is still stronger repo-owned one-file fixes, ideally inside focus-aligned ecosystems and verifiable on this machine without missing toolchain boundaries.
 
 ## Search gap now fixed
 

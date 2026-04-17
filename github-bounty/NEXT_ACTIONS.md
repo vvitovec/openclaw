@@ -79,5 +79,9 @@
    - reject when public repo code already encodes the correct behavior or requirement and the reported mismatch mainly lives in external docs, package naming, or install messaging
    - reject when the likely patch is just version-floor wording unless the repo-owned docs change is clearly the canonical user entry point and the value is unusually high
    - reject when issue instructions and current repo packaging already disagree in ways that make fix ownership ambiguous
-17. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-18. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+17. Add a toolchain-lock gate before publishing:
+   - reject dependency-bump candidates when the repo commits a package-manager lockfile that cannot be updated from the current environment
+   - reject if the repo's primary test runner or installer is missing and there is no equally credible local verification path
+   - treat independent package repros as supporting evidence, not as a substitute for repo-level lock/test validation
+18. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+19. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

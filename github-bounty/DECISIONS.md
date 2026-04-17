@@ -102,6 +102,19 @@
     - current `main` `package.json` says `"engines": { "node": ">=22" }`
     - no open PR collision was found, but the most obvious fix is still docs-surface correction rather than a high-value code change
   - Exact rejection reason: real mismatch, weak bounty. Public repo already encodes the real runtime floor, so what remains is docs/package-message drift, which is too cosmetic and too unclear in ownership to clear the current bar.
+
+- coleam00/Archon #1102
+  - URL: https://github.com/coleam00/Archon/issues/1102
+  - Finder: after rejecting `cline/kanban#357`, this was the strongest remaining live candidate in the same fresh snapshot. The report is crisp, labeled `bug` and `effort/low`, names the exact dependency, shows a minimal repro, and points to an upstream fix already released in `telegramify-markdown@1.3.3`.
+  - Reviewer: survived initial challenge. Repo ownership is clear, no soft claim or PR collision was found, the likely diff is tiny, and the value is user-visible because current Telegram workflow notifications lose formatting and log warnings.
+  - Implementer: created a disposable clone, drafted the minimal patch shape, and confirmed the repo state that matters:
+    - `packages/adapters/package.json` still pins `telegramify-markdown` as `^1.3.0`
+    - `packages/adapters/src/chat/telegram/markdown.test.ts` exists and can host the regression test
+    - committed `bun.lock` currently resolves `telegramify-markdown@1.3.2`
+    - independent package-level repro confirmed `1.3.2` produces invalid `"\\> hi\\\\.\n"`
+    - independent package-level repro confirmed `1.3.3` produces valid `"> hi\\.\n"`
+  - Final-validator-equivalent conclusion: REJECT.
+  - Exact rejection reason: the patch is not publishable from this environment. Archon commits `bun.lock`, but this machine has no `bun`, so the dependency resolution cannot be updated in the repo lockfile and the repo's own bun-based tests cannot be run. A `package.json`-only PR would be incomplete and weakly verified relative to the blast radius.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445
