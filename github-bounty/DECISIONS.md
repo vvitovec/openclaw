@@ -186,6 +186,12 @@
   - Follow-up review at `2026-04-17T08:00:34+02:00`: snapshot was still fresh enough that no rerun was required by policy, but it remained degraded enough that no new candidate could be responsibly promoted from it.
   - Exact defer reason: infrastructure-degraded scan via repeated 504 search failures. Freshness is not enough when several search slices never returned.
 
+- Snapshot `2026-04-17T06:21:10Z`
+  - Finder: this was the healthier `gh-auth` refresh that surfaced `moltis-org/moltis#760` as the top candidate.
+  - Reviewer: direct validation killed the candidate, but the scan itself remains the freshest usable input.
+  - Follow-up review at `2026-04-17T08:23:57+02:00`: no rerun was allowed yet because the snapshot was still inside the 45-minute freshness window, and no stronger candidate had emerged from the already-reviewed shortlist.
+  - Exact defer reason: fresh snapshot, no new public evidence, and no remaining candidate that clears the current bar.
+
 ## Scan health rules in force
 
 - Preserve the previous valid shortlist when a run degrades with rate limits, repeated 403s, or repeated 5xx search failures.

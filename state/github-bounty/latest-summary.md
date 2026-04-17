@@ -1,29 +1,24 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T08:20:46+02:00
+- Reviewed at: 2026-04-17T08:23:57+02:00
 - Input snapshot used: `2026-04-17T06:21:10Z`
-- Snapshot freshness at review: refreshed this turn
-- Snapshot health at review: usable but not perfect, one gh search lane failed (`off-by-one`)
-- Finder choice: `moltis-org/moltis#760`
-- Reviewer verdict: reject before implementation
-- Final outcome: no PR created
+- Snapshot freshness at review: still fresh enough, no rerun required yet
+- Snapshot health at review: unchanged from prior pass
+- Finder choice: no candidate worth implementation from current evidence
+- Final outcome: explicit defer, no PR created
 
-## Why `#760` was rejected
+## Why no candidate advanced this turn
 
-- The issue looked strong from the snapshot: fresh, concrete, active repo, apparently tiny fix.
-- Direct public-code review killed it.
-- Current `main` already strips `$schema` before Draft 2020-12 preflight in `crates/providers/src/openai_compat/schema_normalization.rs`.
-- Merged PR `#746` is explicitly about sanitizing tool schemas regardless of JSON Schema draft and its QA notes specifically mention eliminating the same warning path.
-- That makes `#760` look stale, already fixed on `main`, or dependent on unreleased packaging rather than a clean patch-ready repo bug.
+- The freshest usable snapshot was only a few minutes old.
+- The top candidate from that snapshot, `moltis-org/moltis#760`, was already killed on direct review as stale / already-fixed on `main`.
+- No other validated candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 
-## Evidence checked this turn
+## Reviewer stance
 
-- Ran refreshed research scan via `scripts/github-bounty-research.sh`.
-- Scan completed with one secondary-rate-limit-related search failure and produced a new snapshot.
-- Issue `moltis-org/moltis#760` is open and has no open PR directly claiming it.
-- Current `main` file `crates/providers/src/openai_compat/schema_normalization.rs` removes `$schema` before preflight.
-- Merged PR `moltis-org/moltis#746` already covers draft-07 schema sanitization and cites the same warning path in its QA notes.
+- Do not rerun inside the freshness window just to create motion.
+- Do not relitigate already-killed shortlist items without materially new public evidence.
+- Prefer explicit defer over weak candidate churn.
 
 ## Next stance
 
-Do not treat fresh issue timestamps as enough. For refreshed shortlist items, inspect current `main` and merged PR history before considering implementation.
+Wait until the current snapshot ages past 45 minutes or new public evidence appears, then run the next search/validation pass.

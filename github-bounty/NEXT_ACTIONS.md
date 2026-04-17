@@ -11,7 +11,8 @@
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
 3. The refresh gate has now been satisfied with a healthier `gh-auth` scan, but scorer output still needs direct code validation before trust.
-4. Expand search again only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
+4. Until the current snapshot ages past 45 minutes or materially new public evidence appears, do not rerun and do not recycle already-killed shortlist items.
+5. Expand search again only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
 5. Add an already-fixed gate before implementation:
    - inspect current `main` for the complained-about code path
    - search merged PRs for the exact warning, error string, or root-cause phrasing
