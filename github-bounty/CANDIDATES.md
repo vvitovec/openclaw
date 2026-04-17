@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a cleaner shortlist, but its top hit `godotengine/godot#118684` died under reviewer because the exact fix surface is already owned by an open PR. A member comment on the issue explicitly points to `#118695`, and direct PR search confirms that PR is already open with title `Fix GLES3 scene shader int literal type errors for WebGL`. That makes the remaining shortlist tails a bad bet for this snapshot.
+The newest refreshed snapshot produced a fresh focus-aligned shortlist, but its top hit `anthropics/claude-code#49987` died under reviewer because it is duplicate-tainted desktop-app behavior with no clear patch anchor in public repo code. The issue is against blank-window behavior after laptop sleep/wake inside the Claude desktop app on Windows, while duplicate automation already points to older nearby issues and the public repository does not expose an obvious desktop wake/reconnect implementation surface to defend a micro patch. That makes the weaker tails a bad bet for this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: godotengine/godot #118684
-- URL: https://github.com/godotengine/godot/issues/118684
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T20:43:54Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: anthropics/claude-code #49987
+- URL: https://github.com/anthropics/claude-code/issues/49987
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T21:20:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is real and current, but a member comment already says the failing locations are being fixed by `#118695`
-  - direct PR search confirms open PR `godotengine/godot#118695` titled `Fix GLES3 scene shader int literal type errors for WebGL`
-  - that is a hard collision on the exact fix path, so there is no fresh leverage left
-  - because the strongest candidate already fails on collision alone, there is no reason to squeeze weaker tails from this snapshot
+  - the issue is user-visible and focus-aligned, but it targets Windows desktop app sleep/wake behavior rather than one clearly exposed repo-local file
+  - duplicate automation already points to older issues `#23637`, `#21803`, and `#49551`, which makes this surface duplicate-tainted before any coding
+  - the reporter's own fix sketch is still inference about WebSocket reconnect and rendered-state clearing, not repo-anchored evidence tied to one visible local module
+  - direct PR search found no exact patch PR, but missing collision is not enough when repo ownership and patch anchoring are still weak
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

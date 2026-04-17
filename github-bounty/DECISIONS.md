@@ -264,6 +264,11 @@
   - Follow-up review at `2026-04-17T23:00:28+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh snapshot, but the strongest candidate failed immediately on hard PR collision, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T21:20:43Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. The new scan was somewhat healthier again, with only one failed `off-by-one` search lane.
+  - Reviewer: reject before implementation. `anthropics/claude-code#49987` is focus-aligned and user-visible, but it fails the micro-bounty bar on duplicate taint and public-code anchoring. The issue targets blank-window behavior inside the Claude desktop app after Windows sleep/wake, duplicate automation immediately points to older nearby issues `#23637`, `#21803`, and `#49551`, and the public repo does not expose one obvious desktop wake/reconnect module that would support a defensible micro patch.
+  - Exact defer reason: fresh snapshot, but the strongest candidate failed on duplicate pressure, repo ownership clarity, and missing patch anchor before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.
