@@ -5,8 +5,8 @@
 1. **Cleanser foam, evening reset routine**
    - Lane: `routine_lane`
    - Format choice: Pinterest `comparison_or_routine`, TikTok `voiceover_routine`
-   - Why this is next: trend-scout still identifies cleanser as the clearest underused lane, and the workflow explicitly says the cleanser retry must be materially different, with a true vertical routine composition instead of the reused square product shot.
-   - Product/destination coupling: tie the brief directly to the live cleanser product page. Keep it as a step-by-step evening reset with real routine utility, not a generic explainer and not a homepage fallback.
+   - Why this is next: routine is still underused, and the workflow explicitly says the cleanser retry must be materially different, with a true vertical routine composition instead of the reused square product shot.
+   - Product/destination coupling: tie the brief directly to the live cleanser product page. Keep it as a step-by-step evening reset with real routine utility, not a generic explainer and not a `natvian.com` fallback.
 
 2. **Brow serum, sparse-brow fit angle**
    - Lane: `ugc_like_story_lane`
@@ -17,14 +17,14 @@
 3. **Vanilla mist, transition-moment utility with tighter mobile-first copy**
    - Lane: `seasonal_or_context_lane`
    - Format choice: Pinterest `soft_lifestyle`, TikTok `voiceover_story`
-   - Why this is next: vanilla mist still gives useful context-led diversification, but only if the next brief avoids the fragile handbag-repeat version and uses shorter, fully complete, brand-clear copy that reads cleanly on smaller screens.
-   - Product/destination coupling: send directly to `https://natvian.com/product/organic-vanilla-mist`, with framing around commute refresh, desk reset, after-work reset, gifting, or a small daily ritual. Keep overlay and body copy short, final, and clearly tied to Natvian’s product context.
+   - Why this is next: seasonal/context is still underused, and vanilla mist is the cleanest live fit if the next pass avoids the fragile handbag-repeat version.
+   - Product/destination coupling: send directly to `https://natvian.com/product/organic-vanilla-mist`, with framing around commute refresh, desk reset, after-work reset, gifting, or a small daily ritual. Keep overlay and body copy short, complete, and easy to read on mobile.
 
 4. **Natural deodorant adaptation education, only with a real public explainer URL**
    - Lane: `education_lane`
    - Format choice: Pinterest `education_card`, TikTok `voiceover_education`
    - Why this is next: education is still underused in the lane mix, but the workflow explicitly blocks education pins until they point to a live public URL.
-   - Product/destination coupling: use `prirodni-deodorant-adaptace` only if there is a real explainer or published editorial destination. Do not route this brief to `natvian.com` as a generic fallback.
+   - Product/destination coupling: use `prirodni-deodorant-adaptace` only if there is a real public explainer or published editorial destination. Do not route this brief to `natvian.com` just to satisfy lane balance.
 
 5. **BB cream, lighter-coverage ordinary-day decision support**
    - Lane: `comparison_lane`
