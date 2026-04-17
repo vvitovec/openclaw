@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `siropkin/budi#201` died under reviewer because it is a roadmap control-plane issue, not a bug with a micro patch surface. The issue body is explicitly the GitHub-native control plane for the 8.1 roadmap, with ordered milestone work, release gates, and instructions for the next agent. That makes the weaker tails a bad bet for this snapshot too, because the top scorer already failed on category and shortlist quality.
+The newest refreshed snapshot produced a fresh shortlist, but its only reviewer-ready hit `carina-rs/carina#1990` still died under reviewer because the issue's own implementation sketch widens it beyond a clean micro patch. The bug is real and repo-owned, but it asks for shared upstream-export resolution logic, validate-time error promotion, graceful fallback behavior, and new tests around directory parsing and exports discovery. That is too much moving surface for the current bar, especially from an off-focus 47-star repo.
 
 ## Last reviewed candidate
 
-- Repo / issue: siropkin/budi #201
-- URL: https://github.com/siropkin/budi/issues/201
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T22:40:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: carina-rs/carina #1990
+- URL: https://github.com/carina-rs/carina/issues/1990
+- Finder verdict: only reviewer-ready candidate from snapshot `2026-04-17T23:00:44Z`, so it was the only item worth direct attack before trusting the snapshot.
 - Reviewer kill shot:
-  - the issue is labeled `type:meta` and `track:product`, and its body explicitly says it is the GitHub-native control plane for the Budi 8.1 roadmap
-  - public comments are owner-authored execution prompts and roadmap updates, not bug triage or fix anchoring
-  - current public repo surface may be active and healthy, but that does not matter because there is no defect claim, no tiny corrective diff, and no PR-worthy bug thesis here
-  - direct PR search only surfaced unrelated roadmap/ADR work, which reinforces that this is planning/execution surface rather than bounty material
+  - the issue is clear and repo-owned, but the requested change is not obviously micro. The issue itself says the logic should move into shared core handling so `validate`, `plan`, `apply`, and LSP diagnostics can all reuse it
+  - public code confirms upstream-state warnings and cross-file upgrade behavior already span parser/config-loader territory, which means the smallest defensible patch likely touches shared parsing/loading logic plus tests, not one tiny local branch
+  - value is decent DX, but not disproportionately high enough to justify a broader parser/resolver change from an off-focus, low-signal repo
+  - direct PR search found no collision, but missing collision is irrelevant when scope and verification economics already fail the bar
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

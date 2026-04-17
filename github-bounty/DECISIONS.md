@@ -285,6 +285,11 @@
   - Reviewer: reject before implementation. `siropkin/budi#201` is not a bug report at all. It is a roadmap control issue labeled `type:meta` and `track:product`, with execution order, release gates, milestone rules, and owner-authored prompt/comments for future agents.
   - Exact defer reason: fresh but mildly degraded snapshot, and the strongest candidate failed immediately on category. This is planning/control-plane surface, not micro-bounty patch material, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T23:00:44Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. The new scan still lost one `off-by-one` search lane to rate limiting and produced only one reviewer-ready shortlist item.
+  - Reviewer: reject before implementation. `carina-rs/carina#1990` is a real bug with clear repo ownership, but it still fails the micro-bounty bar. The issue's own implementation sketch says the logic should move into shared core handling so `validate`, `plan`, `apply`, and LSP diagnostics can share it, and public code confirms existing upstream-state validation/warning behavior already spans parser plus config-loader surfaces.
+  - Exact defer reason: fresh but mildly degraded snapshot, and the strongest candidate failed on scope, value density, and verification economics before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.

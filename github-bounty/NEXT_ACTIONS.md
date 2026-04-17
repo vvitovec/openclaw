@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T22:40:46Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `siropkin/budi#201`, failed immediately because it is a roadmap control-plane issue labeled `type:meta`, not a defect with any micro-patch surface.
+4. Snapshot `2026-04-17T23:00:44Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its only reviewer-ready hit, `carina-rs/carina#1990`, still failed because the issue itself widens the fix into shared parser/config-loader behavior and reuse across `validate`, `plan`, `apply`, and LSP, which is too broad for the current micro-bounty bar.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -114,9 +114,13 @@
    - reject when a bug only reproduces behind a proxy or custom base URL and disappears under `/debug` or another alternate execution path
    - reject when the issue's own theory depends on env propagation differences, wrapped provider behavior, or hidden request routing rather than one visible local file
    - reject unless public code or maintainer comments quickly narrow the failure to a single repo-owned module with no proxy-specific ambiguity
-22. Add a shortlist-shape gate after refresh:
+22. Add a shared-surface gate before implementation:
+   - reject when the issue's own fix sketch says the logic should be moved into shared core handling for multiple commands or runtimes
+   - reject when public code shows the current behavior already spans parser plus loader/resolver surfaces, even if the symptom sounds like one missing validate check
+   - reject parser/resolver/LSP reuse work unless the diff is still obviously one-file and verification remains tiny
+23. Add a shortlist-shape gate after refresh:
    - if the top believable candidate is docs-only drift, explicit feature work, obviously non-micro compiler/runtime work, already claimed by an open PR/member fix comment, or blocked by large-surface verification requirements like API-key-gated repro in a huge repo, mark the snapshot exhausted and stop
    - do not keep squeezing weaker tails once the best item already fails the bar on category, collision, or verification economics alone
    - prefer waiting for a genuinely new candidate over generating duplicate rejection churn
-23. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+24. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
 24. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
