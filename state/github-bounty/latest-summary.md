@@ -55,3 +55,9 @@
   - public evidence does not narrow the fault below a broad async image-loading / layout-timing surface
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
+
+## Follow-up Freshness Check
+
+- Checked at: 2026-04-17T19:40:28+02:00
+- Decision: no rerun
+- Reason: snapshot `2026-04-17T17:20:43Z` was still inside the 45-minute freshness window and no new public evidence justified re-opening exhausted tails

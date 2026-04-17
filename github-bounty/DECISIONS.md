@@ -226,6 +226,7 @@
 - Snapshot `2026-04-17T17:20:43Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, but the new scan was again degraded by a GitHub secondary rate limit and still lost one `off-by-one` search lane.
   - Reviewer: reject before implementation. `mozilla-mobile/firefox-ios#33141` is a user-visible bug, but the public evidence only narrows it to an intermittent image-sizing glitch after stories refresh plus fast scrolling. The issue lacks concrete device/build/version anchors, another tester explicitly reported non-repro, and the visible failure surface spans async image loading, caching, collection/card reuse, and layout timing rather than one obvious local file.
+  - Follow-up review at `2026-04-17T19:40:28+02:00`: the snapshot was still inside the freshness window, so no rerun was allowed. No new public evidence appeared, and the snapshot remained exhausted.
   - Exact defer reason: fresh but degraded snapshot, and the strongest candidate failed on issue clarity, patch anchoring, and merge confidence before implementation, so the snapshot is exhausted without implementation.
 
 - Snapshot `2026-04-17T17:15:45Z`
