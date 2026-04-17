@@ -19,7 +19,7 @@ TikTok still has the stronger practical spread:
 - `voiceover_story`: 1
 
 Strongest current winners:
-- `deodorant-bezna-chyba`, because it is the clearest live proof that comparison framing works on both Pinterest and TikTok, with published status on both channels and a strong visual/format match.
+- `deodorant-bezna-chyba`, because it is the clearest live proof that comparison framing works on both Pinterest and TikTok, with published status on both channels and strong format fit.
 - `serum-na-oboci-komu-se-vyplati`, because it adds real cross-platform variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
 - `vanilkova-mlha-kabelka`, because it adds contextual lifestyle coverage instead of another plain hero-product post.
 
@@ -34,7 +34,7 @@ Current judgment:
 - Candidate selection is still too narrow around `product_hero` choices, especially when combined with `question_hook` and `existing_product_asset`.
 - `bb-krem-lehke-sjednoceni` remains the main weak point. It is still the active Pinterest fallback even though it is blocked by quality review and has no publish-safe asset ready.
 - The readiness contract is now more honest because `render_ready` is `false`, but the selector is still overcommitting to the same low-leverage fallback instead of shifting priority to stronger lanes.
-- The active BB cream asset is also under review cooldown, so the system already knows this path is unchanged and weak. That makes repeated winner preference here even less justified.
+- The active BB cream asset is under review cooldown with unchanged-asset cache state, so this path is both known and weak. That makes repeated winner preference here even less justified.
 - Pinterest format diversity is overstated by `education_card` candidates that remain blocked behind unpublished targets.
 - The current selector bias still favors safe hero-product continuity over stronger comparison, routine, and contextual winners.
 - TikTok is healthier, but it should still avoid drifting into more `voiceover_product_explainer` picks just because they are easiest to ship from existing assets.
