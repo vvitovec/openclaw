@@ -31,6 +31,18 @@
 - Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, or too close to feature work.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
+- github/copilot-cli #2790
+  - URL: https://github.com/github/copilot-cli/issues/2790
+  - Finder: latest refreshed shortlist surfaced this as the strongest candidate because it is squarely inside the current AI/MCP focus, the report is very fresh, the reproduction is concrete, the user provides protocol-level evidence, and the apparent fix size initially looked small.
+  - Reviewer: reject before implementation. Even though the symptom is crisp, the root cause is not. Public evidence supports several materially different explanations: HTTP transport being mislabeled as SSE, fallback-path selection being wrong, MCP initialize negotiation being wrong, or session/bootstrap behavior being wrong. The issue body itself says the endpoint works under Codex CLI and hints at possible SSE fallback behavior, but that is still diagnosis, not a narrow proven patch path.
+  - Public evidence:
+    - issue reports `type:http` being surfaced as `Type: sse` with `SSE error: Non-200 status code (400)`
+    - issue includes direct probe evidence showing POST initialize succeeds while GET-style access fails with invalid session
+    - issue references related issue `#1360`, which points to broader streamable-HTTP/session behavior in the same repo family
+    - no open PR directly claiming `#2790` or the Figma Desktop MCP path was found
+    - direct code search did not immediately reveal a single obvious local fix surface from public evidence alone
+  - Exact rejection reason: high-signal bug, but still too diagnosis-heavy. Good issue to debug, bad issue to bet a micro-bounty PR on right now.
+
 - keycloak/keycloak #44591
   - URL: https://github.com/keycloak/keycloak/issues/44591
   - Finder: freshest healthy-enough `gh-auth` refresh surfaced this as the strongest candidate because the bug is user-visible, the repo is active and clearly owned, the issue is labeled `kind/bug` and `help wanted`, and on the surface the change looked like a tiny display formatting fix.

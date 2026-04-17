@@ -1,28 +1,28 @@
 # GitHub Micro-Bounty Snapshot
 
-- Reviewed at: 2026-04-17T08:40:38+02:00
-- Input snapshot used: `2026-04-17T06:40:55Z`
+- Reviewed at: 2026-04-17T09:00:25+02:00
+- Input snapshot used: `2026-04-17T07:00:43Z`
 - Snapshot freshness at review: refreshed this turn
 - Snapshot health at review: usable but imperfect, one gh search lane failed (`off-by-one`) after secondary rate limiting
-- Finder choice: `keycloak/keycloak#44591`
+- Finder choice: `github/copilot-cli#2790`
 - Reviewer verdict: reject before implementation
 - Final outcome: no PR created
 
-## Why `#44591` was rejected
+## Why `#2790` was rejected
 
-- The issue is real and user-visible.
-- But the solution path is not cleanly micro.
-- Public comments already show several plausible fixes: UI render formatting, timestamp annotation support in user-profile, or field-type/configuration changes.
-- That ambiguity is enough to fail the reviewer gate even without an open PR collision.
+- The symptom is crisp and the reproduction is good.
+- But the actual failing layer is still too ambiguous for a micro-bounty patch bet.
+- Public evidence supports several possible causes: transport misclassification, bad fallback choice, HTTP negotiation, or streamable-HTTP/session handling.
+- That is diagnosis-heavy bug work, not a clean one-file micro fix from current public evidence.
 
 ## Evidence checked this turn
 
 - Ran refreshed research scan via `scripts/github-bounty-research.sh`.
 - Scan completed with one gh search lane failure and produced a new snapshot.
-- Issue `keycloak/keycloak#44591` is still open.
-- No open PR directly claiming `#44591` was found.
-- Contributor discussion shows multiple materially different candidate fixes, not one narrow agreed patch path.
+- Issue `github/copilot-cli#2790` is open and has no open PR directly claiming it.
+- Related issue `#1360` exists for streamable-HTTP/session behavior in the same repo family.
+- Public code search did not quickly reveal one obvious local fix surface.
 
 ## Next stance
 
-Prefer candidates where the issue body and comments converge on one obvious local fix. Reject visible bugs whose public discussion still leaves the real fix surface ambiguous.
+Prefer candidates whose public evidence narrows quickly to one obvious fix layer. Reject bugs that still require significant diagnosis before a defensible micro patch can even be scoped.

@@ -65,9 +65,10 @@ Likely supporting evidence lines:
 
 ## Current search gap
 
-- The newest `gh-auth` refresh produced a larger shortlist, but the top candidate still died immediately under reviewer pressure.
-- `keycloak/keycloak#44591` looked attractive on impact and repo quality, but issue comments already reveal multiple plausible fix paths: render-time formatting in the admin UI, profile annotation support, or user-profile field-type configuration. That ambiguity makes it a bad micro-bounty despite the visible bug.
-- `moltis-org/moltis#760` also remains dead because current `main` already contains merged PR `#746` for the same draft-07 schema-normalization warning path.
+- The newest `gh-auth` refresh again produced a plausible top candidate, but it still died under reviewer pressure.
+- `github/copilot-cli#2790` is fresh and high-signal, but the public evidence still leaves the actual fault line ambiguous: transport misclassification, bad negotiation, fallback logic, or session/bootstrap behavior. That is too much uncertainty for a micro-bounty.
+- `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
+- `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - The next gap is still better direct validation of refreshed shortlist items before trusting scorer output.
 
