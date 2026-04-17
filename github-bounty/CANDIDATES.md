@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot again produced a fresh shortlist, but its top hit `anthropics/claude-code#49967` died immediately under reviewer because it is a `needs-info` Windows Desktop launch failure with no logs, no concrete repro, and no public evidence that narrows the bug to a micro repo-local fix. That already makes the weaker tails a bad bet for this workflow, especially from a degraded rate-limited scan.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `coleam00/Archon#1172` died immediately under reviewer because the repo owner already posted a completed resolution report pointing to PR `#1258`, and a collaborator now suspects the issue may duplicate `#1171`. That already makes the weaker tails a bad bet for this workflow until something materially cleaner appears.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #49967
-- URL: https://github.com/anthropics/claude-code/issues/49967
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T14:40:53Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: coleam00/Archon #1172
+- URL: https://github.com/coleam00/Archon/issues/1172
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T15:20:49Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the title is just `[BUG]`, and the issue is labeled `needs-info`, which is already weak issue shape
-  - the body is a sparse Windows Desktop launch failure report with no logs, no actionable repro, and no narrowed failing module
-  - labels include `area:desktop` and `platform:windows`, while the likely fix surface is not made visible in public code from the issue alone
-  - for this workflow, no logs + no repro + no obvious one-file repo-owned fix surface is enough to kill it before coding
+  - owner comment already includes a complete root-cause analysis, implementation plan, and then a follow-up resolution report naming PR `#1258`
+  - the issue is now likely stale or duplicate-tainted, because a collaborator explicitly asked whether it overlaps with `#1171`
+  - even though the bug shape is crisp, the exact fix surface is already owned and reported as complete by the repo itself
+  - for this workflow, maintainer-owned PR + possible duplicate pressure is enough to kill it before coding
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
