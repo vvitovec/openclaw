@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `mozilla-mobile/firefox-ios#33141` died under reviewer because the issue is an intermittent fast-scroll image-sizing glitch in a large iOS UI surface with no clear local fix anchor, sparse environment info, and active non-repro evidence. That makes the weaker tails a bad bet for this degraded snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#50058` died under reviewer because the issue is a vague web-only personal-skills visibility complaint with no logs, no concrete repro, and no public evidence that narrows it below product/back-end or account-scope behavior. That makes the weaker tails a bad bet for this degraded snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: mozilla-mobile/firefox-ios #33141
-- URL: https://github.com/mozilla-mobile/firefox-ios/issues/33141
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T17:20:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: anthropics/claude-code #50058
+- URL: https://github.com/anthropics/claude-code/issues/50058
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T18:00:42Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the symptom is intermittent and tied to stories refresh timing plus fast scrolling, which already widens the failure across image loading, caching, reuse, and layout timing
-  - the issue is missing basic reproduction anchors like concrete device/build/version data
-  - an existing tester comment says they could not reproduce it, which further weakens issue clarity and merge confidence
-  - no obvious one-file patch anchor is visible from the public evidence, so this is not defendable micro-bounty surface
+  - the issue is web-only and framed as personal skills in the customize tab not being reachable, which immediately points toward product/account/back-end scope ambiguity rather than one visible local file
+  - there are no logs, no concrete last-working version, and the reproduction is only "asking Claude to pull all my personal skills"
+  - public evidence does not narrow the failure to client rendering, indexing, permission filtering, sync, or prompt/path resolution, so there is no clear patch anchor
+  - in this repo shape, hidden web/product plumbing plus missing issue detail is enough to kill it before coding
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
