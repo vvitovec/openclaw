@@ -2,15 +2,15 @@
 
 ## Winners
 
-The winner mix is still uneven in practice.
+The winner mix still looks broader in theory than it does in practical publishing.
 
-Pinterest still looks broader on paper than in actual publishable output:
+Pinterest winners currently span:
 - `product_hero`: 2
 - `comparison_or_routine`: 1
 - `soft_lifestyle`: 2
 - `education_card`: 3
 
-TikTok still has the healthier spread:
+TikTok winners remain the healthier mix:
 - `voiceover_product_explainer`: 2
 - `voiceover_comparison`: 2
 - `ugc_like_story`: 1
@@ -19,9 +19,9 @@ TikTok still has the healthier spread:
 - `voiceover_story`: 1
 
 Strongest current winners:
-- `deodorant-bezna-chyba`, because it is already published, clearly differentiated, and still the best proof that comparison framing produces a stronger winner than another hero-product repeat.
-- `serum-na-oboci-komu-se-vyplati`, because it gives real cross-platform variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
-- `vanilkova-mlha-kabelka`, because it adds contextual lifestyle variety instead of another plain benefit-led product post.
+- `deodorant-bezna-chyba`, because it is already published, clearly differentiated, and still the best evidence that comparison framing beats another hero-product repeat.
+- `serum-na-oboci-komu-se-vyplati`, because it gives genuine cross-platform variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
+- `vanilkova-mlha-kabelka`, because it adds contextual lifestyle energy instead of another plain benefit-led product post.
 
 Judgment:
 - TikTok winners are diverse enough.
@@ -33,6 +33,7 @@ Judgment:
 
 - Candidate selection is still too narrow around `product_hero`, especially when paired with `question_hook` and `existing_product_asset`.
 - `bb-krem-lehke-sjednoceni` remains the main weak point. It still anchors the active Pinterest path even though it is blocked by quality review and structurally repetitive.
+- There is still a state-integrity issue: `bb-krem-lehke-sjednoceni` shows `render_ready: true` while also carrying `blocked_quality_review` and `quality_gate: needs_revision`. That weakens trust in the practical readiness signal.
 - The selector is still overvaluing product-truthful but weakly differentiated hero-product choices relative to stronger comparison and contextual candidates.
 - The trend-scout recommendation to prefer `product_hero_lane` next is still the wrong bias. Recent fingerprints already show enough hero-product coverage.
 - `education_card` winners continue to overstate Pinterest diversity because blocked unpublished targets do not help near-term publishing.
@@ -58,6 +59,7 @@ Priority order for promotion:
 Selection upgrades that would improve the mix:
 - Penalize repeated `product_hero + question_hook` combinations after recent coverage.
 - Penalize Pinterest candidates that depend on `existing_product_asset` when the active asset is still not publish-safe.
+- Apply a hard trust penalty when readiness-contract fields conflict.
 - Discount blocked `education_card` winners when judging current winner diversity.
 - Reward publishable diversity more than nominal queue diversity.
 
