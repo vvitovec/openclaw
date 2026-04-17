@@ -31,6 +31,18 @@
 - Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, or too close to feature work.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
+- moltis-org/moltis #760
+  - URL: https://github.com/moltis-org/moltis/issues/760
+  - Finder: refreshed `gh-auth` scan surfaced this as the strongest current candidate because the issue is fresh, the repo is active and well-owned, the symptom is concrete log spam, and the likely fix initially looked tiny.
+  - Reviewer: reject before implementation. Current public code on `main` already strips `$schema` before `SchemaDocument::from_json()`, and merged PR `#746` is explicitly titled `fix(providers): sanitize MCP tool schemas regardless of JSON Schema draft` with manual QA steps that include confirming no `openai tool schema failed Draft 2020-12 preflight` warnings in logs. That is the same warning path this issue complains about.
+  - Public evidence:
+    - issue `#760` complains about repeated `openai tool schema failed Draft 2020-12 preflight` warnings for draft-07 schemas
+    - current `main` in `crates/providers/src/openai_compat/schema_normalization.rs` removes `$schema` before Draft 2020-12 preflight
+    - merged PR `#746` closes issue `#743` and explicitly says it fixes draft-07 schema sanitization regardless of JSON Schema draft
+    - PR `#746` manual QA specifically calls for confirming no `openai tool schema failed Draft 2020-12 preflight` warnings in logs
+    - no open PR collision was found for `#760` or `schema_normalization`, but that no longer matters because the apparent bug path is already merged on `main`
+  - Exact rejection reason: stale-or-already-fixed signal. The issue may describe an unreleased build, a packaging lag, or a new edge case, but it is no longer a clean micro-bounty candidate from public `main` evidence.
+
 - anthropics/claude-code #49719
   - URL: https://github.com/anthropics/claude-code/issues/49719
   - Finder: scorer liked the high-impact MCP outage framing and strong topic match (`ai`, `anthropic`, `mcp`).
