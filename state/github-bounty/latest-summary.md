@@ -36,3 +36,10 @@
 - Exact reason: a member comment already says the real bugs were identified and fixed, and open PR `#92` already claims the exact model-catalog surface.
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
+
+## Follow-up Review 2
+
+- Reviewed at: 2026-04-17T15:20:31+02:00
+- Refresh gate check: snapshot still inside 45-minute freshness window, so no rerun
+- New public evidence: none
+- Outcome: explicit defer, no implementer activation, no final-validator pass, no PR, no notification

@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T13:00:53Z` is now exhausted. Do not mine weaker tails from it just to keep the loop busy. Its only believable hit, `MadAppGang/claudish#90`, was already claimed by open PR `#92` after a member comment stated the real fix was already in hand.
+4. Snapshot `2026-04-17T13:00:53Z` is still fresh and still exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its only believable hit, `MadAppGang/claudish#90`, was already claimed by open PR `#92` after a member comment stated the real fix was already in hand.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
