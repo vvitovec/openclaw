@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T15:20:49Z` is still fresh and still exhausted as of `2026-04-17T17:40:27+02:00`. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `coleam00/Archon#1172`, failed immediately because the repo owner already posted a completed resolution report for PR `#1258`, and the issue now carries duplicate pressure against `#1171`.
+4. Snapshot `2026-04-17T15:45:46Z` is now the freshest reviewed snapshot and is already exhausted. Do not mine weaker tails from it just to keep the loop busy. Its top believable hit, `Azure/azure-sdk-for-net#58295`, failed because public code widened it from a one-line blob typo into shared storage audience/scope behavior, with only minor user value and no maintainer-confirmed fix direction.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value

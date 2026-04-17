@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `coleam00/Archon#1172` died immediately under reviewer because the repo owner already posted a completed resolution report pointing to PR `#1258`, and a collaborator now suspects the issue may duplicate `#1171`. That already makes the weaker tails a bad bet for this workflow until something materially cleaner appears.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `Azure/azure-sdk-for-net#58295` died under reviewer because current public code shows the double-slash scope shape comes from shared storage audience/resource handling, not one isolated blob typo. That makes the candidate broader and lower-value than it first looked, so the weaker tails are not worth mining from this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: coleam00/Archon #1172
-- URL: https://github.com/coleam00/Archon/issues/1172
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T15:20:49Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: Azure/azure-sdk-for-net #58295
+- URL: https://github.com/Azure/azure-sdk-for-net/issues/58295
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T15:45:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - owner comment already includes a complete root-cause analysis, implementation plan, and then a follow-up resolution report naming PR `#1258`
-  - the issue is now likely stale or duplicate-tainted, because a collaborator explicitly asked whether it overlaps with `#1171`
-  - even though the bug shape is crisp, the exact fix surface is already owned and reported as complete by the repo itself
-  - for this workflow, maintainer-owned PR + possible duplicate pressure is enough to kill it before coding
+  - issue is crisp, but the reporter explicitly calls it a relatively minor bug that mainly affects a custom token-caching layer
+  - current public code already shows multiple storage audience constants ending in `https://storage.azure.com/`, while shared storage auth code also appends `/.default`
+  - that means the apparent typo is really a broader shared audience/scope-normalization behavior, not one obviously isolated blob-local typo
+  - the repo is huge, the issue is labeled `question`, and no maintainer has yet confirmed that changing the slash form is the intended fix rather than a semantic no-op or broader compatibility decision
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

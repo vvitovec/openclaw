@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-17T15:20:49Z
+- Generated at: 2026-04-17T15:45:46Z
 - Scout mode: gh-auth
 - Search window start: 2026-03-27
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,53 +8,49 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 1
-- Candidate pool: 55
-- Viable candidates: 9
-- Reviewer-ready candidates: 5
+- Candidate pool: 52
+- Viable candidates: 6
+- Reviewer-ready candidates: 4
 - Rejected candidates: 46
 - Shortlist size: 3
 
 ## Search Errors
 
-- 2026-04-17T15:20:36Z search via gh failed for off-by-one
+- 2026-04-17T15:45:36Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- coleam00/Archon — score 186
-  title: New conversations ignore saved default assistant and use DEFAULT_AI_ASSISTANT
-  url: https://github.com/coleam00/Archon/issues/1172
-  signals: qol-regression
+- Azure/azure-sdk-for-net — score 158
+  title: [BUG] Azure.Storage.Blobs token acquisition requesting typod scope?
+  url: https://github.com/Azure/azure-sdk-for-net/issues/58295
+  signals: typo-fix
   focus: repo false, org false, topics ai
-  fit: impact 60, change-size 32, merge 28, clarity 32, focus 6
-  repo: 18519 stars, TypeScript, pushed 2026-04-17T14:01:38Z
-- esphome/esphome — score 172
-  title: safe_mode boot counter doesn't increment for crashes during component setup phase
-  url: https://github.com/esphome/esphome/issues/15796
+  fit: impact 30, change-size 38, merge 28, clarity 28, focus 6
+  repo: 5972 stars, C#, pushed 2026-04-17T15:34:47Z
+- BerriAI/litellm — score 158
+  title: [Bug]: effort="max" hardcoded as Opus 4.6 only — Opus 4.7 rejected even though Anthropic API accepts it
+  url: https://github.com/BerriAI/litellm/issues/25957
   signals: micro-fallback
+  focus: repo false, org false, topics ai, anthropic, llm
+  fit: impact 30, change-size 32, merge 28, clarity 22, focus 18
+  repo: 43681 stars, Python, pushed 2026-04-17T13:31:08Z
+- funkelab/motile_tracker — score 156
+  title: Bug importing area/volume measurements from CSV
+  url: https://github.com/funkelab/motile_tracker/issues/382
+  signals: micro-default
   focus: repo false, org false, topics ai
-  fit: impact 60, change-size 32, merge 28, clarity 18, focus 6
-  repo: 10905 stars, C++, pushed 2026-04-17T15:17:54Z
-- gitroomhq/postiz-app — score 150
-  title: MCP over SSE not working in any of the clients in Self-Hosted
-  url: https://github.com/gitroomhq/postiz-app/issues/984
-  signals: micro-fallback
-  focus: repo false, org false, topics ai, mcp
-  fit: impact 30, change-size 28, merge 28, clarity 32, focus 12
-  repo: 28867 stars, TypeScript, pushed 2026-04-17T14:55:52Z
+  fit: impact 30, change-size 32, merge 28, clarity 32, focus 6
+  repo: 10 stars, Python, pushed 2026-04-15T15:18:19Z
 
 ## Follow-up Review
 
-- Reviewed at: 2026-04-17T17:22:10+02:00
-- Finder picked exactly one candidate for attack: `coleam00/Archon#1172`
+- Reviewed at: 2026-04-17T18:05:20+02:00
+- Finder picked exactly one candidate for attack: `Azure/azure-sdk-for-net#58295`
 - Reviewer verdict: reject before implementation
-- Exact reason: issue thread already contains repo-owner resolution report naming PR `#1258`, plus fresh duplicate pressure against `#1171`
-- Scan health: mildly degraded by one failed `off-by-one` search lane, but healthy enough for direct top-hit review
+- Exact reason: current public code widens the apparent typo into shared storage audience/scope behavior, while the user value is minor and no maintainer-confirmed fix direction exists yet
+- Evidence that killed it:
+  - `sdk/storage/Azure.Storage.Common/src/Shared/StorageClientOptions.cs` already uses `https://storage.azure.com/.default`
+  - `sdk/storage/Azure.Storage.Common/src/Shared/Constants.cs` defines `DefaultScope = "/.default"`
+  - multiple audience constants in storage packages end with `https://storage.azure.com/`, including blobs, queues, shares, and data lake
 - Outcome: no implementer activation, no final-validator pass, no PR, no notification
 - Snapshot status: exhausted
-
-## Follow-up Review 2
-
-- Reviewed at: 2026-04-17T17:40:27+02:00
-- Refresh gate check: snapshot still inside 45-minute freshness window, so no rerun
-- New public evidence: none
-- Outcome: explicit defer, no implementer activation, no final-validator pass, no PR, no notification
