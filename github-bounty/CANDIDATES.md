@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `anthropics/claude-code#33583` died under reviewer because the public evidence does not narrow it to one obvious repo-owned micro patch. The issue is a permission / prompt-injection risk report around Explore subagents fetching web content, but the public repo still looks mostly like plugins, examples, and issue-automation surface, and the issue thread itself already leans toward configuration-level WebFetch allowlisting rather than one clear local fix. That makes the weaker tails a bad bet for this snapshot.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `siropkin/budi#201` died under reviewer because it is a roadmap control-plane issue, not a bug with a micro patch surface. The issue body is explicitly the GitHub-native control plane for the 8.1 roadmap, with ordered milestone work, release gates, and instructions for the next agent. That makes the weaker tails a bad bet for this snapshot too, because the top scorer already failed on category and shortlist quality.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #33583
-- URL: https://github.com/anthropics/claude-code/issues/33583
-- Finder verdict: top-ranked candidate from snapshot `2026-04-17T22:15:43Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: siropkin/budi #201
+- URL: https://github.com/siropkin/budi/issues/201
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T22:40:46Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is security-relevant, but the fix thesis is not clearly one repo-local bug. The thread itself points toward permission-policy and domain-allowlist controls for WebFetch in Explore subagents
-  - current public repo clone again surfaced mostly plugins, examples, and issue/workflow automation, not an obvious Explore-subagent runtime file where a micro permission-gate patch could be anchored and verified
-  - labels and age also cut against the bounty thesis: it is already marked `stale`, and no maintainer-side public code anchor makes merge likelihood strong enough for the bar
-  - direct PR search found no exact collision, but missing collision is irrelevant when ownership, patch anchoring, and solution clarity already fail
+  - the issue is labeled `type:meta` and `track:product`, and its body explicitly says it is the GitHub-native control plane for the Budi 8.1 roadmap
+  - public comments are owner-authored execution prompts and roadmap updates, not bug triage or fix anchoring
+  - current public repo surface may be active and healthy, but that does not matter because there is no defect claim, no tiny corrective diff, and no PR-worthy bug thesis here
+  - direct PR search only surfaced unrelated roadmap/ADR work, which reinforces that this is planning/execution surface rather than bounty material
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

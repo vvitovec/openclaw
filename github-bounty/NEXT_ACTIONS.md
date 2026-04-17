@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T22:15:43Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `anthropics/claude-code#33583`, failed because the issue reads as permission-policy / trust-boundary work, while the public repo still does not expose one obvious Explore-subagent runtime file or permission gate that can be micro-patched and verified here.
+4. Snapshot `2026-04-17T22:40:46Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `siropkin/budi#201`, failed immediately because it is a roadmap control-plane issue labeled `type:meta`, not a defect with any micro-patch surface.
 2. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -65,7 +65,11 @@
    - reject dependency dashboards, release approval tickets, stale-bot housekeeping, and other repo-ops workflow artifacts immediately
    - reject bot-authored issues whose body is only checkbox/control-plane maintenance rather than a user bug report
    - treat renovate/mend/release-management dashboards as scoring failures, not near-miss candidates
-11. Add a protocol-surface gate before implementation:
+11. Add a roadmap-control-plane gate before implementation:
+   - reject milestone epics, execution-order issues, ADR trackers, and agent-prompt/control issues even when they are fresh and focus-aligned
+   - reject issues labeled `type:meta`, `track:product`, roadmap, or equivalent unless there is a separate concrete defect issue with a patchable code path
+   - treat owner-authored execution prompts and release-gate checklists as scorer noise, not bounty surface
+12. Add a protocol-surface gate before implementation:
    - reject issues whose own fix sketch spans metadata endpoints, auth headers, and client negotiation behavior
    - reject protocol bugs that look small only because each individual change is small while the total correctness surface is not
    - reject when the issue body says the bug is a combination of multiple scope-selection or fallback layers

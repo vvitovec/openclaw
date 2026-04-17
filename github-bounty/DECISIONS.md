@@ -280,6 +280,11 @@
   - Reviewer: reject before implementation. `anthropics/claude-code#33583` is security-relevant, but it still fails the micro-bounty bar. The issue body and comment thread frame the problem as Explore subagents fetching untrusted web content without the right trust boundary, and the only concrete mitigation offered publicly is a configuration-level WebFetch allowlist hook. Public repo inspection again surfaced mostly plugins, examples, and issue/workflow automation, not one obvious Explore runtime module or permission gate that can be patched and verified here.
   - Exact defer reason: fresh snapshot, but the strongest candidate failed on repo ownership clarity, solution ambiguity, stale/merge confidence, and missing public-code patch anchor before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T22:40:46Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. The new scan still lost one `off-by-one` search lane to rate limiting, but it produced a shortlist that was usable enough for direct review.
+  - Reviewer: reject before implementation. `siropkin/budi#201` is not a bug report at all. It is a roadmap control issue labeled `type:meta` and `track:product`, with execution order, release gates, milestone rules, and owner-authored prompt/comments for future agents.
+  - Exact defer reason: fresh but mildly degraded snapshot, and the strongest candidate failed immediately on category. This is planning/control-plane surface, not micro-bounty patch material, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.
