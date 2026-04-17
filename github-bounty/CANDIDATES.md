@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Latest refresh also failed to produce a real target. The scorer again promoted `Forsakringskassan/designsystem#3`, which remains pure Renovate dashboard noise. The next actually plausible candidate, `openchoreo/openchoreo#3217`, also died in reviewer because the issue itself points to a multi-surface OAuth metadata and 401-header fix rather than a truly micro patch.
+Latest refresh still has not produced a real target. After discarding the recurring Renovate dashboard junk and rejecting `openchoreo/openchoreo#3217` as too multi-surface, the remaining plausible shortlist item `langchain-ai/langchain#36744` also died because the issue thread now explicitly points to already-open PR `#36843`.
 
 ## Last reviewed candidate
 
@@ -72,6 +72,7 @@ Likely supporting evidence lines:
 - `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
 - `github/copilot-cli#2790` remains dead because the actual fault line is still diagnosis-heavy.
 - `openchoreo/openchoreo#3217` looked better than the scorer's top hit and current public code confirms both protected-resource metadata handlers return `scopes_supported: []`, but the issue still requires coordinated behavior across control-plane metadata, observer metadata, and MCP auth challenge handling. That is too many moving parts for the current micro-bounty bar.
+- `langchain-ai/langchain#36744` is a legitimately small and clear parser bug, but the issue thread already announces open PR `#36843`, so it is no longer fresh bounty surface.
 - `keycloak/keycloak#44591` remains dead because public comments reveal multiple plausible fix paths.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.

@@ -62,5 +62,9 @@
    - reject issues whose own fix sketch spans metadata endpoints, auth headers, and client negotiation behavior
    - reject protocol bugs that look small only because each individual change is small while the total correctness surface is not
    - reject when the issue body says the bug is a combination of multiple scope-selection or fallback layers
-12. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-13. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+12. Strengthen the collision gate to read issue comments, not just PR search results:
+   - reject when a commenter explicitly says they opened a PR, even if `gh pr list --search` misses it
+   - treat issue-thread PR links and assignment requests as hard collision evidence
+   - do not rely on search indexing alone for freshness claims
+13. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+14. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

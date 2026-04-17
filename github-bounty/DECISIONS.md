@@ -53,6 +53,18 @@
     - issue also calls for setting `scope=` on the 401 `WWW-Authenticate` path for `/mcp`, which is a separate behavior surface from the metadata handlers
     - no open PR directly claiming `#3217`, `invalid_scope`, or the exact fix phrase was found before rate limiting kicked in, but ambiguity alone is enough to reject
   - Exact rejection reason: good bug, wrong bounty shape. The smallest defensible fix still appears to span multiple files and protocol surfaces, with configuration/behavior ambiguity the final validator would kill.
+
+- langchain-ai/langchain #36744
+  - URL: https://github.com/langchain-ai/langchain/issues/36744
+  - Finder: this was the strongest remaining fresh shortlist item after rejecting the dashboard noise and the multi-surface OAuth candidate. The bug report is crisp, names the exact method, includes a small repro, and the likely patch surface is genuinely tiny.
+  - Reviewer: reject before implementation due to explicit collision. The issue thread already contains a contributor comment saying they opened PR `#36843` for this exact fix and asking to be assigned.
+  - Public evidence:
+    - issue body identifies exact method `_root_to_dict` and the early-return behavior
+    - issue provides a minimal repro for mixed-content XML parsing
+    - earlier comment says the commenter reproduced it and added a regression test locally
+    - later contributor comment explicitly says they already opened PR `https://github.com/langchain-ai/langchain/pull/36843`
+    - direct `gh pr list` search did not surface the PR immediately, but the explicit issue comment is enough to trigger the collision gate
+  - Exact rejection reason: excellent bug shape, already claimed by an open PR in the issue thread, so no fresh leverage remains.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
 - MervinPraison/PraisonAI #1445
