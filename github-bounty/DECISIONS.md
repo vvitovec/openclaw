@@ -290,6 +290,11 @@
   - Reviewer: reject before implementation. `carina-rs/carina#1990` is a real bug with clear repo ownership, but it still fails the micro-bounty bar. The issue's own implementation sketch says the logic should move into shared core handling so `validate`, `plan`, `apply`, and LSP diagnostics can share it, and public code confirms existing upstream-state validation/warning behavior already spans parser plus config-loader surfaces.
   - Exact defer reason: fresh but mildly degraded snapshot, and the strongest candidate failed on scope, value density, and verification economics before implementation, so the snapshot is exhausted without implementation.
 
+- Snapshot `2026-04-17T23:20:48Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate. The new scan still lost one `off-by-one` search lane to rate limiting, but it produced a usable shortlist for direct review.
+  - Reviewer: reject before implementation. `google-gemini/gemini-cli#25216` is a user-visible Windows crash, but it still fails the micro-bounty bar. The issue is an `EISDIR` edge case on virtual drive `A:\`, already has duplicate-bot pressure toward `#21975`, carries `workstream-rollup` labeling, and only offers a user-local try/catch workaround rather than one clear repo-owned micro patch anchor.
+  - Exact defer reason: fresh but mildly degraded snapshot, and the strongest candidate failed on duplicate pressure, edge-case scope, and patch-anchoring confidence before implementation, so the snapshot is exhausted without implementation.
+
 - Snapshot `2026-04-17T17:15:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate.
   - Reviewer: reject before implementation. `langchain-ai/langgraph#7543` looks attractive because the repro is crisp and the crash is immediate, but the issue itself already presents multiple materially different fix directions: skip non-`GraphCallbackHandler` registrations, filter only at dispatch time, or otherwise redesign callback compatibility around the new graph lifecycle callbacks.

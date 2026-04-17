@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its only reviewer-ready hit `carina-rs/carina#1990` still died under reviewer because the issue's own implementation sketch widens it beyond a clean micro patch. The bug is real and repo-owned, but it asks for shared upstream-export resolution logic, validate-time error promotion, graceful fallback behavior, and new tests around directory parsing and exports discovery. That is too much moving surface for the current bar, especially from an off-focus 47-star repo.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `google-gemini/gemini-cli#25216` died under reviewer because it is duplicate-tainted Windows edge behavior with weak micro-patch confidence. The report is about an `EISDIR` crash on virtual drive `A:\`, already picked up a duplicate-bot pointer to `#21975`, and sits under `workstream-rollup` labeling in a repo that is currently surfacing a lot of noisy Gemini CLI shortlist items. That makes the weaker tails a bad bet for this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: carina-rs/carina #1990
-- URL: https://github.com/carina-rs/carina/issues/1990
-- Finder verdict: only reviewer-ready candidate from snapshot `2026-04-17T23:00:44Z`, so it was the only item worth direct attack before trusting the snapshot.
+- Repo / issue: google-gemini/gemini-cli #25216
+- URL: https://github.com/google-gemini/gemini-cli/issues/25216
+- Finder verdict: top-ranked candidate from snapshot `2026-04-17T23:20:48Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is clear and repo-owned, but the requested change is not obviously micro. The issue itself says the logic should move into shared core handling so `validate`, `plan`, `apply`, and LSP diagnostics can all reuse it
-  - public code confirms upstream-state warnings and cross-file upgrade behavior already span parser/config-loader territory, which means the smallest defensible patch likely touches shared parsing/loading logic plus tests, not one tiny local branch
-  - value is decent DX, but not disproportionately high enough to justify a broader parser/resolver change from an off-focus, low-signal repo
-  - direct PR search found no collision, but missing collision is irrelevant when scope and verification economics already fail the bar
+  - the issue is user-visible, but it is a Windows virtual-drive edge case with only a bundled-stack trace and a user-suggested local try/catch workaround, not one clearly anchored repo-local micro fix
+  - duplicate automation already points to older issue `#21975`, which is enough to taint freshness before implementation
+  - labels include `workstream-rollup`, which is recurring scorer noise in this repo and weakens confidence that this is clean standalone bounty surface
+  - direct PR search command failed on shell quoting, but collision certainty was not needed because duplicate pressure, edge-case scope, and patch-anchoring ambiguity already kill it
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
