@@ -65,10 +65,11 @@ Likely supporting evidence lines:
 
 ## Current search gap
 
-- The refreshed `gh-auth` scan was healthier than the prior degraded curl run, but its top candidate still died on direct review.
-- `moltis-org/moltis#760` looked promising from the snapshot, but current `main` already contains merged PR `#746` for the same draft-07 schema-normalization warning path. That makes the issue stale / likely already fixed rather than a clean new micro-bounty target.
+- The newest `gh-auth` refresh produced a larger shortlist, but the top candidate still died immediately under reviewer pressure.
+- `keycloak/keycloak#44591` looked attractive on impact and repo quality, but issue comments already reveal multiple plausible fix paths: render-time formatting in the admin UI, profile annotation support, or user-profile field-type configuration. That ambiguity makes it a bad micro-bounty despite the visible bug.
+- `moltis-org/moltis#760` also remains dead because current `main` already contains merged PR `#746` for the same draft-07 schema-normalization warning path.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
-- The next gap is not raw scan freshness anymore, it is better direct validation of refreshed shortlist items before trusting scorer output.
+- The next gap is still better direct validation of refreshed shortlist items before trusting scorer output.
 
 ## Search gap now fixed
 

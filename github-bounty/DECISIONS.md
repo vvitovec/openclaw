@@ -31,6 +31,18 @@
 - Current scan result: do not treat weak shortlist volume as success. Most candidates remain rejected because they look oversized, ambiguous, stale, or too close to feature work.
 - 2026-04-17 degraded scan result: do not trust the temporary all-clear shortlist collapse from the gh-auth run because repeated 403 errors made metadata-dependent scoring unreliable.
 
+- keycloak/keycloak #44591
+  - URL: https://github.com/keycloak/keycloak/issues/44591
+  - Finder: freshest healthy-enough `gh-auth` refresh surfaced this as the strongest candidate because the bug is user-visible, the repo is active and clearly owned, the issue is labeled `kind/bug` and `help wanted`, and on the surface the change looked like a tiny display formatting fix.
+  - Reviewer: reject before implementation. The issue thread already shows multiple competing root-cause / solution paths, which breaks the micro-bounty bar. Maintainers discuss at least three materially different approaches: render-time conversion in the admin UI, adding/using a timestamp annotation in user-profile, or configuring the field as an `html5-datetime-local` / `html5-date` type. That means the repo ownership is clear, but the exact fix is not.
+  - Public evidence:
+    - issue body reports a millisecond timestamp displayed raw in the admin UI
+    - contributor comment suggests annotation-based support for timestamp handling in user-profile
+    - contributor comment says there are already places where the UI converts long values to human-readable dates
+    - later contributor comment points to existing `html5-datetime-local` / `html5-date` field-type settings, implying configuration may already solve the use case differently
+    - no open PR directly claiming `#44591` was found, but ambiguity alone is enough to reject
+  - Exact rejection reason: visible bug, bad bounty. Too many plausible fix surfaces and too much risk of shipping the wrong solution for a supposedly micro patch.
+
 - moltis-org/moltis #760
   - URL: https://github.com/moltis-org/moltis/issues/760
   - Finder: refreshed `gh-auth` scan surfaced this as the strongest current candidate because the issue is fresh, the repo is active and well-owned, the symptom is concrete log spam, and the likely fix initially looked tiny.

@@ -13,7 +13,11 @@
 3. The refresh gate has now been satisfied with a healthier `gh-auth` scan, but scorer output still needs direct code validation before trust.
 4. Until the current snapshot ages past 45 minutes or materially new public evidence appears, do not rerun and do not recycle already-killed shortlist items.
 5. Expand search again only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
-5. Add an already-fixed gate before implementation:
+6. Add a solution-ambiguity gate before implementation:
+   - reject if issue comments reveal multiple materially different fix paths
+   - reject if maintainers are still discussing whether the right answer is code change versus configuration or metadata
+   - reject if the best defense is "the UI bug is obvious, so the fix must be small"
+7. Add an already-fixed gate before implementation:
    - inspect current `main` for the complained-about code path
    - search merged PRs for the exact warning, error string, or root-cause phrasing
    - reject issues that are more likely unreleased-build lag or stale reporter state than fresh patch opportunities
