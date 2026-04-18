@@ -16,10 +16,11 @@
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
 4. Do not touch `gastownhall/gastown#3673` again from the bounty loop unless PR `#3674` gets explicit review feedback that changes the patch.
-5. Snapshot `2026-04-18T05:00:11Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `anthropics/claude-code#50273` died on invalid repo ownership, `bmad-code-org/BMAD-METHOD#2280` died on workflow/policy redesign scope, and `marcusquinn/aidevops#19632` died on diagnosis-heavy owner-task scope.
-6. Snapshot `2026-04-18T04:00:10Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. Its only shortlist item `anthropics/claude-code#50258` failed on solution ambiguity, duplicate-taint, and weak repo-local code narrowing.
-7. Snapshot `2026-04-18T03:00:11Z` is also exhausted historical context only. Do not rerun or mine weaker tails from it. Its top hit `Cannoneers-of-Create/CreateBigCannons#864` failed on config-sensitive world-state ambiguity, and its second hit `1024pix/pix#5637` is only dependency-dashboard noise.
-8. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
+5. Snapshot `2026-04-18T05:45:47Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `Forsakringskassan/designsystem#3` died as dependency-dashboard automation noise, and `Mnehmos/mnehmos.rpg.mcp#50` died because direct public code inspection revealed split combat-action ownership across a fake-success consolidated `dash` wrapper, legacy move enforcement, and already-correct engine-level dash state.
+6. Snapshot `2026-04-18T05:00:11Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. `anthropics/claude-code#50273` died on invalid repo ownership, `bmad-code-org/BMAD-METHOD#2280` died on workflow/policy redesign scope, and `marcusquinn/aidevops#19632` died on diagnosis-heavy owner-task scope.
+7. Snapshot `2026-04-18T04:00:10Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. Its only shortlist item `anthropics/claude-code#50258` failed on solution ambiguity, duplicate-taint, and weak repo-local code narrowing.
+8. Snapshot `2026-04-18T03:00:11Z` is also exhausted historical context only. Do not rerun or mine weaker tails from it. Its top hit `Cannoneers-of-Create/CreateBigCannons#864` failed on config-sensitive world-state ambiguity, and its second hit `1024pix/pix#5637` is only dependency-dashboard noise.
+9. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
@@ -118,6 +119,10 @@
    - reject unless one of those layers is clearly proven to be the only missing piece
 21. Add a config-sensitive world-state gate before implementation:
    - reject issues whose reproduction or fix thesis depends on non-default config toggles unless the public code still narrows the change to one tiny owned branch
+22. Add a split-surface ownership gate before implementation:
+   - reject when the issue symptom is clear but public code shows the behavior is split across a wrapper path, a legacy handler path, and a deeper engine/state layer
+   - reject when one layer already implements the expected behavior correctly and the actual bug is disagreement between multiple exposed APIs
+   - reject unless the correct fix point is still obviously one tiny file with proportional verification
    - reject bugs that require world save recovery, exact block coordinates, or in-world surgery to recover from corruption unless the failing code path is already tightly isolated
    - reject mod/plugin/game-world crashes when proportional local verification would require heavy runtime setup rather than a focused repo-level test
 22. Add an owner-task / internal-brief gate before implementation:

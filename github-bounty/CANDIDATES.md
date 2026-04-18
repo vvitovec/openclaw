@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot came back with three shortlist heads, but none survives the reviewer bar. `anthropics/claude-code#50273` is explicitly labeled `invalid` because it is a Claude Desktop issue, not Claude Code repo-owned surface. `bmad-code-org/BMAD-METHOD#2280` is a real regression report, but the issue itself widens into release-valve default changes, subagent tooling policy, token/safety tradeoffs, and broader workflow redesign, which is far beyond micro-bounty scope. `marcusquinn/aidevops#19632` looks precise at first glance, but it is an owner-authored task brief that already prescribes a diagnosis-heavy multi-file fix across guard logic, source ordering, plist generation, deployment, and regression tests. Snapshot `2026-04-18T05:00:11Z` remains inside the 45-minute freshness window, is already exhausted, and still offers nothing worth implementing.
+The newest refreshed snapshot also fails the reviewer bar. `Forsakringskassan/designsystem#3` is only a dependency dashboard, so it is immediate automation noise. `Mnehmos/mnehmos.rpg.mcp#50` initially looks like a crisp movement-budget bug, but direct public code inspection shows `combat_action dash` currently returns success from the consolidated wrapper without persisting any movement-state change, while `move` still routes through legacy handler logic that enforces `movementRemaining` directly. That means the issue is real, but the actual fix surface spans split combat APIs and turn-state ownership rather than one obviously micro repo-local defect. Snapshot `2026-04-18T05:45:47Z` is now the freshest reviewed snapshot and offers nothing worth implementing.
 
 ## Last reviewed candidate
 

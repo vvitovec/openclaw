@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T05:45:47Z`
+  - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate. The new run produced two shortlist heads worth a quick adversarial pass: `Forsakringskassan/designsystem#3` and `Mnehmos/mnehmos.rpg.mcp#50`.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `Forsakringskassan/designsystem#3` is a dependency dashboard issue, so it is immediate automation noise rather than a user-visible bug target
+    - `Mnehmos/mnehmos.rpg.mcp#50` is a real bug report, but direct public code inspection shows the repo currently has split combat-action surfaces: `src/server/consolidated/combat-action.ts` returns a fake successful `dash` response without persisting state, while move enforcement in `src/server/handlers/combat-handlers.ts` still checks `movementRemaining` directly
+    - engine-level code in `src/engine/spatial/combat-grid.ts` already supports real dash behavior, which means the reported failure is not one missing line in a single owned layer, but a broader mismatch between wrapper behavior, legacy handler behavior, and turn-state ownership
+    - no open PR collision was found for `#50`, but collision is not the blocker; split-surface ambiguity and non-micro ownership are
+  - Exact rejection reason: one dashboard, one real bug with the wrong patch shape. The bug is clear, but the repository currently implements combat state across multiple surfaces, so the path to a correct fix is not micro enough for this bar.
+
+
 - 2026-04-18 second fresh-window defer after `05:00:11Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T05:00:11Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

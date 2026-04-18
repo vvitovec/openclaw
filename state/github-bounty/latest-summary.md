@@ -18,19 +18,8 @@
 
 - 2026-04-18T05:45:37Z search via gh failed for off-by-one
 
-## Top Shortlist
+## Review outcome
 
-- Forsakringskassan/designsystem — score 164
-  title: Dependency Dashboard
-  url: https://github.com/Forsakringskassan/designsystem/issues/3
-  signals: micro-fallback, qol-regression
-  focus: repo false, org false, topics ai
-  fit: impact 52, change-size 32, merge 28, clarity 22, focus 6
-  repo: 52 stars, TypeScript, pushed 2026-04-18T05:44:27Z
-- Mnehmos/mnehmos.rpg.mcp — score 124
-  title: combat_action dash does not extend the move budget enforced by move action
-  url: https://github.com/Mnehmos/mnehmos.rpg.mcp/issues/50
-  signals: micro-default
-  focus: repo false, org false, topics ai
-  fit: impact 16, change-size 38, merge 16, clarity 32, focus 6
-  repo: 26 stars, TypeScript, pushed 2026-02-08T16:35:41Z
+- No candidate survived reviewer
+- `Forsakringskassan/designsystem#3` is dependency-dashboard automation noise
+- `Mnehmos/mnehmos.rpg.mcp#50` is a real bug, but public code inspection showed split combat-action ownership across wrapper, legacy handler, and engine layers, so the correct patch shape is not micro enough
