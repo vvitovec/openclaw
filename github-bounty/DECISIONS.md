@@ -43,6 +43,17 @@
   - Final-validator-equivalent conclusion: REJECT. Too much uncertainty relative to the value.
   - Exact rejection reason: candidate is micro enough, but not clearly high-value enough and not clearly merge-safe enough to justify implementation under the current bar.
 
+- Snapshot `2026-04-18T00:20:45Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `dotnet/maui#35025` is not repo-owned bounty surface. The issue itself says the regression comes from `dotnet/runtime#124801`, says the MAUI feature-switch setup is already correct, and says resolution is waiting on upstream runtime fix `#127017`.
+  - Public evidence:
+    - issue title itself says `ILC regression in runtime#124801`
+    - labels include `Known Build Error` and `s/triaged`, which fits infrastructure triage more than fresh micro-patch opportunity
+    - issue body explicitly says `No MAUI code change needed`
+    - issue body says it is waiting on `dotnet/runtime#127017`
+    - open PR search already surfaced active HybridWebView warning-path PRs in MAUI, including `#34868`, `#34962`, and `#34986`
+  - Exact rejection reason: upstream-owned build regression plus active same-surface PR traffic, not a defensible repo-local micro patch.
+
 - Snapshot `2026-04-18T00:00:44Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
   - Reviewer: reject before implementation. `clubcode-uf/VoyageIQ#16` is not a bug-fix bounty candidate at all. The issue is an explicit build plan for new global error-handling infrastructure, validation middleware behavior, and route rewrites.

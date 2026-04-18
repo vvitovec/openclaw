@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced only one reviewer-ready item, but its top hit `clubcode-uf/VoyageIQ#16` died immediately under reviewer because it is explicit multi-part feature/build work, not a micro bug fix. The issue literally asks for a new custom error class, multiple exception handlers, request-validation middleware behavior, and route-by-route error response rewrites. That is broad policy/application churn, not bounty surface. With only that one shortlisted item, the snapshot is exhausted.
+The newest refreshed snapshot produced a fresh shortlist, but its top hit `dotnet/maui#35025` died immediately under reviewer because it is explicitly an upstream-owned build regression, not a repo-owned micro fix. The issue body itself says the MAUI code is already correct, points to `dotnet/runtime#124801` as the regression source, and says it is waiting on `dotnet/runtime#127017`. On top of that, open PR search already surfaced active HybridWebView warning work in the same repo. That makes the weaker tails a bad bet for this snapshot.
 
 ## Last reviewed candidate
 
-- Repo / issue: clubcode-uf/VoyageIQ #16
-- URL: https://github.com/clubcode-uf/VoyageIQ/issues/16
-- Finder verdict: only reviewer-ready candidate from snapshot `2026-04-18T00:00:44Z`, so it had to survive a direct reviewer pass before anything else could happen.
+- Repo / issue: dotnet/maui #35025
+- URL: https://github.com/dotnet/maui/issues/35025
+- Finder verdict: top-ranked candidate from snapshot `2026-04-18T00:20:45Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is explicit implementation work to add a global error handler, validation middleware behavior, a custom application error type, and cross-route updates, which is not a one-line or near-one-line fix
-  - labels include `Intermediate`, and the issue body itself describes a multi-file build plan with acceptance criteria, not a narrowly bounded defect
-  - current public repo shape does not even match the issue text cleanly, with a TypeScript backend layout while the issue asks for FastAPI/Python files like `backend/app/utils/errors.py`, which further weakens repo-ownership clarity
-  - no open PR collision was required to reject; category and scope alone kill it
+  - the issue is labeled `Known Build Error` in a very large repo and is framed as an Android NativeAOT / ILC regression tied to `dotnet/runtime`, not a clean MAUI-local bug
+  - the issue body explicitly says the `[FeatureGuard]` setup is already correct in MAUI and that resolution is waiting on upstream runtime work
+  - open PR search already found active HybridWebView warning-surface PRs in MAUI, including an explicit copilot-swe-agent PR on the same warning path, so leverage is already poor even before implementation
+  - no further repo skim was needed because upstream ownership plus active collision risk already kill the candidate
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
