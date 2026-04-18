@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced exactly one reviewer-ready item on paper, `anthropics/claude-code#50258`, and it still dies before implementation. The symptom is clear enough, but the public issue immediately widens the solution space into three materially different paths, duplicate automation already points at earlier nearby monitor-routing bugs, and direct public repo inspection does not quickly collapse the problem to one obvious owned code file. Snapshot `2026-04-18T04:00:10Z` is therefore already exhausted and offers nothing worth implementing.
+The newest refreshed snapshot produced exactly one reviewer-ready item on paper, `anthropics/claude-code#50258`, and it still dies before implementation. The symptom is clear enough, but the public issue immediately widens the solution space into three materially different paths, duplicate automation already points at earlier nearby monitor-routing bugs, and direct public repo inspection does not quickly collapse the problem to one obvious owned code file. Snapshot `2026-04-18T04:00:10Z` is still inside the 45-minute freshness window, is already exhausted, and offers nothing worth implementing.
 
 ## Last reviewed candidate
 

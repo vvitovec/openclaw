@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `#50258` rejection
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T04:00:10Z` was still within the 45-minute gate, and its only shortlist item `anthropics/claude-code#50258` had already been directly reviewed and rejected.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T04:00:10Z`
   - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate. The new run produced one nominal shortlist item, `anthropics/claude-code#50258`, with no other believable tails behind it.
   - Reviewer: reject before implementation. This is not defensible micro-bounty surface. The issue reports notification flooding in Monitor poll loops, but the public thread itself immediately expands the remedy into multiple materially different paths: add filtering options, change documentation, or change Monitor event behavior. Duplicate automation also points at earlier nearby monitor-routing bugs, and public repo inspection did not quickly narrow the fix to one obvious repo-owned code file.
