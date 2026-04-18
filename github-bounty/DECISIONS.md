@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T21:00:13Z`
+  - Finder: refresh was required because snapshot `2026-04-18T20:00:11Z` had aged past the 45-minute gate. This run surfaced `marcusquinn/aidevops#19719` as the strongest head because the issue was current, maintainer-authored, and initially described a small workflow exclusion.
+  - Reviewer: reject before implementation. The issue widened and collision pressure is already active.
+  - Public evidence:
+    - the issue body proposes a small fix in `.github/workflows/issue-sync.yml`, but owner follow-up documents a third reproduction where title-fallback incorrectly marked unrelated issue `#19746` done outside the PR body's `For` set
+    - that owner update explicitly says the planned `For/Ref` exclusion is insufficient and recommends a broader behavioral change, so the repo itself no longer supports the original micro patch thesis
+    - collaborator comments show active deterministic dispatch claims and worker assignment/escalation on the same issue, which is obvious soft-claim / merge-path collision pressure
+    - the issue is in a large workflow file and the correct behavior is now policy-level, not a clearly isolated one-file micro wedge with low ambiguity
+    - trailing shortlist item `ptitSeb/box64#3794` is off-focus and not stronger than the failed head, so there was no reason to mine further tails from this snapshot
+  - Exact rejection reason: fresh snapshot, wrong patch economics. The best head widened beyond the initially proposed micro fix and already has active implementation pressure on the same issue, so no candidate from this snapshot is worth implementation.
+
 - 2026-04-18 second fresh-window defer after `20:00:11Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T20:00:11Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

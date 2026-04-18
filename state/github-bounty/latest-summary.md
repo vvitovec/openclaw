@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-18T20:00:11Z
+- Generated at: 2026-04-18T21:00:13Z
 - Scout mode: curl-public
 - Search window start: 2026-03-28
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,33 +8,32 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 0
-- Candidate pool: 54
-- Viable candidates: 9
+- Candidate pool: 53
+- Viable candidates: 6
 - Reviewer-ready candidates: 2
-- Rejected candidates: 45
+- Rejected candidates: 47
 - Shortlist size: 2
+
+## Top Shortlist
+
+- marcusquinn/aidevops — score 176
+  title: t2219: fix(ci): issue-sync.yml title-fallback applies status:done to non-parent issues referenced via `For #NNN`
+  url: https://github.com/marcusquinn/aidevops/issues/19719
+  signals: qol-regression
+  focus: repo false, org false, topics agent, agents, ai
+  fit: impact 52, change-size 28, merge 28, clarity 22, focus 18
+  repo: 195 stars, Shell, pushed 2026-04-18T20:55:47Z
+- ptitSeb/box64 — score 166
+  title: Possible regression with newer libgcc versions
+  url: https://github.com/ptitSeb/box64/issues/3794
+  signals: qol-regression
+  focus: repo false, org false, topics ai
+  fit: impact 44, change-size 32, merge 28, clarity 28, focus 6
+  repo: 5345 stars, C, pushed 2026-04-18T18:57:22Z
 
 ## Review outcome
 
 - No candidate survived reviewer
-- Fresh-window recheck at `2026-04-18T20:40:31Z`, still no change
-- `rmcrackan/Libation#1711` was the only head worth a direct glance, but the issue body is just an unfilled bug template with a log attachment and no narrowed repro
-- owner comments still point first at environment causes like DB access, antivirus, permissions, full disk, damaged DB, or another process locking the file, so the failure surface is not one visible repo-owned micro wedge
-- trailing shortlist item `cameri/nostream#507` is explicit test work rather than a broken-user-behavior fix
-
-## Top Shortlist
-
-- rmcrackan/Libation — score 192
-  title: the audible books keep on failing to download
-  url: https://github.com/rmcrackan/Libation/issues/1711
-  signals: micro-default
-  focus: repo false, org false, topics ai
-  fit: impact 60, change-size 38, merge 28, clarity 32, focus 6
-  repo: 5459 stars, C#, pushed 2026-04-18T19:30:02Z
-- cameri/nostream — score 134
-  title: test: integration tests for Proof of Work enforcement (NIP-13)
-  url: https://github.com/cameri/nostream/issues/507
-  signals: micro-default
-  focus: repo false, org false, topics none
-  fit: impact 26, change-size 38, merge 28, clarity 14, focus 0
-  repo: 810 stars, TypeScript, pushed 2026-04-18T19:47:03Z
+- `marcusquinn/aidevops#19719` was the only head worth a direct glance, but owner follow-up on the issue itself says the initially proposed `For/Ref` exclusion is insufficient because title-fallback can also hit unrelated issues outside the PR body's `For` set when task IDs collide
+- the same thread already has active collaborator dispatch claims and worker escalation, so soft-claim / merge-path collision pressure is high even before implementation
+- `ptitSeb/box64#3794` remained off-focus native runtime regression work, so there was no reason to mine further tails after the top head already failed on scope and collision risk
