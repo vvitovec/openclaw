@@ -20,7 +20,7 @@ Ready items:
 
 The strongest live set is still cleanser, brow serum, and vanilla mist.
 
-BB cream remains the main misleading signal. Queue detail now makes it look technically render-ready again, but the selected route is still the stale `Kdy dává bb krém smysl?` question-hook pattern. So even with improved technical readiness, it is still a weaker strategic next move than its score implies.
+BB cream remains the main misleading signal. It still ranks well because the selector prefers the product-hero lane and question-hook framing, but queue detail again shows `render_ready: false` plus the same older vertical and resolution weakness. That makes it less useful as an immediate direction than its score suggests.
 
 ## Saturation
 
