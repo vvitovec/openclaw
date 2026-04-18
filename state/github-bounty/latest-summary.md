@@ -18,6 +18,7 @@
 
 - No candidate survived reviewer
 - Fresh-window recheck: still no change
+- Second fresh-window recheck: still no change
 - `anthropics/claude-code#50315` is explicitly labeled `invalid` and points to Claude web GitHub connector behavior outside repo ownership
 - `Forsakringskassan/designsystem#3` is a dependency dashboard, not a bug-fix target
 
