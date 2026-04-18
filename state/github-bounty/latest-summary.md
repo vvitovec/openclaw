@@ -17,6 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck, still no change
 - `anthropics/claude-code#50478` was the strongest head on raw size, but the issue itself says the broken surface is the desktop/web chat shell rather than the terminal CLI path described by the public repo README
 - public evidence in this pass did not narrow the `Show in Finder` handler to one clearly owned checked-in module, so ownership remained too ambiguous for a micro-bounty patch
 - no open PR collision was visible for `#50478`, but hidden-surface ambiguity still fails the bar

@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. Snapshot `2026-04-18T18:20:14Z` was cleaner than the recent degraded runs, but its top believable head still died immediately. `anthropics/claude-code#50478` reports a plausible small failure, yet the issue itself says the broken surface is the desktop/web chat shell, not the terminal CLI path described by the public repo README. The report hypothesizes a shared path resolver between `Copy path` and `Show in Finder`, but public evidence still does not anchor that behavior to one checked-in repo module under clearly local ownership. The remaining shortlist tails were weaker or obviously non-bounty shape, so snapshot `2026-04-18T18:20:14Z` currently offers no implementation-worthy candidate.
+The newest refreshed snapshot also fails the reviewer bar. Snapshot `2026-04-18T18:20:14Z` was cleaner than the recent degraded runs, but its top believable head still died immediately. `anthropics/claude-code#50478` reports a plausible small failure, yet the issue itself says the broken surface is the desktop/web chat shell, not the terminal CLI path described by the public repo README. The report hypothesizes a shared path resolver between `Copy path` and `Show in Finder`, but public evidence still does not anchor that behavior to one checked-in repo module under clearly local ownership. The remaining shortlist tails were weaker or obviously non-bounty shape, so snapshot `2026-04-18T18:20:14Z` currently offers no implementation-worthy candidate. Fresh-window recheck at `2026-04-18T18:40:27Z` found no materially new public evidence.
 
 ## Last reviewed candidate
 
