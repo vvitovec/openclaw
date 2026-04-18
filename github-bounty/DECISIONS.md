@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `20:00:11Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T20:00:11Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation, wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T20:00:11Z`
   - Finder: refresh was required because snapshot `2026-04-18T19:00:49Z` had aged past the 45-minute gate. This run was cleaner on search health, but the shortlist shape was weak immediately and only the strongest head was worth direct review: `rmcrackan/Libation#1711`.
   - Reviewer: reject before implementation. The issue is not micro-bounty shape.
