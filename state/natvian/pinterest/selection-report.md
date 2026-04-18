@@ -2,9 +2,9 @@
 
 ## Winners
 
-TikTok winners are still diverse enough. The strongest set continues to span `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so TikTok still has a useful spread of story, explainer, and comparison formats.
+TikTok winners are still diverse enough. The strongest current set spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so the channel keeps a healthy mix of story, explainer, and comparison formats.
 
-Pinterest is less healthy in live operating terms. The ranked winner mix still looks broad because it includes `soft_lifestyle`, `education_card`, `product_hero`, and `comparison_or_routine`, and published history confirms both `product_hero` and `comparison_or_routine` can win. But the actual ready-to-queue pool is still only `serum-na-oboci-komu-se-vyplati`, `hloubkove-cisteni-bez-agrese`, and `vanilkova-mlha-kabelka`, so immediate Pinterest winner depth remains narrow.
+Pinterest is less diverse in live operating terms. The ranked winner surface still looks broad because it includes `soft_lifestyle`, `education_card`, `product_hero`, and `comparison_or_routine`, and published history confirms both `product_hero` and `comparison_or_routine` can win. But the actual ready-to-queue pool is still only `serum-na-oboci-komu-se-vyplati`, `hloubkove-cisteni-bez-agrese`, and `vanilkova-mlha-kabelka`, so immediate Pinterest winner depth remains narrow.
 
 ## Weak Spots
 
@@ -12,9 +12,9 @@ Candidate selection is still too narrow where it matters most, in queue-ready Pi
 
 The lane map is balanced, but usable winner depth is not. `education_card` is still inflated by blocked unpublished targets, so it adds theoretical variety without adding practical next-publish options. `product_hero` is also weaker than its score suggests because `bb-krem-lehke-sjednoceni` still has `render_ready: false` and practical asset issues from square framing and low resolution.
 
-At the same time, `deodorant-bezna-chyba` is a real published proof point for `comparison_or_routine`, but that format is not yet carrying enough of the next-ready workload. So Pinterest still leans too much on softer editorial winners while sharper commercial formats are either blocked or underrepresented in the live pool.
+The queue also confirms that `deodorant-bezna-chyba` is a real published proof point for `comparison_or_routine`, but that format is not carrying enough of the next-ready workload yet. So Pinterest still leans too much on softer editorial winners while sharper commercial formats are either blocked or underrepresented in the live pool.
 
-TikTok is healthier, but `voiceover_product_explainer` is still the easiest default and could crowd out `ugc_like_story` and `voiceover_story` if the selector stops protecting variety on purpose.
+TikTok is healthier, but `voiceover_product_explainer` is still the easiest default and could crowd out `ugc_like_story` and `voiceover_story` if the selector stops protecting variety deliberately.
 
 ## Next Candidate Upgrades
 
