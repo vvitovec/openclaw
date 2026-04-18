@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `openclaw/openclaw#68113` is current and high-impact, but it is already covered by open PR `#68089` (`mattermost: fix /oc_* slash command 503 from duplicate slash-state instance`), which appears to own the same exact failure surface. `pimutils/khal#1410` is weaker, off-focus, and does not justify mining once the top real head already fails on collision. Snapshot `2026-04-18T13:40:11Z` is exhausted and offers nothing worth implementing. Fresh-window recheck at `2026-04-18T14:00:27Z` found no materially new public evidence.
+The newest refreshed snapshot also fails the reviewer bar. `openclaw/openclaw#68113` is current and high-impact, but it is already covered by open PR `#68089` (`mattermost: fix /oc_* slash command 503 from duplicate slash-state instance`), which appears to own the same exact failure surface. `pimutils/khal#1410` is weaker, off-focus, and does not justify mining once the top real head already fails on collision. Snapshot `2026-04-18T13:40:11Z` is exhausted and offers nothing worth implementing. Fresh-window recheck at `2026-04-18T14:00:27Z` found no materially new public evidence. Fresh-window recheck at `2026-04-18T14:20:26Z` still found no materially new public evidence.
 
 ## Last reviewed candidate
 
