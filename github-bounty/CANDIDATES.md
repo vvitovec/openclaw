@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot again produced a weak off-focus shortlist, and its top hit `FreeCAD/FreeCAD#15682` died immediately under reviewer. The issue is real, but it is a stale 2024 core-GUI behavior bug in a very large C++ repo, not a clean micro-bounty surface. The thread only shows periodic stale-bot nudges plus user confirmations, and the bug shape points toward document-tab / link-lifecycle behavior rather than one obvious one-line local fix. Open PR traffic in the same repo also already includes nearby interfile-link workflow work, which adds merge-path noise before any implementation starts. That makes the weaker tails a bad bet for this snapshot too.
+The newest refreshed snapshot produced only one reviewer-ready item, `aibtcdev/agent-news#518`, and it died instantly under reviewer. Despite focus-keyword overlap, it is not a software defect at all. It is an open call for four DRI seats, effectively project staffing / operating-model control-plane text rather than a repo-owned bug with a patch surface. The scorer badly over-weighted topic words like agent, platform, and revenue. With the only shortlist item invalidated on category alone, the snapshot is exhausted.
 
 ## Last reviewed candidate
 
-- Repo / issue: FreeCAD/FreeCAD #15682
-- URL: https://github.com/FreeCAD/FreeCAD/issues/15682
-- Finder verdict: top-ranked candidate from snapshot `2026-04-18T00:43:04Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: aibtcdev/agent-news #518
+- URL: https://github.com/aibtcdev/agent-news/issues/518
+- Finder verdict: only reviewer-ready item from snapshot `2026-04-18T01:00:44Z`, so it had to be attacked directly before trusting the refresh at all.
 - Reviewer kill shot:
-  - the issue was opened in 2024 and is currently labeled `Status: Stale`, which is already weak merge-shape for a fresh bounty pass
-  - the symptom lives in FreeCAD core document-tab behavior around linked documents, which is a large C++ GUI/state surface rather than a clearly narrowed micro patch
-  - the issue thread contains only stale-bot messages and user confirmations, with no maintainer narrowing to a fix file or root cause
-  - open PR search already surfaced nearby interfile-link workflow traffic in the same repo, including `#29360` (`Link&SubshapeBinder: Try to restore interfile workflow`), so even a plausible local patch would start with merge-path noise
+  - the issue title itself is `Open Call: 4 DRI Seats — Treasury, Platform, Correspondent Success, Revenue`, which is hiring / role-allocation language, not a bug report
+  - the thread reads like operating-model and editorial-policy discussion, not a defect narrowed to code
+  - there is no stated broken behavior, no fix file, and no repo-owned micro patch thesis to defend
+  - open PR search only found unrelated docs traffic, which reinforces that this is control-plane/project-governance noise rather than bounty surface
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

@@ -36,6 +36,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T01:00:44Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `aibtcdev/agent-news#518` is not bug-fix surface at all. It is an open call for project DRI seats, with discussion centered on platform/editorial/revenue operating structure rather than a broken repo behavior.
+  - Public evidence:
+    - issue title is `Open Call: 4 DRI Seats — Treasury, Platform, Correspondent Success, Revenue`
+    - the issue has no bug labels and does not describe any concrete broken code path
+    - issue comments discuss incentives, editorial integrity, deployment blocking, and experiment governance, not a defect narrowed to one file
+    - open PR search only surfaced unrelated docs traffic, not a fix path tied to the issue
+  - Exact rejection reason: staffing / roadmap control-plane issue, not a defensible micro patch candidate.
+
 - Snapshot `2026-04-18T00:43:04Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
   - Reviewer: reject before implementation. `FreeCAD/FreeCAD#15682` is a real bug, but not a defendable micro-bounty patch target. It is stale, off-focus, and sits in a large core GUI/document-link surface without public evidence that narrows the fix to one local file or tiny behavior change.
