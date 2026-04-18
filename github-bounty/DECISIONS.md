@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after degraded `15:23:38Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T15:23:38Z` was still within the 45-minute gate, and the scan was already degraded by GitHub secondary rate limiting.
+  - Reviewer/final-validator stance: do not reopen an exhausted degraded fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T15:23:38Z`
   - Finder: refresh was required because snapshot `2026-04-18T14:40:12Z` had aged past the 45-minute gate. The new run was degraded by GitHub secondary rate limiting, so only the strongest visible head was trusted for direct review: `anthropics/claude-code#49282`, with `camunda/connectors#72` and `cnighswonger/claude-code-cache-fix#39` trailing as weaker shortlist items.
   - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
