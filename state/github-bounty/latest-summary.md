@@ -21,6 +21,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `openclaw/openclaw#68237` is real and current, but the likely fix point still appears split across shared reply-runtime secret resolution, raw-config Slack account rereads, and final reply dispatch
 - no direct PR collision was visible, but scope ambiguity still fails the micro-bounty bar
 

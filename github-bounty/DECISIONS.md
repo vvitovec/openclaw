@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `16:15:48Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T16:15:48Z` was still within the 45-minute gate, and its only believable shortlist head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T16:15:48Z`
   - Finder: refresh was required because snapshot `2026-04-18T15:23:38Z` had aged past the 45-minute gate. The new run again had one minor search error, but it produced exactly one believable shortlist head worth direct review: `openclaw/openclaw#68237`.
   - Reviewer: reject before implementation. The bug is real and current, but the patch shape is still not defensibly micro.
