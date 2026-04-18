@@ -46,3 +46,4 @@
 - No Discord notification
 - Snapshot `2026-04-18T05:00:11Z` reviewed and exhausted
 - No candidate survived reviewer
+- Fresh-window recheck: no change
