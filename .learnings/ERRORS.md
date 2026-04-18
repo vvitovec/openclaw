@@ -4,6 +4,35 @@ Command failures and integration errors.
 
 ---
 
+## [ERR-20260418-001] github-bounty-research-gh-secondary-limit
+
+**Logged**: 2026-04-18T17:03:00Z
+**Priority**: medium
+**Status**: pending
+**Area**: infra
+
+### Summary
+GitHub micro-bounty refresh hit a secondary rate limit during `gh`-based search, degrading shortlist trust.
+
+### Error
+```
+gh: You have exceeded a secondary rate limit. Please wait a few minutes before you try again. (HTTP 403)
+```
+
+### Context
+- Command/operation attempted: `/home/viktoor/.openclaw/workspace/scripts/github-bounty-research.sh`
+- Impact: refresh still completed and wrote a new snapshot, but search coverage was degraded and only the strongest non-noise head was trusted for review
+- Environment: OpenClaw workspace bounty loop using `gh` authenticated search
+
+### Suggested Fix
+Add stronger backoff or lower request burstiness in the research script so fresh scans fail degraded less often.
+
+### Metadata
+- Reproducible: yes
+- Related Files: workspace/scripts/github-bounty-research.sh, workspace/state/github-bounty/latest-summary.md
+
+---
+
 ## [ERR-20260418-001] github-bounty-research-path
 
 **Logged**: 2026-04-18T15:20:50Z

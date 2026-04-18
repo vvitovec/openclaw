@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T17:02:27Z`
+  - Finder: refresh was required because snapshot `2026-04-18T16:15:48Z` had aged past the 45-minute gate. The run degraded again on GitHub secondary rate limiting, so only the strongest non-noise head was trusted for direct review. The scorer's top hit `anthropics/claude-code#50437` died on sight because it is a broad desktop-app crash in a CLI repo with no public micro-fix anchor. The next-best plausible head was `nextlevelbuilder/goclaw#954`.
+  - Reviewer: reject before implementation. The issue is current and repo-owned, but it is not micro-bounty shape.
+  - Public evidence:
+    - `nextlevelbuilder/goclaw#954` explicitly asks for four materially different changes: permanent `system` emergency-owner semantics, `OwnerIDs` validation, clean tenant ownership transfer, and an official recovery/reset command
+    - public code in `internal/gateway/router.go` confirms owner handling currently branches through gateway-token auth and `isOwnerID(...)`, but that only anchors one slice of the report rather than the whole required behavior
+    - there were no issue comments and no open PR collision for `#954`, but collision is not the blocker here; scope and solution ambiguity are
+    - `gardener/gardener#9221` remained explicit dependency-dashboard automation noise, so the degraded snapshot had no credible tail worth mining after the best plausible head already failed
+  - Exact rejection reason: degraded fresh snapshot, wrong patch economics. The best repo-owned candidate widens across security policy, config validation, tenant-state migration, and recovery UX, so there is no defensible one-file micro patch to publish.
+
 - 2026-04-18 fresh-window defer after `16:15:48Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T16:15:48Z` was still within the 45-minute gate, and its only believable shortlist head had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
