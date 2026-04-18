@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-The queue has enough hero-product coverage, but it still lacks near-term Pinterest throughput.
+The queue still has enough product variety, but it still has no immediate Pinterest-ready output.
 
 - 8 total queue items
 - 0 ready to queue
@@ -12,28 +12,28 @@ The queue has enough hero-product coverage, but it still lacks near-term Pintere
 - 2 published
 - 0 pending asset jobs
 
-The biggest issue is no longer asset review pressure. The real bottlenecks are blocked destinations, cooldown windows, and stale content structure. Natvian already has product breadth across BB krém, deodorant, cleanser, brow serum, vanilla mist, and routine content. That means the next gains need to come from sharper lane selection and less repetitive framing, not from adding more generic concepts.
+The bottleneck is not idea supply. Natvian already has coverage across BB krém, deodorant, cleanser, brow serum, vanilla mist, and routine content. The real constraint is that too much of the remaining queue is tied up in blocked destinations, cooldown windows, and repeated framing patterns. The next useful gains need to come from cleaner lane selection and sharper use-case angles, not from adding more broad educational concepts.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still over-allocated. It takes 3 Pinterest-format slots while 3 queue items are still blocked by unpublished targets and 0 items are ready to queue.
-- The “Kdy dává X smysl?” hook family is stale. It now shows up across BB krém, brow serum, deodorant, and related variants often enough that it reads as template reuse rather than a fresh product angle.
-- `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already live in that tone space, so another adjacent editorial treatment would add less than a clearer routine or decision-use-case pin.
-- Comparison framing is no longer the biggest opportunity gap. Deodorant already proved that lane can work, so repeating comparison logic immediately is weaker than opening more routine or utility-driven content.
-- Existing format winners are being reused more than distinct decision contexts are being explored. The queue looks varied by product, but not varied enough by real-life use case.
-- Vanilla mist still carries a repetition risk because its review issues remain specific: incomplete-copy risk, small-screen readability pressure, and Natvian-versus-product-brand clarity.
+- `education_card` is still over-allocated. It occupies 3 Pinterest-format slots while 3 queue items remain blocked by unpublished targets and 0 items are ready to queue.
+- The “Kdy dává X smysl?” family is stale. It now repeats across BB krém, brow serum, deodorant, and adjacent variants enough that it feels like template churn rather than product-specific insight.
+- `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already cover that tone space, so another adjacent editorial treatment would add less than a clearer routine or utility lane.
+- Comparison framing is no longer the biggest gap. Deodorant already proved that lane can work, so another immediate comparison-led push is lower leverage than opening more routine or daily-decision content.
+- The queue is more varied by product than by real-life use case. That makes it look broader than it actually is.
+- Vanilla mist remains a repetition risk because its review issues are still specific: incomplete-copy risk, small-screen readability pressure, and Natvian-versus-product-brand clarity.
 
 ## Underused Lanes
 
 The strongest underused opportunities now are:
 
-- A true cleanser routine lane. Cleansing foam is still underused in a real evening-reset or step-by-step sensitive-skin routine frame.
-- Brow serum with tighter expectation-setting. “Komu se vyplatí” is still too broad. Better directions are sparse brows, overplucked brows, or reducing daily brow-pencil effort.
-- Vanilla mist in broader utility framing. It has more room in commute refresh, desk reset, after-work reset, low-effort ritual, or giftable self-care than in another bag-only treatment.
-- Live-target product pins that use direct-benefit or normal-day decision framing instead of another question hook.
-- Routine-led content tied to live destinations. This is more useful right now than expanding education-card inventory that stays blocked behind unpublished targets.
+- A true cleanser routine lane. Cleansing foam is still underused in a real evening-reset or step-by-step sensitive-skin frame.
+- Brow serum with tighter expectation-setting. “Komu se vyplatí” is still too broad. Better angles are sparse brows, overplucked brows, or reducing daily brow-pencil effort.
+- Vanilla mist in broader utility framing. It has more room in commute refresh, desk reset, after-work reset, low-effort ritual, or giftable self-care than in another bag-only scenario.
+- Live-target product pins using direct-benefit or ordinary-day decision framing instead of another question hook.
+- Routine-led content tied to live destinations. This is more useful right now than expanding more education-card inventory that stays blocked behind unpublished targets.
 
 ## Recommended Mix
 
