@@ -2,11 +2,11 @@
 
 ## Snapshot
 
-The queue is stable again and slightly healthier than the previous pass because cleanser is back in the ready set.
+The queue is stable again, and the usable next set remains cleaner than the ranking tables imply.
 
 - 8 total queue items
 - 3 ready to queue
-- 0 items needing asset render
+- 0 items needing asset render in the summary snapshot
 - 3 blocked by unpublished targets
 - 0 blocked by rate limit
 - 0 blocked by quality review in the summary snapshot
@@ -19,9 +19,9 @@ Ready items:
 - `hloubkove-cisteni-bez-agrese`
 - `vanilkova-mlha-kabelka`
 
-That means the live next set is cleaner again: brow serum, cleanser, and vanilla mist are the real near-term directions.
+The real near-term set is still brow serum, cleanser, and vanilla mist.
 
-BB cream is still being overrated by selection logic. In `queue.json`, its active Pinterest asset is still `render_ready: false`, and the selected route is still the stale `Kdy dává bb krém smysl?` question hook. So the ranking system is still surfacing a weaker lane than the practical queue state supports.
+The important contradiction is BB cream. It still scores highly in the selector tables, but in `queue.json` its active Pinterest asset is back to `render_ready: false`, and the selected route is still the stale `Kdy dává bb krém smysl?` question-hook variant. So the ranking layer is still overstating that lane.
 
 ## Saturation
 
@@ -29,9 +29,9 @@ The most overused or stale areas right now are:
 
 - `education_card` is still overused at 3 Pinterest slots.
 - `comparison_lane` already has enough weight at 2 items, especially with deodorant already published.
-- Repeated `Kdy dává X smysl?` hooks are stale. BB cream is the clearest current example, and deodorant variants still show the same fallback pattern.
+- Repeated `Kdy dává X smysl?` hooks are stale. BB cream is the clearest current example, and deodorant variants still show the same fallback tendency.
 - `soft_lifestyle` is close to saturation as a visual mode because brow serum and vanilla mist already occupy that territory.
-- The system still has more product diversity than situation diversity, so the feed logic feels templated instead of tied to real daily-use moments.
+- The queue still has more product diversity than real situation diversity, which makes the content system feel templated instead of tied to daily use moments.
 
 Current blockers shaping the mix:
 
@@ -43,8 +43,8 @@ Current blockers shaping the mix:
 
 The clearest underused lanes now are:
 
-- **Routine cleanser content**. `hloubkove-cisteni-bez-agrese` is ready again and remains the strongest missing use-moment lane.
-- **Specific brow-serum pain-point content**. Brow serum is ready, but `komu se vyplatí` is still broader and weaker than a sparse-brow or overplucked-brow angle.
+- **Routine cleanser content**. `hloubkove-cisteni-bez-agrese` is ready and still the strongest missing use-moment lane.
+- **Specific brow-serum pain-point content**. Brow serum is ready, but `komu se vyplatí` is broader and weaker than a sparse-brow or overplucked-brow angle.
 - **Utility-led vanilla mist content**. Vanilla mist remains underused as handbag, commute, desk, or after-work reset content.
 - **Concrete daily-use situations** are underused compared with explainers, education-card logic, and reusable question-hook templates.
 
@@ -60,7 +60,7 @@ Most underused hero-product and angle combinations right now:
 Next 3-5 content directions:
 
 1. **Cleanser foam, evening-reset routine pin**  
-   Highest-value next move because it is ready again and fills the biggest situational gap.
+   Highest-value next move because it is ready and fills the biggest missing situational lane.
 
 2. **Brow serum, sparse-brow or overplucked-brow angle**  
    Keep the product, but narrow the framing away from generic `komu se vyplatí` language.
@@ -71,7 +71,7 @@ Next 3-5 content directions:
 4. **Pause new education-card additions**  
    Do not expand that share until blocked targets clear and routine content gets more actual throughput.
 
-5. **Hold BB cream unless it switches to direct-benefit framing**  
+5. **Hold BB cream unless it switches to direct-benefit framing and true readiness**  
    If it stays in rotation later, use low-makeup-day, lighter-coverage utility framing and avoid the stale question-hook.
 
 Recommended next-cycle mix:
