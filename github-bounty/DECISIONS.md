@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T22:15:47Z`
+  - Finder: refresh was required because snapshot `2026-04-18T22:00:11Z` had aged past the 45-minute gate. This run surfaced `google-gemini/gemini-cli#25216` as the strongest head because the stack trace names `loadServerHierarchicalMemory` and the failure looked like a possible tiny Windows-path guard.
+  - Reviewer: reject before implementation. Duplicate pressure and solution ambiguity are already too high.
+  - Public evidence:
+    - the issue has a concrete stack trace, but it also bundles extra context around repeated self-upgrade failure and Windows virtual drive behavior, so the failing layer is not cleanly narrowed to one tiny patch
+    - the issue already has bot-linked duplicate pressure to `#21975`, which is enough to make fresh effort low leverage until the relationship is clearly disproven
+    - nearby open PR search also shows active EISDIR-related work in the repo, which raises merge-path collision risk even if it is not proven to be the exact same bug
+    - public evidence does not yet prove whether the right answer is a local `realpath` fallback, broader Windows path normalization, or already-covered adjacent work, so the micro-fix thesis is still too ambiguous
+    - weaker tails from this snapshot did not justify further mining after the top head already failed on ambiguity and duplicate pressure
+  - Exact rejection reason: fresh snapshot, wrong certainty shape. The top head sounds small from the stack trace, but duplicate pressure plus multiple plausible fix paths make it too ambiguous for a defendable micro-bounty patch.
+
 - Snapshot `2026-04-18T22:00:11Z`
   - Finder: refresh was required because snapshot `2026-04-18T21:00:13Z` had aged past the 45-minute gate. This run surfaced `anthropics/claude-code#50542` as the strongest head because it looked like a tiny visible regression in hook output rendering.
   - Reviewer: reject before implementation. Public code still does not expose a defendable micro fix surface.
