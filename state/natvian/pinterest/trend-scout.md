@@ -19,9 +19,9 @@ Ready items:
 
 The strongest live directions are still cleanser, brow serum, and vanilla mist.
 
-BB cream remains the main misleading signal. The top-level state keeps making it look more live than it really is, but the queue detail still shows `render_ready: false`, a stale `Kdy dává bb krém smysl?` question hook, and older readability/format weakness. That keeps it strategically weaker than its selector score suggests.
+BB cream remains the main misleading signal. The queue contract now makes published items serialize `render_ready: false`, which is cleaner, but the selector still overvalues the stale `Kdy dává bb krém smysl?` question-hook path. Combined with the older readability and format weakness, that keeps BB cream strategically weaker than its score suggests.
 
-Cleanser remains a strong candidate, but prompt review now makes it clearer that product-led reuse still needs big overlay-led framing because bottle text and language cues are not reliable on small screens.
+Cleanser remains a strong candidate, but it still needs overlay-led routine framing rather than bottle-led communication, because prompt-review keeps reinforcing that tiny product text is not dependable on small screens.
 
 ## Saturation
 
