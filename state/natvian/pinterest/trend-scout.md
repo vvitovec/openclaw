@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-Pinterest still has concept coverage, but the queue remains stalled.
+Pinterest still has concept coverage, but the queue remains blocked at the throughput level.
 
 - 8 total queue items
 - 0 ready to queue
@@ -12,29 +12,29 @@ Pinterest still has concept coverage, but the queue remains stalled.
 - 2 published
 - 0 pending asset jobs
 
-The core problem is still not idea volume. The queue already covers BB krém, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The issue is that too much of the inventory is tied to unpublished destinations, cooldown windows, or repeated selection logic. The system keeps finding variations of the same content pattern instead of opening fresher live-target lanes.
+This is not an idea shortage. The current queue already spans BB krém, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The actual problem is that too much of the mix is trapped behind unpublished destinations, cooldown windows, and repeated selection logic. The system keeps generating enough concepts, but not enough genuinely distinct, live-target Pinterest moves.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still over-allocated, with 3 Pinterest-format slots despite education-style concepts being the most exposed to unpublished-target blocking.
-- Question-hook framing is still saturated, especially the “Kdy dává X smysl?” family. It now feels like system habit, not discovery.
-- `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already occupy that visual space, so another adjacent soft editorial pin would add less than a more practical use-case angle.
-- Comparison-led logic has enough representation already. With 2 comparison-lane items in queue and deodorant already published, it is no longer the best place to expand.
-- Existing product-asset reuse remains a weak spot when it falls back to non-vertical or low-information imagery. The prompt review still shows readability pressure, tiny-label dependence, and weak mobile clarity.
-- Vanilla mist remains fragile because incomplete-copy risk is still active on that item, making it easy to repeat badly if the angle stays too close to the current handbag framing.
-- The queue is diversified by product, but not enough by real-life decision moment. Too many items still collapse into education or “for who / when does it make sense” framing.
+- `education_card` is still over-allocated, with 3 Pinterest-format slots even though education-style concepts are the most exposed to unpublished-target blocking.
+- Question-hook framing is still saturated, especially the “Kdy dává X smysl?” family. It now reads like template reuse instead of fresh angle discovery.
+- `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already occupy that visual-emotional territory, so more adjacent soft editorial treatments would add less than practical use-case content.
+- Comparison-led logic has enough representation for now. With 2 comparison-lane items and deodorant already published, another comparison-first push is lower leverage than opening more ordinary-day or routine pins.
+- Existing product-asset reuse is still a weak spot when it falls back toward square or low-information imagery. The prompt-review pattern still shows readability pressure, tiny-label dependence, and mobile clarity risk.
+- Vanilla mist remains structurally fragile because incomplete-copy risk is still attached to that item, making it easy to repeat badly if the framing stays too close to the current handbag story.
+- The queue is more diversified by product name than by real-life decision moment. Too many items still collapse into education, “for who,” or “when does it make sense” framing.
 
 ## Underused Lanes
 
 The clearest underused opportunities now are:
 
-- A true cleanser routine lane. `hloubkove-cisteni-bez-agrese` still has the best room to become a useful evening-reset or step-by-step sensitive-skin concept.
-- Brow serum with narrower expectation-setting. `serum-na-oboci-komu-se-vyplati` is promising, but the current broad “komu se vyplatí” frame is weaker than sparse brows, overplucked brows, or less pencil-dependence.
-- Vanilla mist in practical transition moments. `vanilkova-mlha-kabelka` has more upside in commute refresh, desk reset, after-work reset, or low-effort ritual framing than in another soft aesthetic carry-item story.
-- BB cream in direct-benefit framing. The factory already contains stronger direct-benefit copy, but the selection pattern still leans back to question hooks.
-- Live-target ordinary-day content. Right now the biggest gap is not more education breadth, but more simple product pins tied to live URLs and believable daily use moments.
+- A true cleanser routine lane. `hloubkove-cisteni-bez-agrese` still has the strongest room to become a useful evening-reset or step-by-step sensitive-skin pin instead of another general explainer.
+- Brow serum with narrower expectation-setting. `serum-na-oboci-komu-se-vyplati` is promising, but the broad “komu se vyplatí” frame is weaker than sparse brows, overplucked brows, or less daily brow-pencil effort.
+- Vanilla mist in practical transition moments. `vanilkova-mlha-kabelka` has more upside in commute refresh, desk reset, after-work reset, or low-effort ritual framing than in another soft carry-item mood story.
+- BB cream in direct-benefit framing. The factory already has stronger direct-benefit copy available, but selection still drifts back toward question hooks.
+- Live-target ordinary-day content. Right now the biggest gap is not more educational breadth, but more simple pins tied to live URLs and believable daily-use moments.
 
 Underused hero products and angles:
 
@@ -54,7 +54,7 @@ Next 3-5 content directions:
    Replace the broad “komu se vyplatí” angle with a narrower, more believable use case like sparse brows, overplucked brows, or less daily brow-pencil effort.
 
 3. **Vanilla mist, utility-context refresh**  
-   Move from handbag mood framing into commute, desk, after-work, or quick-reset utility, with short complete overlay copy.
+   Move away from handbag mood framing into commute, desk, after-work, or quick-reset utility, with short complete overlay copy.
 
 4. **BB cream, direct-benefit ordinary-day pin**  
    Use lighter coverage, easier morning routine, or no-heavy-makeup-day framing instead of another “Kdy dává X smysl?” variant.
