@@ -16,11 +16,12 @@
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
 4. Do not touch `gastownhall/gastown#3673` again from the bounty loop unless PR `#3674` gets explicit review feedback that changes the patch.
-5. Snapshot `2026-04-18T05:45:47Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `Forsakringskassan/designsystem#3` died as dependency-dashboard automation noise, and `Mnehmos/mnehmos.rpg.mcp#50` died because direct public code inspection revealed split combat-action ownership across a fake-success consolidated `dash` wrapper, legacy move enforcement, and already-correct engine-level dash state.
-6. Snapshot `2026-04-18T05:00:11Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. `anthropics/claude-code#50273` died on invalid repo ownership, `bmad-code-org/BMAD-METHOD#2280` died on workflow/policy redesign scope, and `marcusquinn/aidevops#19632` died on diagnosis-heavy owner-task scope.
-7. Snapshot `2026-04-18T04:00:10Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. Its only shortlist item `anthropics/claude-code#50258` failed on solution ambiguity, duplicate-taint, and weak repo-local code narrowing.
-8. Snapshot `2026-04-18T03:00:11Z` is also exhausted historical context only. Do not rerun or mine weaker tails from it. Its top hit `Cannoneers-of-Create/CreateBigCannons#864` failed on config-sensitive world-state ambiguity, and its second hit `1024pix/pix#5637` is only dependency-dashboard noise.
-9. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
+5. Snapshot `2026-04-18T06:40:12Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `anthropics/claude-code#50298` died on explicit invalid repo ownership and hidden connector/backend surface. `anthropics/claude-code#42041` died on desktop-app ownership ambiguity plus nearby notification/plugin PR noise.
+6. Snapshot `2026-04-18T05:45:47Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. `Forsakringskassan/designsystem#3` died as dependency-dashboard automation noise, and `Mnehmos/mnehmos.rpg.mcp#50` died because direct public code inspection revealed split combat-action ownership across a fake-success consolidated `dash` wrapper, legacy move enforcement, and already-correct engine-level dash state.
+7. Snapshot `2026-04-18T05:00:11Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. `anthropics/claude-code#50273` died on invalid repo ownership, `bmad-code-org/BMAD-METHOD#2280` died on workflow/policy redesign scope, and `marcusquinn/aidevops#19632` died on diagnosis-heavy owner-task scope.
+8. Snapshot `2026-04-18T04:00:10Z` is exhausted historical context only. Do not rerun or mine weaker tails from it. Its only shortlist item `anthropics/claude-code#50258` failed on solution ambiguity, duplicate-taint, and weak repo-local code narrowing.
+9. Snapshot `2026-04-18T03:00:11Z` is also exhausted historical context only. Do not rerun or mine weaker tails from it. Its top hit `Cannoneers-of-Create/CreateBigCannons#864` failed on config-sensitive world-state ambiguity, and its second hit `1024pix/pix#5637` is only dependency-dashboard noise.
+10. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
@@ -132,6 +133,10 @@
 23. Add an invalid-surface gate before implementation:
    - reject immediately when the repo labels the issue `invalid` because the reported product or surface is outside repo ownership
    - do not promote desktop-app, billing, or service issues inside a CLI repo unless public code clearly narrows the fix back into the repo
+24. Add a desktop-app surface gate before implementation:
+   - reject desktop notification, tray, dock, or window-behavior bugs in CLI repos unless the issue body and public code clearly narrow the problem to a checked-in desktop wrapper under repo control
+   - reject when the reporter is clearly describing Claude.ai / app behavior rather than a repo-owned CLI/runtime path
+   - treat nearby plugin or hook PRs for similar user-visible behavior as merge-path noise unless one exact code path is obviously owned here
 22. Add a product-behavior ambiguity gate before implementation:
    - reject issues when the reporter or first comments present multiple materially different valid fixes, such as behavior change versus filtering option versus documentation change
    - reject notification or monitor bugs when duplicate automation already points at nearby routing or event-delivery issues unless public code cleanly isolates the new defect

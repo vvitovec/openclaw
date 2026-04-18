@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T06:40:12Z`
+  - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate. The new run produced two shortlist heads worth a quick adversarial pass: `anthropics/claude-code#50298` and `anthropics/claude-code#42041`.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#50298` is already labeled `invalid`, and the issue body itself says this is a Claude.ai web Gmail connector bug rather than a Claude Code repo bug
+    - the same issue explicitly says the reporter is not using Claude Code and frames the likely fix direction around server-side Gmail connector behavior outside public repo ownership
+    - `anthropics/claude-code#42041` is a desktop Claude.ai notification issue rather than a clearly repo-owned Claude Code CLI defect, and the public thread confirms cross-platform desktop-app behavior rather than one obvious local code path in this repo
+    - open PR search for the notification path already shows nearby notification/plugin work, which further reduces leverage even before code inspection
+  - Exact rejection reason: both shortlist heads are wrong-surface candidates. One is explicitly invalid and outside repo ownership; the other is desktop-app behavior with fuzzy ownership and merge-path noise.
+
 - 2026-04-18 fresh-window defer after `05:45:47Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T05:45:47Z` was still within the 45-minute gate, and its only believable non-noise candidate had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
