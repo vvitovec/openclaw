@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-18T00:20:45Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `dotnet/maui#35025`, failed because the issue itself says the regression is in `dotnet/runtime`, not MAUI, and open PR search already showed active HybridWebView warning-path work in MAUI.
+4. Snapshot `2026-04-18T00:43:04Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `FreeCAD/FreeCAD#15682`, failed because it is a stale large-surface core GUI/link-state bug in a huge repo, with no maintainer narrowing and nearby interfile-link PR traffic already adding merge-path noise.
 5. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -134,9 +134,13 @@
    - reject when the issue title or body directly says the regression lives in another repo or upstream runtime/component
    - reject when the issue text explicitly says no local repo code change is needed
    - reject when same-surface PR traffic already exists in the local repo while the issue still points upstream for the real fix
-26. Add a shortlist-shape gate after refresh:
+26. Add a stale-core-surface gate after refresh:
+   - reject stale issues in very large repos when the thread only contains stale-bot nudges plus user confirmations, with no maintainer narrowing toward a fix file or root cause
+   - reject document-tab, GUI-state, or linked-resource lifecycle bugs when the public symptom spans shared core behavior rather than one obvious local guard
+   - reject when nearby PR traffic already touches the same broad surface, even if no PR explicitly references the issue number
+27. Add a shortlist-shape gate after refresh:
    - if the top believable candidate is docs-only drift, explicit feature work, obviously non-micro compiler/runtime work, already claimed by an open PR/member fix comment, or blocked by large-surface verification requirements like API-key-gated repro in a huge repo, mark the snapshot exhausted and stop
    - do not keep squeezing weaker tails once the best item already fails the bar on category, collision, or verification economics alone
    - prefer waiting for a genuinely new candidate over generating duplicate rejection churn
-27. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-28. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+28. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+29. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

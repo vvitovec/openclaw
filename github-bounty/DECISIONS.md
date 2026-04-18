@@ -36,6 +36,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T00:43:04Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `FreeCAD/FreeCAD#15682` is a real bug, but not a defendable micro-bounty patch target. It is stale, off-focus, and sits in a large core GUI/document-link surface without public evidence that narrows the fix to one local file or tiny behavior change.
+  - Public evidence:
+    - issue was opened `2024-07-29` and is labeled `Status: Stale`
+    - issue thread only shows stale-bot prompts plus user confirmations that it still reproduces on newer builds
+    - labels are `Mod: Core`, `Topic: Link`, and `Type: Bug`, which point at shared document/link lifecycle behavior rather than one obvious micro patch
+    - the symptom is "closing one document creates more tabs for linked documents", which suggests document-tab and linked-document reopening behavior rather than a one-line guard
+    - open PR search already surfaced nearby interfile-link workflow traffic in the repo, including `#29360` `Link&SubshapeBinder: Try to restore interfile workflow`
+  - Exact rejection reason: stale large-surface GUI/state bug with weak patch anchoring and nearby merge-path noise, not an exceptional micro fix.
+
 - 2026-04-17 publish-gate review: t3-oss/create-t3-turbo #1232
   - URL: https://github.com/t3-oss/create-t3-turbo/issues/1232
   - Finder: this remained the best candidate to interrogate because it is in a preferred repo family, the issue is still open, `tooling/eslint/package.json` still includes `eslint-plugin-jsx-a11y`, `tooling/eslint/react.ts` still does not wire it in, and no open PR or issue comment currently claims the exact fix surface.

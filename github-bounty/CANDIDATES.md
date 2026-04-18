@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a fresh shortlist, but its top hit `dotnet/maui#35025` died immediately under reviewer because it is explicitly an upstream-owned build regression, not a repo-owned micro fix. The issue body itself says the MAUI code is already correct, points to `dotnet/runtime#124801` as the regression source, and says it is waiting on `dotnet/runtime#127017`. On top of that, open PR search already surfaced active HybridWebView warning work in the same repo. That makes the weaker tails a bad bet for this snapshot.
+The newest refreshed snapshot again produced a weak off-focus shortlist, and its top hit `FreeCAD/FreeCAD#15682` died immediately under reviewer. The issue is real, but it is a stale 2024 core-GUI behavior bug in a very large C++ repo, not a clean micro-bounty surface. The thread only shows periodic stale-bot nudges plus user confirmations, and the bug shape points toward document-tab / link-lifecycle behavior rather than one obvious one-line local fix. Open PR traffic in the same repo also already includes nearby interfile-link workflow work, which adds merge-path noise before any implementation starts. That makes the weaker tails a bad bet for this snapshot too.
 
 ## Last reviewed candidate
 
-- Repo / issue: dotnet/maui #35025
-- URL: https://github.com/dotnet/maui/issues/35025
-- Finder verdict: top-ranked candidate from snapshot `2026-04-18T00:20:45Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: FreeCAD/FreeCAD #15682
+- URL: https://github.com/FreeCAD/FreeCAD/issues/15682
+- Finder verdict: top-ranked candidate from snapshot `2026-04-18T00:43:04Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is labeled `Known Build Error` in a very large repo and is framed as an Android NativeAOT / ILC regression tied to `dotnet/runtime`, not a clean MAUI-local bug
-  - the issue body explicitly says the `[FeatureGuard]` setup is already correct in MAUI and that resolution is waiting on upstream runtime work
-  - open PR search already found active HybridWebView warning-surface PRs in MAUI, including an explicit copilot-swe-agent PR on the same warning path, so leverage is already poor even before implementation
-  - no further repo skim was needed because upstream ownership plus active collision risk already kill the candidate
+  - the issue was opened in 2024 and is currently labeled `Status: Stale`, which is already weak merge-shape for a fresh bounty pass
+  - the symptom lives in FreeCAD core document-tab behavior around linked documents, which is a large C++ GUI/state surface rather than a clearly narrowed micro patch
+  - the issue thread contains only stale-bot messages and user confirmations, with no maintainer narrowing to a fix file or root cause
+  - open PR search already surfaced nearby interfile-link workflow traffic in the same repo, including `#29360` (`Link&SubshapeBinder: Try to restore interfile workflow`), so even a plausible local patch would start with merge-path noise
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch
