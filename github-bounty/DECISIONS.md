@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T05:00:11Z`
+  - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate. The new run produced three shortlist heads worth a quick adversarial pass: `anthropics/claude-code#50273`, `bmad-code-org/BMAD-METHOD#2280`, and `marcusquinn/aidevops#19632`.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#50273` is already labeled `invalid`, and the issue body itself says this is a Claude Desktop app-launch problem rather than a Claude Code repo bug
+    - `bmad-code-org/BMAD-METHOD#2280` proposes multiple materially different remedies, from reverting defaults to redesigning subagent tool policy, and the thread already frames substantial token, safety, and architecture tradeoffs rather than one tiny local defect
+    - `marcusquinn/aidevops#19632` is an owner-authored task brief with explicit diagnosis-first instructions, multiple plausible fix paths, expected multi-file edits, deploy steps, live-service verification, and a new regression test, which is the opposite of a one-line publishable bounty
+    - open PR search found no direct collision for `#19632`, but collision is not the blocker; scope and ambiguity are
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. One invalid repo-ownership case, one workflow/policy redesign case, and one diagnosis-heavy owner task, with no exceptional micro candidate left.
+
 - 2026-04-18 second fresh-window defer after `#50258` rejection
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T04:00:10Z` was still within the 45-minute gate, and its only shortlist item `anthropics/claude-code#50258` had already been directly reviewed and rejected.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidate is already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

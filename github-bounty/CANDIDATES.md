@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced exactly one reviewer-ready item on paper, `anthropics/claude-code#50258`, and it still dies before implementation. The symptom is clear enough, but the public issue immediately widens the solution space into three materially different paths, duplicate automation already points at earlier nearby monitor-routing bugs, and direct public repo inspection does not quickly collapse the problem to one obvious owned code file. Snapshot `2026-04-18T04:00:10Z` remains inside the 45-minute freshness window, is already exhausted, and still offers nothing worth implementing.
+The newest refreshed snapshot came back with three shortlist heads, but none survives the reviewer bar. `anthropics/claude-code#50273` is explicitly labeled `invalid` because it is a Claude Desktop issue, not Claude Code repo-owned surface. `bmad-code-org/BMAD-METHOD#2280` is a real regression report, but the issue itself widens into release-valve default changes, subagent tooling policy, token/safety tradeoffs, and broader workflow redesign, which is far beyond micro-bounty scope. `marcusquinn/aidevops#19632` looks precise at first glance, but it is an owner-authored task brief that already prescribes a diagnosis-heavy multi-file fix across guard logic, source ordering, plist generation, deployment, and regression tests. Snapshot `2026-04-18T05:00:11Z` is therefore exhausted and offers nothing worth implementing.
 
 ## Last reviewed candidate
 
