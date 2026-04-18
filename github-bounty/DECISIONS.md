@@ -51,6 +51,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T23:15:43Z`
+  - Finder: refresh was required because snapshot `2026-04-18T22:15:47Z` had aged past the 45-minute gate. This run surfaced `anthropics/claude-code#50556` as the strongest head because the issue is fresh, user-visible, and initially sounds like a tiny branch-diff selection regression in `/ultrareview`.
+  - Reviewer: reject before implementation. Duplicate pressure and hidden-surface ownership are already too high.
+  - Public evidence:
+    - the issue body is crisp, but it bundles two symptoms at once: remote review scope ignoring committed branch history and a false-positive finding, so the actual failing layer is not cleanly narrowed to one tiny patch
+    - the issue immediately picked up duplicate pressure via bot-linked `#48823`, which already describes closely related branch-diff/session-scope behavior in Claude Code surfaces
+    - disposable public clone inspection of current `main` found changelog mentions for `/ultrareview` and bundled review plugins, but no obvious checked-in implementation for the actual branch-history selection path or remote review execution surface
+    - that means the report may be real, but public code still does not expose one defendable local module where a micro fix can be validated here
+    - trailing shortlist item `bug-ops/zeph#3227` is explicit cleanup churn, and `anthropics/claude-code#50557` is feature/default behavior rather than a bug-fix micro wedge, so there was no reason to mine further tails from this snapshot
+  - Exact rejection reason: fresh snapshot, wrong ownership shape. The top head sounds small, but duplicate pressure plus hidden implementation surface keep uncertainty too high for a defendable micro-bounty patch.
+
+
 - 2026-04-18 second fresh-window defer after `22:15:47Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T22:15:47Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
