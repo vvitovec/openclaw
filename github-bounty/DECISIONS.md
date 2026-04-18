@@ -61,6 +61,11 @@
     - `CherryHQ/cherry-studio#14368` describes repeated Windows startup activation of Python MCP servers, which implies scheduler/process-lifecycle behavior across startup hooks and integration management rather than one tiny file
   - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit widened into PNG/API-decoding ownership ambiguity plus duplicate pressure, and the remaining shortlist items were broader app/scheduler behavior rather than exceptional micro-bounty surface.
 
+- 2026-04-18 second fresh-window defer after `09:40:11Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T09:40:11Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
+  - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - 2026-04-18 fresh-window defer after `09:40:11Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T09:40:11Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
