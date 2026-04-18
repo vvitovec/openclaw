@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-Pinterest is no longer fully blocked, but the queue is still being shaped more by repetitive selection logic than by missing concept coverage.
+Pinterest is no longer fully blocked, but the queue is still shaped more by repetitive selection logic than by true concept scarcity.
 
 - 8 total queue items
 - 2 ready to queue
@@ -17,31 +17,31 @@ Ready items now are:
 - `serum-na-oboci-komu-se-vyplati`
 - `vanilkova-mlha-kabelka`
 
-The queue already covers BB cream, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The stronger problem is that Pinterest selection still leans too hard on the same hook families and format clusters instead of spreading into clearer daily-use moments.
+The queue already covers BB cream, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The stronger problem is that Pinterest selection still overuses the same hook families and format clusters instead of expanding into clearer daily-use decision moments.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still overrepresented, with 3 Pinterest-format slots. That is too much share for a format family that remains disproportionately tied to unpublished-target blocking.
+- `education_card` is still overrepresented, with 3 Pinterest-format slots. That is too much share for a format family still disproportionately tied to unpublished-target blocking.
 - The repeated `Kdy dává X smysl?` hook family remains stale. It still shows up across BB cream and deodorant variants and now reads like template carryover more than fresh angle discovery.
-- Comparison-led logic already has enough weight. There are 2 comparison-lane items in the queue, and deodorant has already been published, so more comparison-first selection is lower leverage than routine or utility content.
+- Comparison-led logic already has enough weight. There are 2 comparison-lane items in the queue, and deodorant has already been published, so more comparison-first work is lower leverage than routine or utility content.
 - `soft_lifestyle` is close to saturation as a visual mode. Brow serum and vanilla mist already occupy that territory, so further soft editorial selection would narrow the mix more than improve it.
-- Product-hero selection is still drifting toward stale question-hook framing even when better direct-benefit copy exists. BB cream remains the clearest example, especially because its packaging readability and vertical-fit weakness keep making that route fragile.
+- Product-hero selection is still drifting toward stale question-hook framing even when stronger direct-benefit copy exists. BB cream remains the clearest example, especially because its asset base still carries vertical-fit and label-readability weakness.
 - The queue is still more diversified by SKU than by believable real-life use moment. Too many concepts resolve into education, comparison, or broad “when does this make sense” framing.
 
 Current blockers that still matter:
 
 - `jednoducha-rutina-citliva-plet`, `bb-krem-vs-makeup`, and `prirodni-deodorant-adaptace` are blocked by unpublished targets.
 - `hloubkove-cisteni-bez-agrese` is still blocked by publish cooldown.
-- Prompt review still shows repeated reviewer `429` noise, plus label-readability and multi-language packaging friction, so the system should keep favoring large, obvious overlay logic over small packaging-dependent communication.
+- Prompt review still shows repeated reviewer `429` noise plus small-text legibility pressure, so the system should keep favoring large overlay-led communication instead of packaging-dependent messaging.
 
 ## Underused Lanes
 
 The clearest underused opportunities now are:
 
 - A true cleanser routine lane. `hloubkove-cisteni-bez-agrese` is still the strongest underused routine candidate once cooldown clears, and it should be framed as a real evening-reset or step-sequence pin rather than another generic explainer.
-- Brow serum with narrower expectation-setting. `serum-na-oboci-komu-se-vyplati` is ready, but the broad `komu se vyplatí` angle is weaker than a specific sparse-brow, overplucked-brow, or lower-daily-pencil-use case.
+- Brow serum with narrower expectation-setting. `serum-na-oboci-komu-se-vyplati` is ready, but the broad `komu se vyplatí` frame is weaker than a specific sparse-brow, overplucked-brow, or lower-daily-pencil-use case.
 - Vanilla mist in practical refresh moments. `vanilkova-mlha-kabelka` is ready, but its strongest lane is still commute refresh, desk reset, after-work reset, or low-effort ritual utility rather than another mood-first editorial pin.
 - BB cream in direct-benefit framing. The direct-benefit copy variants remain underused compared with the selected question-hook route, and they fit the current constraints better.
 - Ordinary-day product content tied to public URLs. The biggest gap is still believable daily-use context, not more educational spread.
