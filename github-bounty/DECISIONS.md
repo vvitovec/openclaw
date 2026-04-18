@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T12:40:11Z`
+  - Finder: refresh was required because snapshot `2026-04-18T11:40:11Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `openclaw/openclaw#57738`, with `openclaw/openclaw#68545` trailing behind as the only other shortlist item.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `openclaw/openclaw#57738` reports Telegram group messages failing under long polling while DMs work, but the issue body and follow-up comments widen the possible failing layer across network-family fallback, update delivery, group-policy gating, mention handling, and pre-session-persistence drops
+    - later comments explicitly distinguish partially-working group command handling from broken normal mentioned-message handling, which increases route ambiguity instead of narrowing it
+    - there is no maintainer narrowing, no one-file anchor, and no public evidence that one tiny fix would remove the whole symptom surface
+    - `openclaw/openclaw#68545` is weaker than the failed head and reads like broad performance triage rather than exceptional micro patch surface
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit is multi-layer Telegram routing and network diagnosis rather than one clear local bug wedge, and the remaining shortlist item is broad performance work.
+
+
 - 2026-04-18 second fresh-window defer after `11:40:11Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T11:40:11Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
