@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `brave/brave-browser#54712` is user-visible, but the public issue only narrows to Linux/X11 VP9 rendering failure that disappears when accelerated decode is disabled. That points toward Chromium/GPU/video pipeline diagnosis rather than one clear Brave-owned micro fix. `lumeland/lume#834` remains weaker than the top hit and does not justify implementation once the fresh snapshot head already fails on ownership and fix-surface clarity. Snapshot `2026-04-18T11:40:11Z` is exhausted and offers nothing worth implementing.
+The newest refreshed snapshot also fails the reviewer bar. `brave/brave-browser#54712` is user-visible, but the public issue only narrows to Linux/X11 VP9 rendering failure that disappears when accelerated decode is disabled. That points toward Chromium/GPU/video pipeline diagnosis rather than one clear Brave-owned micro fix. `lumeland/lume#834` remains weaker than the top hit and does not justify implementation once the fresh snapshot head already fails on ownership and fix-surface clarity. Snapshot `2026-04-18T11:40:11Z` is exhausted and offers nothing worth implementing. Fresh-window recheck at `2026-04-18T12:00:27Z` found no materially new public evidence.
 
 ## Last reviewed candidate
 
