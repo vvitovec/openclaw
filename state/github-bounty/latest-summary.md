@@ -17,7 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
-- Fresh-window recheck, still no change
+- Fresh-window recheck at `2026-04-18T20:40:31Z`, still no change
 - `rmcrackan/Libation#1711` was the only head worth a direct glance, but the issue body is just an unfilled bug template with a log attachment and no narrowed repro
 - owner comments still point first at environment causes like DB access, antivirus, permissions, full disk, damaged DB, or another process locking the file, so the failure surface is not one visible repo-owned micro wedge
 - trailing shortlist item `cameri/nostream#507` is explicit test work rather than a broken-user-behavior fix
