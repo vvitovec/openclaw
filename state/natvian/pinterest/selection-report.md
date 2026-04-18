@@ -2,25 +2,25 @@
 
 ## Winners
 
-TikTok winners are diverse enough right now. The strongest set still spans `ugc_like_story`, `voiceover_comparison`, `voiceover_story`, and `voiceover_product_explainer`, so the channel has a real mix of story, comparison, and explainer formats instead of collapsing into one pattern.
+TikTok winners are diverse enough right now. The strongest set still spans `ugc_like_story`, `voiceover_comparison`, `voiceover_story`, and `voiceover_product_explainer`, so the channel has a solid mix of story, comparison, and explainer formats instead of collapsing into one template.
 
-Pinterest is less healthy in practical winner diversity. The broader winner pool includes `comparison_or_routine`, `product_hero`, `soft_lifestyle`, and `education_card`, but the next publish-ready Pinterest set is still concentrated. The two ready IDs are `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`, and both are `soft_lifestyle`, so the near-term winner mix is narrower than the headline format mix suggests.
+Pinterest winners are less diverse in practical terms. The overall winner picture includes `comparison_or_routine`, `product_hero`, `soft_lifestyle`, and `education_card`, but the immediate publish-ready Pinterest set is still concentrated. The ready IDs are `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`, and both are `soft_lifestyle`, so the next usable winner mix is narrower than the headline format mix suggests.
 
 ## Weak Spots
 
-Pinterest candidate selection is still too narrow in operational terms.
+Pinterest candidate selection is still too narrow operationally.
 
-The factory looks broad on paper, with all six lanes represented, but the strongest immediately usable Pinterest options are clustered in one aesthetic lane. `education_card` still looks stronger in the rankings than it is in reality because `jednoducha-rutina-citliva-plet` and `bb-krem-vs-makeup` are blocked by unpublished targets. That inflates apparent diversity without helping the next publish cycle.
+The factory looks broad on paper, with all six lanes represented, but the strongest immediately usable Pinterest options are still clustered in one aesthetic lane. `education_card` is overrepresented in the ranking relative to its actual usefulness because `jednoducha-rutina-citliva-plet` and `bb-krem-vs-makeup` remain blocked by unpublished targets. That inflates apparent diversity without improving the next publish set.
 
-There is also a readiness imbalance. The ready set is lifestyle-heavy, while the main non-lifestyle commercial counterweight is still `deodorant-bezna-chyba` in `comparison_or_routine`. So Pinterest still leans too hard on `soft_lifestyle` as the easiest next move.
+There is also a readiness imbalance. The ready Pinterest pool is lifestyle-heavy, while the main proven non-lifestyle counterweight is still `deodorant-bezna-chyba` in `comparison_or_routine`. So Pinterest still leans too heavily on `soft_lifestyle` as the easiest next move.
 
-TikTok is healthier, but it should still be watched so `voiceover_product_explainer` does not gradually crowd out `ugc_like_story` and `voiceover_story`.
+TikTok is healthier, but it should still be monitored so `voiceover_product_explainer` does not slowly crowd out `ugc_like_story` and `voiceover_story`.
 
 ## Next Candidate Upgrades
 
 Promote Pinterest `comparison_lane` next, specifically through `comparison_or_routine`.
 
-That is still the strongest corrective move because it widens real winner diversity without weakening conversion intent. It gives Pinterest a proven non-lifestyle lane and reduces dependence on `soft_lifestyle` as the default next publish path.
+That is still the strongest corrective move because it increases real winner diversity without weakening commercial intent. It gives Pinterest a proven non-lifestyle lane and reduces dependence on `soft_lifestyle` as the default next publish path.
 
 Priority order for the next selector push:
 
