@@ -58,3 +58,4 @@
 - No PR
 - No Discord notification
 - Snapshot remains exhausted
+- Fresh-window recheck: no change
