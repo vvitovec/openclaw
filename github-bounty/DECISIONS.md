@@ -238,6 +238,16 @@
     - no open PR directly claiming `#3217`, `invalid_scope`, or the exact fix phrase was found before rate limiting kicked in, but ambiguity alone is enough to reject
   - Exact rejection reason: good bug, wrong bounty shape. The smallest defensible fix still appears to span multiple files and protocol surfaces, with configuration/behavior ambiguity the final validator would kill.
 
+- Snapshot `2026-04-18T05:45:47Z`
+  - Finder: refresh was required because snapshot `2026-04-18T05:00:11Z` had aged past the 45-minute gate. The new `gh-auth` run refreshed successfully but was degraded because `search via gh failed for off-by-one` after another secondary rate limit.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `Forsakringskassan/designsystem#3` is a renovate-authored `Dependency Dashboard`, pure repository-maintenance automation noise rather than a bug report
+    - `Mnehmos/mnehmos.rpg.mcp#50` may describe a real behavior bug, but the value is low, the repo is tiny and stale, and the issue does not establish the kind of obvious immediate leverage the current publish bar requires
+    - the run is degraded because one search lane failed under rate limiting, so shortlist rankings are not trustworthy without extra validation
+    - no candidate from the degraded shortlist exceeded the existing proof-point bar set by `openclaw/openclaw#68101` and `gastownhall/gastown#3673`
+  - Exact rejection reason: degraded refresh plus weak shortlist. One item is pure automation noise, the remaining visible candidate is too low-value to justify implementation, and nothing survived the final validator.
+
 - langchain-ai/langchain #36744
   - URL: https://github.com/langchain-ai/langchain/issues/36744
   - Finder: this was the strongest remaining fresh shortlist item after rejecting the dashboard noise and the multi-surface OAuth candidate. The bug report is crisp, names the exact method, includes a small repro, and the likely patch surface is genuinely tiny.

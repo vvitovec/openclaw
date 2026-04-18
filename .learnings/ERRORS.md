@@ -65,3 +65,34 @@ Treat the run as degraded, avoid overtrusting scorer output, and prefer waiting 
 - See Also: ERR-20260417-001
 
 ---
+
+## [ERR-20260418-001] github-bounty-gh-secondary-rate-limit-off-by-one
+
+**Logged**: 2026-04-18T05:46:00Z
+**Priority**: medium
+**Status**: pending
+**Area**: infra
+
+### Summary
+`bash scripts/github-bounty-research.sh` refreshed the snapshot, but `gh` hit a secondary rate limit again and one search lane failed.
+
+### Error
+```
+gh: You have exceeded a secondary rate limit. Please wait a few minutes before you try again. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) If you reach out to GitHub Support for help, please include the request ID 9ADE:1C7B4B:14F411C:13E6D5E:69E31A81. (HTTP 403)
+```
+
+### Context
+- Command attempted: `bash scripts/github-bounty-research.sh`
+- Working directory: `/home/viktoor/.openclaw/workspace`
+- The script still refreshed `state/github-bounty/latest-summary.md` at `2026-04-18T05:45:47Z`.
+- The run reported `search via gh failed for off-by-one`, so shortlist output is degraded and must not be trusted without direct validation.
+
+### Suggested Fix
+Treat this run as degraded, avoid overtrusting shortlist rankings, and prefer waiting for rate-limit recovery unless a candidate is strong enough to justify direct manual validation.
+
+### Metadata
+- Reproducible: unknown
+- Related Files: scripts/github-bounty-research.sh, state/github-bounty/latest-summary.md
+- See Also: ERR-20260417-002
+
+---
