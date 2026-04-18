@@ -2,3 +2,6 @@
 [2026-04-17T12:09:40Z] Missing PR notification payload: workspace/state/github-bounty/latest-pr.json
 [2026-04-17T12:09:44Z] Refusing to notify because issue_ref is malformed: '#68101'.
 ✅ Sent via Discord. Message ID: 1494671280375595039
+[2026-04-18T02:06:53Z] Refusing to notify because issue_ref is malformed: '#3673'.
+[2026-04-18T02:07:08Z] Refusing to notify because issue_ref is malformed: '#3673'.
+✅ Sent via Discord. Message ID: 1494882014547939369

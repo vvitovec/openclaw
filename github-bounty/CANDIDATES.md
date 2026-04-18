@@ -4,19 +4,19 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced a plausible-looking top hit in `google-gemini/gemini-cli#17648`, but it died immediately under reviewer. Even before code search, the labels `workstream-rollup` and `🔒 maintainer only` were already bad bounty shape. Direct review then confirmed the issue is maintainer-reserved internal roadmap surface with same-area PR traffic already open. That makes the weaker tails from this snapshot a bad bet too.
+The newest refreshed snapshot produced one real winner, `gastownhall/gastown#3673`, and it already converted into PR `#3674`. The top remaining tail, `dotnet/runtime#111752`, is not worth touching just because the scan returned a second reviewer-ready item. The current snapshot is therefore exhausted.
 
 ## Last reviewed candidate
 
-- Repo / issue: google-gemini/gemini-cli #17648
-- URL: https://github.com/google-gemini/gemini-cli/issues/17648
-- Finder verdict: top-ranked candidate from snapshot `2026-04-18T01:40:48Z`, so it was the only item worth direct attack before trusting any weaker tails.
-- Reviewer kill shot:
-  - labels include `workstream-rollup` and `🔒 maintainer only`, which are explicit control-plane / ownership warnings rather than open bounty surface
-  - the issue body suggests schema-validation retry-loop behavior, but it also offers multiple possible causes and multiple fix directions, so the solution is not tightly narrowed
-  - open PR search already found same-surface PR `#23113` (`fix: prevent codebase_investigator schema validation infinite retry loop`) plus related agent-path traffic
-  - maintainer-reserved issue plus active same-surface PRs means leverage is already near zero even before implementation
-- Outcome for this turn: reject before implementation, mark snapshot exhausted
+- Repo / issue: gastownhall/gastown #3673
+- URL: https://github.com/gastownhall/gastown/issues/3673
+- Finder verdict: top-ranked candidate from snapshot `2026-04-18T02:02:40Z`, and unlike the recent false positives it stayed tightly repo-owned after direct code inspection.
+- Why it survived review:
+  - the failing surface is the embedded Claude handoff command template at `internal/templates/commands/bodies/handoff.md`
+  - public repo docs for autonomous roles already say agents should execute without waiting, so the confirmation prompt was in direct tension with shipped role behavior
+  - the actual fix stayed micro: remove the redundant prompt and add one focused regression test
+  - no open PR or soft-claim collision was found on `#3673` or the handoff-confirmation path
+- Outcome for this turn: implemented, validated, pushed, and published as PR `#3674`
 
 ## Precise patch sketch
 

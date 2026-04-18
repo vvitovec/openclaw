@@ -21,6 +21,35 @@
     "validation_verdict": "APPROVE",
     "tracked_at": "2026-04-17T12:09:56Z",
     "notified_at": "2026-04-17T12:09:56Z",
+    "last_checked_at": "2026-04-18T02:00:01Z",
+    "latest_state": "OPEN",
+    "merged_at": null,
+    "closed_at": null,
+    "merge_commit_oid": null,
+    "last_check_error": "gh pr view failed for https://github.com/openclaw/openclaw/pull/68106"
+  },
+  {
+    "created_by_system": true,
+    "repository": "gastownhall/gastown",
+    "issue_ref": "gastownhall/gastown#3673",
+    "issue_url": "https://github.com/gastownhall/gastown/issues/3673",
+    "pr_number": 3674,
+    "pr_title": "fix: remove interactive handoff confirmation from embedded command",
+    "pr_url": "https://github.com/gastownhall/gastown/pull/3674",
+    "pr_body_summary": "Removes the extra interactive confirmation from the embedded Claude /handoff command so detached autonomous sessions can reach `gt handoff -y`, and adds a targeted regression test to keep the command non-interactive.",
+    "diff_summary": [
+      "Removed the redundant confirmation gate from the embedded Claude handoff command template.",
+      "Kept the actual handoff path explicit and non-interactive via `gt handoff -y`.",
+      "Added a targeted template test that rejects reintroduction of the confirmation prompt."
+    ],
+    "why_high_value": [
+      "Fixes a real autonomous-session wedge where detached agents could never complete /handoff.",
+      "Patch is tightly local to the embedded template surface that owns the bad behavior.",
+      "Verification is proportional and green across the template packages."
+    ],
+    "validation_verdict": "APPROVE",
+    "tracked_at": "2026-04-18T02:07:19Z",
+    "notified_at": "2026-04-18T02:07:19Z",
     "last_checked_at": null,
     "latest_state": "OPEN",
     "merged_at": null,

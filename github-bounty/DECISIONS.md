@@ -2,6 +2,21 @@
 
 ## Accepted
 
+- gastownhall/gastown #3673
+  - URL: https://github.com/gastownhall/gastown/issues/3673
+  - Finder: fresh shortlist winner from snapshot `2026-04-18T02:02:40Z`. The issue was current, high-impact for autonomous operation, and direct public code inspection quickly collapsed the failing surface to the embedded Claude handoff command template.
+  - Reviewer: survives. Challenge on size, value, issue clarity, repo ownership, merge likelihood, and collision risk all held up. The issue body named multiple generated copies, but public repo inspection showed they stem from one embedded template source at `internal/templates/commands/bodies/handoff.md`.
+  - Implementer: disposable clone at `/tmp/github-bounty-gastown-c60HRV/repo`, branch `fix/autonomous-handoff-no-confirm`, commit `35a4bfe`.
+  - Verification:
+    - `docker run --rm -v "$PWD":/src -w /src golang:1.25 /usr/local/go/bin/go test ./internal/templates/commands`
+    - `docker run --rm -v "$PWD":/src -w /src golang:1.25 /usr/local/go/bin/go test ./internal/templates/...`
+    - result: passed, both targeted template test runs green
+  - Final-validator: APPROVE. Diff stayed clearly micro, value is immediate for detached autonomous sessions, repo ownership is direct, collision search stayed clean, and the PR body explains the fix crisply.
+  - PR:
+    - URL: https://github.com/gastownhall/gastown/pull/3674
+    - Title: `fix: remove interactive handoff confirmation from embedded command`
+  - Exact acceptance reason: exceptional micro-bounty by current standards. One repo-owned wedge in an embedded command template, one tiny behavior fix, one focused regression test, real verification, and immediate operational value.
+
 - openclaw/openclaw #68101
   - URL: https://github.com/openclaw/openclaw/issues/68101
   - Finder: fresh shortlist winner. The bug is current, clearly user-visible, and public code quickly narrows the failure to the Lobster wrapper in `extensions/lobster/src/lobster-runner.ts`.
