@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#49282` is a real user-facing pain point, but the public issue and comments widen the fix into a stable macOS `.app` bundle plus launcher-stub packaging change rather than one narrow repo-owned micro patch. Duplicate automation already points at older same-surface issues, and the thread itself now argues against the reporter's original symlink sketch. `camunda/connectors#72` is only dependency-dashboard automation noise, and `cnighswonger/claude-code-cache-fix#39` is owner-task / product-behavior work rather than a clear broken micro fix. Snapshot `2026-04-18T15:23:38Z` is degraded by GitHub secondary rate limiting and still offers nothing worth implementing. Fresh-window recheck at `2026-04-18T16:00:27Z` found no materially new public evidence.
+The newest refreshed snapshot also fails the reviewer bar. `openclaw/openclaw#68237` is a real regression with stronger evidence than the prior shortlist, but it still does not collapse to one obvious micro fix surface quickly enough. Public evidence now narrows the symptom to Slack socket-mode final reply delivery with SecretRef-backed tokens between `2026.4.14` and `2026.4.15`, yet the likely ownership still appears split across shared reply-runtime secret resolution, `resolveSlackAccount({ cfg })` raw-config rereads, and the final reply dispatch path. The earlier shared fix PR `#66796` already touched seven files in the adjacent resolver chain, which is a warning that this surface may again want shared-path work rather than a one-file patch. Snapshot `2026-04-18T16:15:48Z` still offers no implementation-worthy candidate.
 
 ## Last reviewed candidate
 

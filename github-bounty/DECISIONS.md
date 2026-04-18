@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T16:15:48Z`
+  - Finder: refresh was required because snapshot `2026-04-18T15:23:38Z` had aged past the 45-minute gate. The new run again had one minor search error, but it produced exactly one believable shortlist head worth direct review: `openclaw/openclaw#68237`.
+  - Reviewer: reject before implementation. The bug is real and current, but the patch shape is still not defensibly micro.
+  - Public evidence:
+    - `openclaw/openclaw#68237` is a crisp regression report with deterministic repro, narrowed further by comments to the window between `2026.4.14` and `2026.4.15`
+    - comments show inline token values work while SecretRef-backed values fail, and `reactions.add` still succeeds while final `chat.postMessage` fails, which narrows the symptom but also proves the behavior is split across multiple Slack call paths
+    - public code shows provider startup resolves `botToken` once, while the issue and logs point to a later raw-config reread path through `resolveSlackAccount({ cfg })`; that means the likely fix point is still split between shared reply-runtime secret resolution and Slack-specific delivery code
+    - adjacent PR `#66796` already fixed a nearby reply SecretRef regression by changing seven files in shared reply-runner code, which is a strong warning that the current regression may again require shared-path edits rather than a one-line local patch
+    - no direct open PR collision was found for `#68237`, but lack of collision is not enough here because the main blocker is scope ambiguity
+  - Exact rejection reason: fresh snapshot, stronger bug but wrong patch economics. Repo ownership is plausible, value is real, but the public evidence still does not narrow the correction to one obvious micro file with proportional verification.
+
 - 2026-04-18 second fresh-window defer after degraded `15:23:38Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T15:23:38Z` was still within the 45-minute gate, and the scan was already degraded by GitHub secondary rate limiting.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted degraded fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
