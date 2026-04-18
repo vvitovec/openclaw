@@ -17,6 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `anthropics/claude-code#34134` is stale, duplicate-tainted, and widens into shared cross-platform RTL rendering work
 - `bevyengine/bevy#22733` is graphics-stack validation behavior, not a micro patch target
 

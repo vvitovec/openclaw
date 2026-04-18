@@ -61,6 +61,11 @@
     - `bevyengine/bevy#22733` is Vulkan validation / presentation-path behavior, which is much too broad and graphics-stack-sensitive for the current micro-bounty bar
   - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit is stale, duplicate-tainted, and broad shared-surface rendering work, while the only remaining shortlist item is graphics-stack validation behavior rather than an exceptional micro fix.
 
+- 2026-04-18 fresh-window defer after `10:40:10Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T10:40:10Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T09:40:11Z`
   - Finder: refresh was required because snapshot `2026-04-18T08:40:12Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#50322`, with `anthropics/claude-code#50336` and `CherryHQ/cherry-studio#14368` trailing behind as weaker shortlist items.
   - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
