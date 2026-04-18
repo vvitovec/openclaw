@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 second fresh-window defer after `#50258` rejection
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T04:00:10Z` was still within the 45-minute gate, and its only shortlist item `anthropics/claude-code#50258` had already been directly reviewed and rejected.
+  - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidate is already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - 2026-04-18 fresh-window defer after `#50258` rejection
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T04:00:10Z` was still within the 45-minute gate, and its only shortlist item `anthropics/claude-code#50258` had already been directly reviewed and rejected.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
