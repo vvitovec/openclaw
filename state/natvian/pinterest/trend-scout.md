@@ -20,7 +20,7 @@ Ready items:
 
 The strongest live set is still cleanser, brow serum, and vanilla mist.
 
-BB cream remains the biggest misleading signal. It still ranks well because the selector likes the product-hero lane and question-hook framing, but queue detail again shows `render_ready: false` plus prior vertical and resolution weakness. That makes it less useful as an immediate direction than its score suggests.
+BB cream remains the main misleading signal. Queue detail now makes it look technically render-ready again, but the selected route is still the stale `Kdy dává bb krém smysl?` question-hook pattern. So even with improved technical readiness, it is still a weaker strategic next move than its score implies.
 
 ## Saturation
 
@@ -30,7 +30,7 @@ The most overused or stale areas right now are:
 - `comparison_lane` already has enough share at 2 items, especially because deodorant already occupies that problem-explainer territory in published output.
 - Repeated question-hook framing is stale, especially the `Kdy dává X smysl?` pattern.
 - `soft_lifestyle` is close to saturation as a visual treatment because both brow serum and vanilla mist already sit there.
-- The system still over-rewards reusable hook templates over distinct daily-use situations.
+- The system still over-rewards reusable hook templates over distinct real-life use moments.
 
 Current blockers shaping the mix:
 
@@ -38,7 +38,7 @@ Current blockers shaping the mix:
 - `bb-krem-vs-makeup` is blocked by unpublished target, so the stronger BB cream comparison route is still unavailable.
 - `prirodni-deodorant-adaptace` is blocked by unpublished target, which limits deeper deodorant follow-up.
 - Prompt review still shows repeated Gemini `429` noise, so reviewer transport failure should not be treated as a creative signal.
-- Tiny product-label text, low resolution, and non-vertical source issues still weaken lightly adapted product-shot paths.
+- Tiny product-label text, low resolution, and product-shot dependence still weaken simple catalog-led routes when the message needs to carry visually.
 
 ## Underused Lanes
 
