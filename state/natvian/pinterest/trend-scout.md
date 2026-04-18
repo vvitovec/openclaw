@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-The queue still has enough product variety, but it still has no immediate Pinterest-ready output.
+The queue still has enough hero-product coverage, but it still has no immediate Pinterest-ready throughput.
 
 - 8 total queue items
 - 0 ready to queue
@@ -12,18 +12,18 @@ The queue still has enough product variety, but it still has no immediate Pinter
 - 2 published
 - 0 pending asset jobs
 
-The bottleneck is not idea supply. Natvian already has coverage across BB krém, deodorant, cleanser, brow serum, vanilla mist, and routine content. The real constraint is that too much of the remaining queue is tied up in blocked destinations, cooldown windows, and repeated framing patterns. The next useful gains need to come from cleaner lane selection and sharper use-case angles, not from adding more broad educational concepts.
+The main problem is not lack of ideas. Natvian already has coverage across BB krém, deodorant, cleanser, brow serum, vanilla mist, and routine content. The real bottleneck is that too much of the remaining queue is stuck behind unpublished destinations, channel cooldown, and repeated creative logic. The current system is also still over-rewarding familiar high-hook structures, especially question hooks, even when those hooks are already saturated.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still over-allocated. It occupies 3 Pinterest-format slots while 3 queue items remain blocked by unpublished targets and 0 items are ready to queue.
-- The “Kdy dává X smysl?” family is stale. It now repeats across BB krém, brow serum, deodorant, and adjacent variants enough that it feels like template churn rather than product-specific insight.
-- `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already cover that tone space, so another adjacent editorial treatment would add less than a clearer routine or utility lane.
-- Comparison framing is no longer the biggest gap. Deodorant already proved that lane can work, so another immediate comparison-led push is lower leverage than opening more routine or daily-decision content.
-- The queue is more varied by product than by real-life use case. That makes it look broader than it actually is.
-- Vanilla mist remains a repetition risk because its review issues are still specific: incomplete-copy risk, small-screen readability pressure, and Natvian-versus-product-brand clarity.
+- `education_card` is still over-allocated. It takes 3 Pinterest-format slots while 3 queue items are blocked by unpublished targets and 0 items are ready to queue.
+- The question-hook family is stale, especially “Kdy dává X smysl?”. It repeats across BB krém, deodorant, brow serum, and related variants often enough that it now feels like a template, not a product-specific insight.
+- `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already occupy that tone space, so another adjacent editorial treatment would add less than a clearer routine or utility-use case.
+- Comparison framing is no longer the biggest opportunity gap. Deodorant already proved that lane can work, so another immediate comparison-led push is lower leverage than opening more routine or ordinary-day decision content.
+- The queue is more varied by product than by use case. It looks broad at a glance, but too many concepts still collapse into the same decision pattern.
+- Vanilla mist remains vulnerable to repetition because its current issues are still specific: incomplete-copy risk, small-screen readability pressure, and Natvian-versus-product-brand clarity.
 
 ## Underused Lanes
 
@@ -33,7 +33,7 @@ The strongest underused opportunities now are:
 - Brow serum with tighter expectation-setting. “Komu se vyplatí” is still too broad. Better angles are sparse brows, overplucked brows, or reducing daily brow-pencil effort.
 - Vanilla mist in broader utility framing. It has more room in commute refresh, desk reset, after-work reset, low-effort ritual, or giftable self-care than in another bag-only scenario.
 - Live-target product pins using direct-benefit or ordinary-day decision framing instead of another question hook.
-- Routine-led content tied to live destinations. This is more useful right now than expanding more education-card inventory that stays blocked behind unpublished targets.
+- Routine-led content tied to live destinations. This is more useful right now than expanding more education-card inventory that remains blocked behind unpublished targets.
 
 ## Recommended Mix
 
