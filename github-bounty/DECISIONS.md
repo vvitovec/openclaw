@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 second fresh-window defer after `18:20:14Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T18:20:14Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation, wait for the snapshot to age out or for materially new public evidence.
+
 - 2026-04-18 fresh-window defer after `18:20:14Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T18:20:14Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
