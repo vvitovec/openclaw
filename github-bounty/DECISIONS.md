@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T22:00:11Z`
+  - Finder: refresh was required because snapshot `2026-04-18T21:00:13Z` had aged past the 45-minute gate. This run surfaced `anthropics/claude-code#50542` as the strongest head because it looked like a tiny visible regression in hook output rendering.
+  - Reviewer: reject before implementation. Public code still does not expose a defendable micro fix surface.
+  - Public evidence:
+    - the issue body is crisp and user-visible, but it explicitly frames the failure as a UI-side attachment/render problem where Stop-hook `systemMessage` output appears transiently and then disappears
+    - disposable public clone inspection of current `main` found many producer-side `systemMessage` examples and hook handlers, but no visible `AttachmentMessage.tsx`, `hook_system_message`, or similarly obvious terminal render path matching the claimed fix surface
+    - that means the report may be real, but repo ownership for the persistent-render bug is still hidden-surface ambiguous rather than narrowed to one checked-in local module
+    - trailing shortlist item `mozilla/sumo#2988` is a plausible locale-routing bug, but it is off-focus, lower-value, and not stronger than the failed head on leverage, so there was no reason to mine further tails from this snapshot
+  - Exact rejection reason: fresh snapshot, wrong ownership shape. The top head sounds small, but public repo inspection still only exposes producer-side hook code, not the claimed UI persistence path, so uncertainty stays too high for a micro-bounty patch.
+
 - 2026-04-18 second fresh-window defer after `21:00:13Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T21:00:13Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

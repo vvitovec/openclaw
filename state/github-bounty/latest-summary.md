@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-18T21:00:13Z
+- Generated at: 2026-04-18T22:00:11Z
 - Scout mode: curl-public
 - Search window start: 2026-03-28
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,33 +8,32 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 0
-- Candidate pool: 53
-- Viable candidates: 6
+- Candidate pool: 50
+- Viable candidates: 4
 - Reviewer-ready candidates: 2
-- Rejected candidates: 47
+- Rejected candidates: 46
 - Shortlist size: 2
 
 ## Top Shortlist
 
-- marcusquinn/aidevops — score 176
-  title: t2219: fix(ci): issue-sync.yml title-fallback applies status:done to non-parent issues referenced via `For #NNN`
-  url: https://github.com/marcusquinn/aidevops/issues/19719
-  signals: qol-regression
-  focus: repo false, org false, topics agent, agents, ai
-  fit: impact 52, change-size 28, merge 28, clarity 22, focus 18
-  repo: 195 stars, Shell, pushed 2026-04-18T20:55:47Z
-- ptitSeb/box64 — score 166
-  title: Possible regression with newer libgcc versions
-  url: https://github.com/ptitSeb/box64/issues/3794
+- anthropics/claude-code — score 156
+  title: Stop hook systemMessage JSON not rendered as visible Line in v2.1.114 (plugin-scope dispatch)
+  url: https://github.com/anthropics/claude-code/issues/50542
   signals: qol-regression
   focus: repo false, org false, topics ai
-  fit: impact 44, change-size 32, merge 28, clarity 28, focus 6
-  repo: 5345 stars, C, pushed 2026-04-18T18:57:22Z
+  fit: impact 44, change-size 32, merge 28, clarity 18, focus 6
+  repo: 115557 stars, Shell, pushed 2026-04-18T01:34:30Z
+- mozilla/sumo — score 118
+  title: Switching language from localized KB via footer can still produce 404
+  url: https://github.com/mozilla/sumo/issues/2988
+  signals: locale-output
+  focus: repo false, org false, topics none
+  fit: impact 16, change-size 38, merge 16, clarity 32, focus 0
+  repo: 22 stars, unknown, pushed 2026-02-12T16:47:12Z
 
 ## Review outcome
 
 - No candidate survived reviewer
-- `marcusquinn/aidevops#19719` was the only head worth a direct glance, but owner follow-up on the issue itself says the initially proposed `For/Ref` exclusion is insufficient because title-fallback can also hit unrelated issues outside the PR body's `For` set when task IDs collide
-- the same thread already has active collaborator dispatch claims and worker escalation, so soft-claim / merge-path collision pressure is high even before implementation
-- `ptitSeb/box64#3794` remained off-focus native runtime regression work, so there was no reason to mine further tails after the top head already failed on scope and collision risk
-- Fresh-window recheck at `2026-04-18T21:40:26Z`, still no change
+- `anthropics/claude-code#50542` was the only head worth a direct glance, but public repo inspection of current `main` exposed producer-side `systemMessage` hook code and examples rather than the claimed terminal/UI persistence path, so repo ownership stayed hidden-surface ambiguous
+- the observed bug is also transient-render behavior rather than one stable broken branch, which further weakens the one-file micro patch thesis
+- `mozilla/sumo#2988` remained off-focus and lower leverage, so there was no reason to mine further tails after the top head already failed on ownership
