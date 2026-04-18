@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `openclaw/openclaw#57738` is real and current, but the public evidence widens across Telegram long polling, IPv4/IPv6 fallback, group-policy gating, mention routing, and session persistence. That is too many plausible failure layers for one defendable micro patch. `openclaw/openclaw#68545` remains weaker than the top hit and does not justify implementation once the fresh snapshot head already fails on ambiguity and scope. Snapshot `2026-04-18T12:40:11Z` is exhausted and offers nothing worth implementing.
+The newest refreshed snapshot also fails the reviewer bar. `openclaw/openclaw#57738` is real and current, but the public evidence widens across Telegram long polling, IPv4/IPv6 fallback, group-policy gating, mention routing, and session persistence. That is too many plausible failure layers for one defendable micro patch. `openclaw/openclaw#68545` remains weaker than the top hit and does not justify implementation once the fresh snapshot head already fails on ambiguity and scope. Snapshot `2026-04-18T12:40:11Z` is exhausted and offers nothing worth implementing. Fresh-window recheck at `2026-04-18T13:00:26Z` found no materially new public evidence.
 
 ## Last reviewed candidate
 
