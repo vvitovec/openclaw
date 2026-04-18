@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T18:20:14Z`
+  - Finder: refresh was required because snapshot `2026-04-18T17:30:03Z` had aged past the 45-minute gate. This run was cleaner than the recent `gh`-degraded scans, and the strongest head worth direct review was `anthropics/claude-code#50478`.
+  - Reviewer: reject before implementation. The bug may be small, but repo ownership is still too ambiguous.
+  - Public evidence:
+    - `anthropics/claude-code#50478` reports that the `Show in Finder` context-menu action silently fails on relative-path markdown links while sibling action `Copy path` still returns a correct absolute path
+    - the issue body itself says the broken surface is `Claude Code (desktop/web chat surface, not the terminal CLI)`
+    - the public repository README still describes Claude Code primarily as a terminal tool, and public repo evidence in this pass did not narrow the desktop/web transcript context-menu handler to one checked-in local module
+    - no open PR collision was visible for `#50478`, but collision is not the blocker here; the blocker is hidden-surface / ownership ambiguity
+    - trailing shortlist item `freeCodeCamp/freeCodeCamp#66991` is docs-only drift around `toFixed()` default behavior, which fails the value bar, so there was no justification to mine weaker tails after the best head already failed
+  - Exact rejection reason: cleaner fresh snapshot, but wrong ownership shape. The symptom may be tiny, yet public evidence still points at a desktop/web shell surface that is not clearly owned by one visible repo-local file.
+
 - 2026-04-18 fresh-window defer after `17:30:03Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T17:30:03Z` was still within the 45-minute gate, and its strongest new head had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

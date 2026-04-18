@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `backstage/backstage#33886` looked like the cleanest new head in snapshot `2026-04-18T17:30:03Z`: current, repo-owned, and plausibly small around `plugins/user-settings/src/components/SettingsPage/SettingsPage.tsx`. But it still dies before implementation. The issue itself presents multiple acceptable solution shapes, such as accepting a wrapper component or adding a render function, which means the right patch is not yet singular from public evidence alone. On top of that, the issue picked up a fresh contributor soft-claim at `2026-04-18T17:29:42Z` saying they want to investigate and fix the translation path. With both solution ambiguity and immediate collision risk, snapshot `2026-04-18T17:30:03Z` currently offers no implementation-worthy candidate. Fresh-window recheck at `2026-04-18T17:40:26Z` found no materially new public evidence.
+The newest refreshed snapshot also fails the reviewer bar. Snapshot `2026-04-18T18:20:14Z` was cleaner than the recent degraded runs, but its top believable head still died immediately. `anthropics/claude-code#50478` reports a plausible small failure, yet the issue itself says the broken surface is the desktop/web chat shell, not the terminal CLI path described by the public repo README. The report hypothesizes a shared path resolver between `Copy path` and `Show in Finder`, but public evidence still does not anchor that behavior to one checked-in repo module under clearly local ownership. The remaining shortlist tails were weaker or obviously non-bounty shape, so snapshot `2026-04-18T18:20:14Z` currently offers no implementation-worthy candidate.
 
 ## Last reviewed candidate
 

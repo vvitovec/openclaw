@@ -1,52 +1,47 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-18T17:30:03Z
-- Scout mode: gh-auth
+- Generated at: 2026-04-18T18:20:14Z
+- Scout mode: curl-public
 - Search window start: 2026-03-28
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
 - Preferred orgs: t3-oss
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
-- Error count: 1
-- Candidate pool: 54
-- Viable candidates: 8
-- Reviewer-ready candidates: 3
+- Error count: 0
+- Candidate pool: 53
+- Viable candidates: 7
+- Reviewer-ready candidates: 4
 - Rejected candidates: 46
 - Shortlist size: 3
-
-## Search Errors
-
-- 2026-04-18T17:29:54Z search via gh failed for off-by-one
 
 ## Review outcome
 
 - No candidate survived reviewer
-- Fresh-window recheck: still no change
-- `backstage/backstage#33886` was the strongest new head and public code quickly narrows to `plugins/user-settings/src/components/SettingsPage/SettingsPage.tsx`
-- but the issue itself presents multiple valid fix shapes, including wrapper support or a render-function path, so the correct micro patch is not singular yet
-- the issue also picked up a fresh contributor soft-claim at `2026-04-18T17:29:42Z`, which makes the surface low leverage even before implementation
-- no open PR collision was visible yet, but the live contributor claim and solution ambiguity still fail the micro-bounty bar
+- `anthropics/claude-code#50478` was the strongest head on raw size, but the issue itself says the broken surface is the desktop/web chat shell rather than the terminal CLI path described by the public repo README
+- public evidence in this pass did not narrow the `Show in Finder` handler to one clearly owned checked-in module, so ownership remained too ambiguous for a micro-bounty patch
+- no open PR collision was visible for `#50478`, but hidden-surface ambiguity still fails the bar
+- trailing shortlist item `freeCodeCamp/freeCodeCamp#66991` remained docs-only drift and therefore too low value to pursue
 
 ## Top Shortlist
 
-- backstage/backstage — score 162
-  title: User settings tab titles not translatable when using stock UserSettingsPage
-  url: https://github.com/backstage/backstage/issues/33886
+- anthropics/claude-code — score 186
+  title: [BUG]
+  url: https://github.com/anthropics/claude-code/issues/50478
+  signals: micro-default, qol-regression
+  focus: repo false, org false, topics ai, anthropic
+  fit: impact 60, change-size 32, merge 28, clarity 22, focus 12
+  repo: 115523 stars, Shell, pushed 2026-04-18T01:34:30Z
+- anthropics/claude-code — score 182
+  title: [BUG] Claude Code stalls mid-task after announcing tool call, burning credits without writing output
+  url: https://github.com/anthropics/claude-code/issues/50477
+  signals: qol-regression
+  focus: repo false, org false, topics ai, anthropic
+  fit: impact 44, change-size 38, merge 28, clarity 32, focus 12
+  repo: 115523 stars, Shell, pushed 2026-04-18T01:34:30Z
+- freeCodeCamp/freeCodeCamp — score 162
+  title: No explanation of default behaviour if no arguments included in toFixed() method
+  url: https://github.com/freeCodeCamp/freeCodeCamp/issues/66991
   signals: micro-default
   focus: repo false, org false, topics ai
   fit: impact 30, change-size 38, merge 28, clarity 32, focus 6
-  repo: 33128 stars, TypeScript, pushed 2026-04-18T17:17:57Z
-- grimmory-tools/grimmory — score 148
-  title: Filter Panel : numbers are partially hidden
-  url: https://github.com/grimmory-tools/grimmory/issues/123
-  signals: micro-default
-  focus: repo false, org false, topics none
-  fit: impact 26, change-size 38, merge 28, clarity 32, focus 0
-  repo: 2640 stars, Java, pushed 2026-04-18T01:35:42Z
-- Creators-of-Aeronautics/Simulated-Project — score 138
-  title: Propellers don't stay attached to a propellor bearing when the bearing is rotated.
-  url: https://github.com/Creators-of-Aeronautics/Simulated-Project/issues/76
-  signals: micro-default
-  focus: repo false, org false, topics ai
-  fit: impact 22, change-size 32, merge 28, clarity 22, focus 6
-  repo: 143 stars, Java, pushed 2026-04-18T17:15:51Z
+  repo: 443140 stars, TypeScript, pushed 2026-04-18T16:51:39Z
