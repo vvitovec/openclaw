@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `21:00:13Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T21:00:13Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation, wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T21:00:13Z`
   - Finder: refresh was required because snapshot `2026-04-18T20:00:11Z` had aged past the 45-minute gate. This run surfaced `marcusquinn/aidevops#19719` as the strongest head because the issue was current, maintainer-authored, and initially described a small workflow exclusion.
   - Reviewer: reject before implementation. The issue widened and collision pressure is already active.
