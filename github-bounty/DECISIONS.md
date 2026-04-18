@@ -51,6 +51,15 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T13:40:11Z`
+  - Finder: refresh was required because snapshot `2026-04-18T12:40:11Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `openclaw/openclaw#68113`, with `pimutils/khal#1410` trailing behind as the only other shortlist item.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `openclaw/openclaw#68113` is a real regression and the issue is crisp, but open PR `#68089` is already titled `mattermost: fix /oc_* slash command 503 from duplicate slash-state instance`, which appears to claim the same exact failure surface
+    - that makes the top hit exhausted bounty surface immediately, regardless of whether the patch itself might be small
+    - `pimutils/khal#1410` is off-focus and weaker than the collided head, so it does not justify mining after the best candidate already failed the leverage gate
+  - Exact rejection reason: fresh snapshot, wrong leverage shape. The top hit is already owned by an open PR on the same slash-command 503 path, and the only remaining shortlist item is weaker and off-focus.
+
 - 2026-04-18 second fresh-window defer after `12:40:11Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T12:40:11Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
