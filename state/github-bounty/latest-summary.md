@@ -17,6 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `anthropics/claude-code#50322` widens into PNG canonicalization or API-side image decoding, plus duplicate pressure
 - `anthropics/claude-code#50336` is a generic Claude App crash report, not a narrow repo-owned bug surface
 - `CherryHQ/cherry-studio#14368` is broad scheduler/process-lifecycle behavior, not a micro patch target
