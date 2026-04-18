@@ -17,7 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
-- Fresh-window recheck: still no change
+- Fresh-window recheck: still no change as of `2026-04-18T13:20:27Z`
 - `openclaw/openclaw#57738` widens across Telegram polling, network fallback, group gating, mention routing, and session persistence, not a clear micro patch
 - `openclaw/openclaw#68545` remained weaker than the failed head and was not strong enough to justify implementation
 
