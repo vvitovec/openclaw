@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-The queue is stable again, and the usable next set remains cleaner than the ranking tables imply.
+The queue is stable and the live working set is still narrower than the ranking tables suggest.
 
 - 8 total queue items
 - 3 ready to queue
@@ -21,7 +21,7 @@ Ready items:
 
 The real near-term set is still brow serum, cleanser, and vanilla mist.
 
-The important contradiction is BB cream. It still scores highly in the selector tables, but in `queue.json` its active Pinterest asset is back to `render_ready: false`, and the selected route is still the stale `Kdy dává bb krém smysl?` question-hook variant. So the ranking layer is still overstating that lane.
+BB cream is the main misleading signal. It looks technically stronger again in queue data, but the selected route is still the stale `Kdy dává bb krém smysl?` question-hook variant, so the selector is still overrating a weaker lane.
 
 ## Saturation
 
@@ -29,15 +29,15 @@ The most overused or stale areas right now are:
 
 - `education_card` is still overused at 3 Pinterest slots.
 - `comparison_lane` already has enough weight at 2 items, especially with deodorant already published.
-- Repeated `Kdy dává X smysl?` hooks are stale. BB cream is the clearest current example, and deodorant variants still show the same fallback tendency.
+- Repeated `Kdy dává X smysl?` hooks are stale. BB cream is the clearest current example, and deodorant variants still carry the same fallback tendency.
 - `soft_lifestyle` is close to saturation as a visual mode because brow serum and vanilla mist already occupy that territory.
-- The queue still has more product diversity than real situation diversity, which makes the content system feel templated instead of tied to daily use moments.
+- The queue still has more product diversity than real situation diversity, which makes the system feel templated instead of tied to daily-use moments.
 
 Current blockers shaping the mix:
 
 - `jednoducha-rutina-citliva-plet`, `bb-krem-vs-makeup`, and `prirodni-deodorant-adaptace` remain blocked by unpublished targets.
 - Prompt review still shows repeated reviewer `429` noise.
-- Tiny product-label text remains a recurring weakness, so packaging-dependent communication is still a weak creative path.
+- Tiny product-label text remains a recurring weakness, so packaging-dependent communication is still a weak path.
 
 ## Underused Lanes
 
@@ -71,7 +71,7 @@ Next 3-5 content directions:
 4. **Pause new education-card additions**  
    Do not expand that share until blocked targets clear and routine content gets more actual throughput.
 
-5. **Hold BB cream unless it switches to direct-benefit framing and true readiness**  
+5. **Hold BB cream unless it switches to direct-benefit framing**  
    If it stays in rotation later, use low-makeup-day, lighter-coverage utility framing and avoid the stale question-hook.
 
 Recommended next-cycle mix:
@@ -80,4 +80,4 @@ Recommended next-cycle mix:
 - 1 brow serum pain-point pin
 - 1 vanilla mist utility pin
 - 0 new education-card additions
-- 0 BB cream pushes unless the hook and readiness state materially improve
+- 0 BB cream pushes unless the hook materially changes
