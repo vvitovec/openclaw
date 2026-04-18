@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50315` is already labeled `invalid`, and the issue body describes a Claude web GitHub connector spinner that blocks web chat functionality rather than a Claude Code repo-owned path. `Forsakringskassan/designsystem#3` is still just Renovate dependency-dashboard automation noise. Snapshot `2026-04-18T08:40:12Z` is exhausted and still offers nothing worth implementing.
+The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50315` is already labeled `invalid`, and the issue body describes a Claude web GitHub connector spinner that blocks web chat functionality rather than a Claude Code repo-owned path. `Forsakringskassan/designsystem#3` is still just Renovate dependency-dashboard automation noise. Snapshot `2026-04-18T08:40:12Z` is exhausted and still offers nothing worth implementing. Fresh-window recheck at `2026-04-18T09:00:29Z` found no materially new public evidence.
 
 ## Last reviewed candidate
 
