@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `22:15:47Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T22:15:47Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation, wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T22:15:47Z`
   - Finder: refresh was required because snapshot `2026-04-18T22:00:11Z` had aged past the 45-minute gate. This run surfaced `google-gemini/gemini-cli#25216` as the strongest head because the stack trace names `loadServerHierarchicalMemory` and the failure looked like a possible tiny Windows-path guard.
   - Reviewer: reject before implementation. Duplicate pressure and solution ambiguity are already too high.

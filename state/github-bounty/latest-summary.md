@@ -48,3 +48,4 @@
 - `google-gemini/gemini-cli#25216` was the only head worth a direct glance, but the issue already has duplicate pressure via linked `#21975` and still widens across Windows virtual-drive behavior, self-upgrade churn, and hierarchical-memory initialization rather than one isolated micro fix
 - nearby open PR and issue context also leave multiple plausible fix paths alive, so certainty stayed too low for implementation
 - the remaining shortlist tails were weaker and did not justify further mining after the top head already failed on ambiguity and collision risk
+- Fresh-window recheck at `2026-04-18T22:40:26Z`, still no change
