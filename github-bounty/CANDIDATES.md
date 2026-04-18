@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced two focus-aligned-looking Anthropic hits, but the top one `anthropics/claude-code#50231` died immediately under reviewer. Despite the repo match, it is a billing/account-credit complaint tied to subscription state and credit balances, not a public repo-owned bug with a code patch surface. The issue body has no logs, no file anchor, and no repo-local behavior path to defend. That makes the weaker tail from the same snapshot a bad bet too.
+The newest refreshed snapshot produced a plausible-looking top hit in `google-gemini/gemini-cli#17648`, but it died immediately under reviewer. Even before code search, the labels `workstream-rollup` and `🔒 maintainer only` were already bad bounty shape. Direct review then confirmed the issue is maintainer-reserved internal roadmap surface with same-area PR traffic already open. That makes the weaker tails from this snapshot a bad bet too.
 
 ## Last reviewed candidate
 
-- Repo / issue: anthropics/claude-code #50231
-- URL: https://github.com/anthropics/claude-code/issues/50231
-- Finder verdict: top-ranked candidate from snapshot `2026-04-18T01:20:45Z`, so it was the only item worth direct attack before trusting any weaker tails.
+- Repo / issue: google-gemini/gemini-cli #17648
+- URL: https://github.com/google-gemini/gemini-cli/issues/17648
+- Finder verdict: top-ranked candidate from snapshot `2026-04-18T01:40:48Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue is an account-credit / subscription complaint (`$100 Extra Credit disappeared after Max subscription expiration`), which points at billing/backend ownership rather than repo runtime code
-  - labels include `area:cost`, reinforcing that this is account/billing surface, not a localized CLI defect
-  - the issue body has no error logs, no code-path hint, and no public evidence that narrows the problem to one file in the repo
-  - no open PR collision was needed to kill it because repo ownership is already too fuzzy and the likely fix owner is hidden service/accounting infrastructure
+  - labels include `workstream-rollup` and `🔒 maintainer only`, which are explicit control-plane / ownership warnings rather than open bounty surface
+  - the issue body suggests schema-validation retry-loop behavior, but it also offers multiple possible causes and multiple fix directions, so the solution is not tightly narrowed
+  - open PR search already found same-surface PR `#23113` (`fix: prevent codebase_investigator schema validation infinite retry loop`) plus related agent-path traffic
+  - maintainer-reserved issue plus active same-surface PRs means leverage is already near zero even before implementation
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

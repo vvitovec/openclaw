@@ -36,6 +36,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T01:40:48Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `google-gemini/gemini-cli#17648` is not defensible fresh bounty surface. The issue is labeled `workstream-rollup` and `🔒 maintainer only`, which already mark it as internal/maintainer-owned work. Public PR search then showed an open same-surface fix PR and related agent-path work.
+  - Public evidence:
+    - labels include `area/agent`, `priority/p1`, `workstream-rollup`, and `🔒 maintainer only`
+    - issue body proposes multiple possible causes, including model mismatch and CLI/schema drift, which widens the fix thesis
+    - issue body suggests several different fix directions, from pre-send validation to clearer errors to default fallbacks
+    - open PR search found `#23113` `fix: prevent codebase_investigator schema validation infinite retry loop`
+    - open PR search also found related same-area work like `#23879` and `#25033`
+  - Exact rejection reason: maintainer-reserved rollup issue with active same-surface PR traffic and widened fix ambiguity, not open micro-bounty patch surface.
+
 - Snapshot `2026-04-18T01:20:45Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
   - Reviewer: reject before implementation. `anthropics/claude-code#50231` is not defensible repo-owned micro-bounty surface. It is a billing/account-credit complaint about subscription expiration and remaining balance, which points toward hidden account/billing infrastructure rather than public repo code.
