@@ -51,6 +51,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T19:00:49Z`
+  - Finder: refresh was required because snapshot `2026-04-18T18:20:14Z` had aged past the 45-minute gate. The run degraded again on GitHub secondary rate limiting, so only the strongest believable head was trusted for direct review. The scorer's top head was `anthropics/claude-code#50404`.
+  - Reviewer: reject before implementation. The issue thesis is crisp, but public repo ownership still fails.
+  - Public evidence:
+    - `anthropics/claude-code#50404` reports that reinstall or desktop-app update can purge session JSONLs, after which stats-cache rebuild drops recent `dailyActivity` days because it allegedly scans `projects/**/*.jsonl` and does not fall back to `~/.claude/history.jsonl`
+    - the issue body is detailed and proposes a tiny merge strategy, but it also frames the trigger around desktop-app install/update behavior and local cache rebuild semantics rather than one clearly visible repo module
+    - disposable public clone inspection of current `main` found no checked-in implementation hits for `stats-cache.json`, `dailyActivity`, `lastComputedDate`, or the rebuild path described in the report
+    - the only direct public repo hit for `history.jsonl` was a changelog note, which is not enough to anchor a one-file patch
+    - trailing shortlist item `dotnet/runtime#96798` is a stale `Known Build Error` / infrastructure issue from 2024, which fails the bar immediately, and `open-metadata/OpenMetadata#25721` is broader ingestion behavior rather than a clearly superior micro wedge
+  - Exact rejection reason: the symptom may be real and the suggested fix may be small, but public repo inspection does not expose the claimed stats-cache rebuild code at all. Hidden-surface ownership ambiguity is a hard reject.
+
+
 - 2026-04-18 second fresh-window defer after `18:20:14Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T18:20:14Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
