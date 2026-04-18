@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T08:40:12Z`
+  - Finder: refresh was required because snapshot `2026-04-18T07:40:12Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#50315`, with `Forsakringskassan/designsystem#3` trailing behind as obvious dashboard noise.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#50315` is already labeled `invalid`
+    - the issue body says the failure is a perpetually spinning GitHub connector in Claude web chat, and the reporter explicitly says the behavior does not appear in Xcode or Claude desktop
+    - the requested fix direction is a Claude web/server-cache refresh path, not one obvious local code path in this repo
+    - issue comments add duplicate-bot noise and further project-specific web-surface context, not a narrow repo-owned CLI patch thesis
+    - `Forsakringskassan/designsystem#3` is still just a Renovate dependency dashboard issue rather than bug-fix surface
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit is explicitly invalid and points to Claude web/service behavior outside repo ownership, while the only remaining shortlist item is automation noise.
+
 - Snapshot `2026-04-18T07:40:12Z`
   - Finder: no rerun was allowed because the snapshot was still inside the 45-minute freshness gate. I reviewed exactly the three visible shortlist heads: `anthropics/claude-code#50310`, `anthropics/claude-code#50305`, and `ptitSeb/box64#2398`.
   - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
