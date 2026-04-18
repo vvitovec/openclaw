@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50298` is explicitly labeled `invalid`, and the issue body itself says the bug is in the Claude.ai web Gmail connector rather than Claude Code repo-owned surface. `anthropics/claude-code#42041` is a desktop-app notification bug for Claude.ai rather than a clean Claude Code CLI defect, and public PR search already shows nearby notification/plugin work that further muddies merge ownership. Snapshot `2026-04-18T06:40:12Z` remains inside the 45-minute freshness window, is already exhausted, and still offers nothing worth implementing.
+The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50310` looks superficially crisp, but the issue body itself widens the work across `SendMessage` schema variants, teammate-to-lead permission routing, and missing lead-side approval UX, which is not micro enough for this loop. `anthropics/claude-code#50305` is a billing/account-entitlement mismatch after gift-card redemption, so the likely fix owner is hidden plan/account infrastructure rather than public repo code. `ptitSeb/box64#2398` is not focus-aligned, and the public thread already says the original cert failure was worked around while the remaining behavior depends on proot/native Termux, Steam workshop download staging, and emulator/runtime setup rather than one tiny repo-local fix. Snapshot `2026-04-18T07:40:12Z` remains inside the 45-minute freshness window, is already exhausted, and still offers nothing worth implementing.
 
 ## Last reviewed candidate
 
@@ -66,9 +66,10 @@ Likely supporting evidence lines:
 
 ## Current search gap
 
-- The newest refresh again produced a nominal top candidate, but it died under direct review once the public thread widened the failure into config-sensitive casting/controller state rather than one crisp local defect.
-- `1024pix/pix#5637` is only a dependency dashboard, so it is immediate automation noise rather than a micro-bounty patch target.
-- `Forsakringskassan/designsystem#3` is only a Renovate dependency dashboard issue maintained by `app/renovate`, so it is workflow noise rather than a micro-bounty patch target.
+- The newest refresh again produced nominal shortlist heads, but all three died fast under direct review.
+- `anthropics/claude-code#50310` is a real bug report, but its own proposed remedy spans schema union changes plus permission-request routing and lead approval behavior, so it fails the micro-scope gate.
+- `anthropics/claude-code#50305` is pure subscription/account-state surface, not a defendable public-repo micro patch target.
+- `ptitSeb/box64#2398` is an emulator/runtime setup thread whose latest public comment says the original cert issue was worked around and the remaining failure is workshop-download/runtime behavior, so it is not clean fresh bounty surface.
 - `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
 - `github/copilot-cli#2790` remains dead because the actual fault line is still diagnosis-heavy.
 - `openchoreo/openchoreo#3217` looked better than the scorer's top hit and current public code confirms both protected-resource metadata handlers return `scopes_supported: []`, but the issue still requires coordinated behavior across control-plane metadata, observer metadata, and MCP auth challenge handling. That is too many moving parts for the current micro-bounty bar.

@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T07:40:12Z`
+  - Finder: no rerun was allowed because the snapshot was still inside the 45-minute freshness gate. I reviewed exactly the three visible shortlist heads: `anthropics/claude-code#50310`, `anthropics/claude-code#50305`, and `ptitSeb/box64#2398`.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#50310` is a real bug, but the issue body itself expands the remedy across missing `permission_response` schema support, teammate-to-lead permission routing, and absent lead-side approval UX, which is too many moving parts for the current bar
+    - open PR search found no current collision for `#50310`, but collision is not the blocker; patch shape and ownership breadth are
+    - `anthropics/claude-code#50305` is a gift-card/subscription entitlement mismatch where the symptom lives in account plan state and Claude Code plan recognition, not one public repo-local code path
+    - `ptitSeb/box64#2398` is off-focus and the latest public comment says the original cert problem was worked around; the remaining issue depends on proot/native Termux runtime setup and Steam workshop staging behavior rather than one tiny repo-local fix
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. One candidate is multi-surface team-permission plumbing, one is hidden billing/account infrastructure, and one is emulator/runtime setup drift rather than a clean micro patch.
+
+
 - 2026-04-18 second fresh-window defer after `06:40:12Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T06:40:12Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
