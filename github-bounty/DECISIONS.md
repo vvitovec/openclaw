@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 second fresh-window defer after degraded `15:23:38Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T15:23:38Z` was still within the 45-minute gate, and the scan was already degraded by GitHub secondary rate limiting.
+  - Reviewer/final-validator stance: do not keep squeezing an exhausted degraded fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - 2026-04-18 fresh-window defer after degraded `15:23:38Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T15:23:38Z` was still within the 45-minute gate, and the scan was already degraded by GitHub secondary rate limiting.
   - Reviewer/final-validator stance: do not reopen an exhausted degraded fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

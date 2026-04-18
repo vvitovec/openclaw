@@ -22,6 +22,7 @@
 
 - No candidate survived reviewer
 - Fresh-window recheck: still no change
+- Fresh-window recheck count: 2
 - Scan health: degraded by GitHub secondary rate limiting, so shortlist trust is reduced beyond the directly reviewed head
 - `anthropics/claude-code#49282` widened into macOS packaging / stable-app-bundle work rather than a micro repo-local patch
 - `camunda/connectors#72` is dependency-dashboard automation noise
