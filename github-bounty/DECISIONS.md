@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after degraded `17:02:27Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T17:02:27Z` was still within the 45-minute gate, and its only plausible repo-owned head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted degraded fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T17:02:27Z`
   - Finder: refresh was required because snapshot `2026-04-18T16:15:48Z` had aged past the 45-minute gate. The run degraded again on GitHub secondary rate limiting, so only the strongest non-noise head was trusted for direct review. The scorer's top hit `anthropics/claude-code#50437` died on sight because it is a broad desktop-app crash in a CLI repo with no public micro-fix anchor. The next-best plausible head was `nextlevelbuilder/goclaw#954`.
   - Reviewer: reject before implementation. The issue is current and repo-owned, but it is not micro-bounty shape.

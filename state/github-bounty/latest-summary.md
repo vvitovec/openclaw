@@ -21,6 +21,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - scan quality was degraded by GitHub secondary rate limiting, so only the strongest non-noise head was trusted for direct review
 - `anthropics/claude-code#50437` died immediately on desktop-app / wrong-surface ambiguity
 - `nextlevelbuilder/goclaw#954` is current and repo-owned, but the issue itself spans permanent emergency-owner semantics, owner-ID validation, tenant ownership transfer, and recovery/reset tooling
