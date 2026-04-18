@@ -51,6 +51,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T20:00:11Z`
+  - Finder: refresh was required because snapshot `2026-04-18T19:00:49Z` had aged past the 45-minute gate. This run was cleaner on search health, but the shortlist shape was weak immediately and only the strongest head was worth direct review: `rmcrackan/Libation#1711`.
+  - Reviewer: reject before implementation. The issue is not micro-bounty shape.
+  - Public evidence:
+    - `rmcrackan/Libation#1711` has an attached log link, but the issue body is still just the unfilled bug template with no concrete repro or narrowed failure surface
+    - owner response points first at OS-level or environment causes: database access problems, full disk, aggressive antivirus, permission issues, another process holding the DB, or a damaged DB file
+    - new same-symptom commenter on Ubuntu still did not add a log, and the owner explicitly asked for one before any code-level diagnosis
+    - no open PR collision was visible, but collision is not the blocker here; the blocker is diagnosis ambiguity plus lack of one visible repo-owned fix surface
+    - trailing shortlist item `cameri/nostream#507` is explicit integration-test work, not a user bug with a micro code wedge, so there was no justification to mine further tails after the top head already failed on category
+  - Exact rejection reason: cleaner fresh snapshot, wrong shortlist shape. The top head is a support/debugging thread around DB/file-access environment issues, not a clearly owned micro patch.
+
+
 - 2026-04-18 second fresh-window defer after `19:00:49Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T19:00:49Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
