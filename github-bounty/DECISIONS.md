@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 second fresh-window defer after `10:40:10Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T10:40:10Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
+  - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T10:40:10Z`
   - Finder: refresh was required because snapshot `2026-04-18T09:40:11Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#34134`, with `bevyengine/bevy#22733` trailing behind as the only other shortlist item.
   - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
