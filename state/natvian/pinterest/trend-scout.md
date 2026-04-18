@@ -2,13 +2,13 @@
 
 ## Snapshot
 
-The queue remains stable, but the practical creative mix is still narrower and more repetitive than the state summary implies.
+The queue is stable, but the practical creative mix is still narrower and more repetitive than the scoring layer suggests.
 
 - 8 total queue items
 - 3 ready to queue
 - 3 blocked by unpublished targets
 - 0 blocked by rate limit
-- 0 blocked by quality review in the current summary layer
+- 0 blocked by quality review in the summary layer
 - 2 already published
 
 Ready items:
@@ -19,9 +19,9 @@ Ready items:
 
 The strongest live directions are still cleanser, brow serum, and vanilla mist.
 
-BB cream is still the main misleading signal. It now shows `render_ready: true`, but the selected Pinterest route is still the same stale `Kdy dává bb krém smysl?` question-hook pattern, and the underlying asset history still carries readability and vertical-format weakness. That makes it technically available, but still strategically overranked.
+BB cream remains the main misleading signal. The top-level state keeps making it look more live than it really is, but the queue detail still shows `render_ready: false`, a stale `Kdy dává bb krém smysl?` question hook, and older readability/format weakness. That keeps it strategically weaker than its selector score suggests.
 
-Cleanser is directionally strong, but prompt-review now also flags small-screen label readability and non-Czech bottle text risk, which makes routine-led framing more important than plain catalog-style product reuse.
+Cleanser remains a strong candidate, but prompt review now makes it clearer that product-led reuse still needs big overlay-led framing because bottle text and language cues are not reliable on small screens.
 
 ## Saturation
 
@@ -45,7 +45,7 @@ Current publish blockers shaping the mix:
 
 The clearest underused lanes now are:
 
-- **Routine-led cleanser content** built around a concrete use moment, especially evening reset or gentle cleanse without irritation framing.
+- **Routine-led cleanser content** built around a concrete use moment, especially evening reset or gentle cleanse without irritation drama.
 - **Problem-solution brow serum content** aimed at a specific frustration, not a broad `komu se vyplatí` explainer.
 - **Utility-led vanilla mist content** tied to handbag, commute, desk, or after-work refresh behavior.
 - **Everyday practicality** in general, because the queue still underweights real-life usage compared with explainers and template hooks.
