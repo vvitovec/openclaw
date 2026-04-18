@@ -2,11 +2,11 @@
 
 ## Snapshot
 
-The queue is still stable, but the real actionable set remains narrower than the ranking output suggests.
+The queue is stable, but the real strategic mix is still narrower and more repetitive than the scoring table suggests.
 
 - 8 total queue items
 - 3 ready to queue
-- 0 needing asset render in the current summary snapshot
+- 0 needing asset render in the summary snapshot
 - 3 blocked by unpublished targets
 - 0 blocked by rate limit
 - 0 blocked by quality review in the summary layer
@@ -18,9 +18,9 @@ Ready items:
 - `hloubkove-cisteni-bez-agrese`
 - `vanilkova-mlha-kabelka`
 
-The strongest live set is still cleanser, brow serum, and vanilla mist.
+The real live priorities are still cleanser, brow serum, and vanilla mist.
 
-BB cream remains the main misleading signal. It still ranks well because the selector prefers the product-hero lane and question-hook framing, but queue detail again shows `render_ready: false` plus the same older vertical and resolution weakness. That makes it less useful as an immediate direction than its score suggests.
+BB cream remains the main misleading signal. Queue detail now makes it look technically render-ready again, but the selected route is still the stale `Kdy dává bb krém smysl?` question-hook pattern. So even when the asset state looks better, the strategic ranking is still overvaluing the wrong angle.
 
 ## Saturation
 
@@ -29,8 +29,8 @@ The most overused or stale areas right now are:
 - `education_card` is still overweight at 3 Pinterest slots.
 - `comparison_lane` already has enough share at 2 items, especially because deodorant already occupies that problem-explainer territory in published output.
 - Repeated question-hook framing is stale, especially the `Kdy dává X smysl?` pattern.
-- `soft_lifestyle` is close to saturation as a visual treatment because both brow serum and vanilla mist already sit there.
-- The system still over-rewards reusable hook templates over distinct real-life use moments.
+- `soft_lifestyle` is close to saturation as a visual treatment because brow serum and vanilla mist already sit there.
+- The queue still over-rewards reusable hook templates over distinct real-life use moments.
 
 Current blockers shaping the mix:
 
