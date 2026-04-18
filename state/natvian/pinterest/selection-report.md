@@ -2,75 +2,36 @@
 
 ## Winners
 
-The current winner mix is still healthier on TikTok than on Pinterest, even though Pinterest now has two published items instead of one.
+Current winner quality is better on TikTok than on Pinterest.
 
-Pinterest shows nominal format variety:
-- `product_hero`: 2
-- `comparison_or_routine`: 1
-- `soft_lifestyle`: 2
-- `education_card`: 3
+TikTok looks diverse enough at the top of the stack. The leading set spans `ugc_like_story`, `voiceover_comparison`, `voiceover_story`, and `voiceover_product_explainer`, so the winners are not collapsing into a single repetitive delivery pattern. The top TikTok candidates also cover different consumer intents: problem framing, product explanation, and lighter story framing.
 
-But the practical Pinterest picture is still constrained:
-- zero items are ready to queue
-- three candidates are blocked by unpublished targets
-- three are blocked by publish rate limit
-- published count is `2`, which is better than before, but next-publish diversity is still thin
+Pinterest is weaker in practical winner diversity. On paper the candidate pool includes `product_hero`, `soft_lifestyle`, `comparison_or_routine`, and `education_card`, but the strongest immediately usable set is much narrower. Two of the highest Pinterest options are `soft_lifestyle`, the only strong `comparison_or_routine` option is not leading the board, and the `education_card` items are blocked by unpublished targets. That means the next publishable Pinterest mix is functionally concentrated rather than truly balanced.
 
-TikTok still has the stronger practical spread:
-- `voiceover_product_explainer`: 2
-- `voiceover_comparison`: 2
-- `ugc_like_story`: 1
-- `voiceover_routine`: 1
-- `voiceover_education`: 1
-- `voiceover_story`: 1
-
-Strongest current winners:
-- `deodorant-bezna-chyba`, because it remains the clearest live proof that comparison framing works on both Pinterest and TikTok, with published status on both channels and the strongest cross-platform format fit.
-- `serum-na-oboci-komu-se-vyplati`, because it still adds real cross-platform variety with `soft_lifestyle` on Pinterest and `ugc_like_story` on TikTok.
-- `vanilkova-mlha-kabelka`, because it adds contextual lifestyle coverage instead of another plain hero-product post.
-- `bb-krem-lehke-sjednoceni`, only as evidence that hero-product coverage already exists, not as proof that hero-product should be promoted again.
-
-Current judgment:
-- TikTok winners are diverse enough.
-- Pinterest winners are healthier than earlier because there are now two published items.
-- Pinterest is still not diverse enough in practical publish-next terms, because the next options remain blocked, cooling down, or unpublished.
+The queue state reinforces that conclusion. There are 8 items total, 0 ready to queue, 3 blocked by unpublished target, and 3 blocked by publish rate limit. So even if the abstract candidate mix looks broad, the actual winner set available for near-term publishing is thin.
 
 ## Weak Spots
 
-- Candidate selection is still too narrow around `product_hero` continuity, especially when paired with `question_hook` and `existing_product_asset`.
-- `bb-krem-lehke-sjednoceni` remains the clearest selector weakness. It is still the selected Pinterest fallback at `78.0` even though its item-level review data still says `quality_gate: needs_revision`.
-- There is still a workflow mismatch in the current state: the snapshot says `blocked by quality review: 0`, while the BB cream item still carries a failing review record with square aspect ratio, low-resolution issues, and reviewer-rate-limit noise. That makes Pinterest look cleaner at snapshot level than it really is at item level.
-- Pinterest format diversity is inflated by `education_card` candidates that remain blocked behind unpublished targets.
-- The selector is still overvaluing familiar hero-product continuity versus stronger live proof from comparison and contextual lanes.
-- The trend-scout recommendation to prefer `product_hero_lane` next is still the wrong push. Recent publish fingerprints already show enough hero-product coverage, especially now that BB cream is published too.
-- TikTok is healthier, but it should still avoid drifting into more `voiceover_product_explainer` picks just because existing assets are easiest to reuse.
-- Real publishable diversity should matter more than theoretical queue variety.
+Pinterest selection is still too narrow in operational terms.
+
+The biggest issue is that too much of the Pinterest strength is sitting in either blocked or rate-limited inventory. `jednoducha-rutina-citliva-plet` and `bb-krem-vs-makeup` keep education-style coverage visible in the ranking, but they are blocked, so they do not improve real publish diversity yet. `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka` are strong, but both lean into `soft_lifestyle`, which makes the next Pinterest wave feel aesthetically concentrated.
+
+That leaves Pinterest underexposed in the most useful lane for broadening the winner mix: `comparison_lane` and routine-like decision framing. Right now `deodorant-bezna-chyba` is doing too much work as the main non-lifestyle counterweight.
+
+There is also a lane imbalance between theoretical coverage and live distribution. The factory shows all six lanes represented, but only one candidate is carrying `routine_lane`, only one is carrying `education_lane`, and the strongest usable Pinterest options are not evenly spread across those lanes. So the selector is still finding variety at the catalog level more than at the publish-ready winner level.
 
 ## Next Candidate Upgrades
 
-Priority order for promotion:
+Promote Pinterest `comparison_or_routine` next.
 
-1. **Pinterest comparison/routine lane**
-   - This should still be promoted first.
-   - `deodorant-bezna-chyba` remains the strongest live proof that comparison framing is differentiated, commercially useful, and already proven on both channels.
-   - It is still underrepresented versus hero-product continuity in the selection logic.
+That is the clearest lane to widen winner diversity without drifting away from conversion intent. It gives Pinterest a more decision-oriented format that can complement the already-strong `soft_lifestyle` options instead of repeating them. The best immediate example is the same class as `deodorant-bezna-chyba`: practical mistake framing, comparison framing, or a simple routine decision pin that points to a live commercial destination.
 
-2. **Pinterest soft-lifestyle/context lane**
-   - Promote more candidates shaped like `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`.
-   - This gives Pinterest more believable use-case variety and a stronger non-hero visual rhythm.
+After that, promote Pinterest `soft_lifestyle` only as a secondary lane, not the main one. It already has enough representation among the current high scorers.
 
-3. **TikTok comparison/story before more explainers**
-   - Prefer `voiceover_comparison`, `ugc_like_story`, and `voiceover_story` before another `voiceover_product_explainer`.
+For TikTok, no major lane correction is needed yet. The next upgrade there is not more diversity for its own sake, but keeping the mix balanced so `voiceover_product_explainer` does not start crowding out `ugc_like_story` and `voiceover_story`.
 
-Selector upgrades that would improve winner quality:
-- Penalize repeated `product_hero + question_hook + existing_product_asset` combinations after recent coverage.
-- Penalize published winners that still carry weak review fingerprints, so `already published` does not become a false signal of future selection quality.
-- Discount blocked `education_card` winners when judging current Pinterest diversity.
-- Weight actual readiness and publishability more heavily than nominal format counts.
-- Override trend-scout lane preference when recent publish fingerprints already show hero-product saturation.
-- Reward lanes with live proof of differentiated performance, especially comparison and contextual variants.
+Selector recommendation for the next cycle:
 
-Bottom line:
-- TikTok winners are diverse enough.
-- Pinterest is healthier than before, but candidate selection is still too narrow in practical next-publish terms.
-- The next lane to promote should still be **Pinterest comparison/routine** first, then **Pinterest soft-lifestyle/context**.
+- First priority: Pinterest `comparison_lane` via `comparison_or_routine`
+- Second priority: Pinterest routine-style decision content that behaves like a lighter educational bridge
+- Third priority: Pinterest `soft_lifestyle` only when it supports a different product or angle, not another lookalike winner
