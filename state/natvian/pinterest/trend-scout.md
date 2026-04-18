@@ -12,18 +12,18 @@ The queue still has enough hero-product coverage, but it still has no immediate 
 - 2 published
 - 0 pending asset jobs
 
-The main problem is not lack of ideas. Natvian already has coverage across BB krém, deodorant, cleanser, brow serum, vanilla mist, and routine content. The real bottleneck is that too much of the remaining queue is stuck behind unpublished destinations, channel cooldown, and repeated creative logic. The current system is also still over-rewarding familiar high-hook structures, especially question hooks, even when those hooks are already saturated.
+The bottleneck is not idea supply. Natvian already has active coverage across BB krém, deodorant, cleanser, brow serum, vanilla mist, and routine content. The real constraint is that too much of the remaining queue is trapped behind unpublished targets, cooldown windows, and repeated creative logic. The system is still favoring familiar hook structures, especially question hooks, even when those hooks are no longer expanding the mix.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
-- `education_card` is still over-allocated. It takes 3 Pinterest-format slots while 3 queue items are blocked by unpublished targets and 0 items are ready to queue.
-- The question-hook family is stale, especially “Kdy dává X smysl?”. It repeats across BB krém, deodorant, brow serum, and related variants often enough that it now feels like a template, not a product-specific insight.
+- `education_card` is still over-allocated. It takes 3 Pinterest-format slots while 3 queue items remain blocked by unpublished targets and 0 items are ready to queue.
+- The question-hook family is stale, especially “Kdy dává X smysl?”. It repeats across BB krém, deodorant, brow serum, and adjacent variants often enough that it now reads like template reuse.
 - `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already occupy that tone space, so another adjacent editorial treatment would add less than a clearer routine or utility-use case.
 - Comparison framing is no longer the biggest opportunity gap. Deodorant already proved that lane can work, so another immediate comparison-led push is lower leverage than opening more routine or ordinary-day decision content.
-- The queue is more varied by product than by use case. It looks broad at a glance, but too many concepts still collapse into the same decision pattern.
-- Vanilla mist remains vulnerable to repetition because its current issues are still specific: incomplete-copy risk, small-screen readability pressure, and Natvian-versus-product-brand clarity.
+- The queue is more varied by product than by real-life use case. It looks broad, but too many concepts still collapse into the same decision pattern.
+- Vanilla mist remains risky to repeat without a better brief because its known issues still stack: incomplete-copy risk, small-screen readability pressure, and Natvian-versus-product-brand clarity.
 
 ## Underused Lanes
 
