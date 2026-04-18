@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T14:40:12Z`
+  - Finder: refresh was required because snapshot `2026-04-18T13:40:11Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#50405`, with `anthropics/claude-code#50390` and `foryourhealth111-pixel/Vibe-Skills#182` trailing behind as weaker shortlist items.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#50405` is a real user-visible bug, but the issue only describes a Mac desktop app multiline input scroll symptom and provides no maintainer narrowing, no code anchor, and no evidence that one tiny repo-local patch fixes it
+    - labels like `area:desktop` and `area:ui` identify a broad surface, not a narrow owned file or module
+    - no open PR collision was visible yet, but collision is not the blocker here; the blocker is that the actual fix point remains too ambiguous for the current micro-bounty bar
+    - `anthropics/claude-code#50390` is weaker because the issue title itself points to Claude Code web behavior and 10-minute stuck execution with usage billing implications, which is wrong-surface and hidden-backend heavy
+    - `foryourhealth111-pixel/Vibe-Skills#182` may still be small on paper, but once the top real head already fails on ownership clarity and implementation shape there is no justification to mine weaker tails from this snapshot
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit is a broad desktop UI symptom with no public micro-fix anchor, and the remaining shortlist items are weaker or wrong-surface.
+
 - 2026-04-18 second fresh-window defer after `13:40:11Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T13:40:11Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-18T13:40:11Z
+- Generated at: 2026-04-18T14:40:12Z
 - Scout mode: curl-public
 - Search window start: 2026-03-28
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,32 +8,39 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 0
-- Candidate pool: 52
-- Viable candidates: 4
-- Reviewer-ready candidates: 2
-- Rejected candidates: 48
-- Shortlist size: 2
+- Candidate pool: 54
+- Viable candidates: 7
+- Reviewer-ready candidates: 5
+- Rejected candidates: 47
+- Shortlist size: 3
 
 ## Review outcome
 
 - No candidate survived reviewer
-- Fresh-window recheck: still no change as of `2026-04-18T14:20:26Z`
-- `openclaw/openclaw#68113` appears already owned by open PR `#68089` on the same Mattermost slash-command 503 path
-- `pimutils/khal#1410` remained weaker and off-focus, not strong enough to justify implementation
+- `anthropics/claude-code#50405` remains a broad desktop UI symptom with no public micro-fix anchor
+- `anthropics/claude-code#50390` remained wrong-surface web/backend behavior
+- `foryourhealth111-pixel/Vibe-Skills#182` remained weaker than the failed head and was not strong enough to justify implementation
 
 ## Top Shortlist
 
-- openclaw/openclaw — score 186
-  title: [Bug]: Mattermost slash commands return 503 "not yet initialized" in v2026.4.15
-  url: https://github.com/openclaw/openclaw/issues/68113
-  signals: micro-default, qol-regression
+- anthropics/claude-code — score 182
+  title: [BUG] Input field scrolls to top when pressing Shift+Enter in Claude Code Mac app
+  url: https://github.com/anthropics/claude-code/issues/50405
+  signals: qol-regression
   focus: repo false, org false, topics ai, anthropic
-  fit: impact 60, change-size 32, merge 28, clarity 22, focus 12
-  repo: 359829 stars, TypeScript, pushed 2026-04-18T13:36:53Z
-- pimutils/khal — score 140
-  title: Creating new event with start and end time results in an "All Day" event with the end time and time zone in the Title
-  url: https://github.com/pimutils/khal/issues/1410
+  fit: impact 44, change-size 38, merge 28, clarity 32, focus 12
+  repo: 115464 stars, Shell, pushed 2026-04-18T01:34:30Z
+- anthropics/claude-code — score 178
+  title: [BUG] Claude Code web gets stuck at "working" for 10 minutes, hits usage limit, provides 0 output
+  url: https://github.com/anthropics/claude-code/issues/50390
+  signals: qol-regression
+  focus: repo false, org false, topics ai, anthropic
+  fit: impact 44, change-size 34, merge 28, clarity 32, focus 12
+  repo: 115464 stars, Shell, pushed 2026-04-18T01:34:30Z
+- foryourhealth111-pixel/Vibe-Skills — score 168
+  title: v3.0.4 canonical-entry/router bridge fails on Windows non-UTF-8 locale because PowerShell JSON output is decoded with system default encoding
+  url: https://github.com/foryourhealth111-pixel/Vibe-Skills/issues/182
   signals: locale-output
-  focus: repo false, org false, topics none
-  fit: impact 26, change-size 38, merge 28, clarity 28, focus 0
-  repo: 2984 stars, Python, pushed 2026-04-13T20:54:04Z
+  focus: repo false, org false, topics ai
+  fit: impact 56, change-size 32, merge 28, clarity 18, focus 6
+  repo: 1581 stars, Python, pushed 2026-04-18T14:32:23Z
