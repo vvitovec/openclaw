@@ -17,5 +17,6 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `anthropics/claude-code#50298` is explicitly labeled `invalid` and points to a Claude.ai web Gmail connector surface outside repo ownership
 - `anthropics/claude-code#42041` is a desktop-app notification issue with fuzzy repo ownership and nearby notification/plugin PR noise
