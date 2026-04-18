@@ -16,8 +16,9 @@
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
 4. Do not touch `gastownhall/gastown#3673` again from the bounty loop unless PR `#3674` gets explicit review feedback that changes the patch.
-5. Snapshot `2026-04-18T03:00:11Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. Its top hit `Cannoneers-of-Create/CreateBigCannons#864` failed on config-sensitive world-state ambiguity, and its second hit `1024pix/pix#5637` is only dependency-dashboard noise.
-5. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
+5. Snapshot `2026-04-18T04:00:10Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. Its only shortlist item `anthropics/claude-code#50258` failed on solution ambiguity, duplicate-taint, and weak repo-local code narrowing.
+6. Snapshot `2026-04-18T03:00:11Z` is also exhausted historical context only. Do not rerun or mine weaker tails from it. Its top hit `Cannoneers-of-Create/CreateBigCannons#864` failed on config-sensitive world-state ambiguity, and its second hit `1024pix/pix#5637` is only dependency-dashboard noise.
+7. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
@@ -118,6 +119,10 @@
    - reject issues whose reproduction or fix thesis depends on non-default config toggles unless the public code still narrows the change to one tiny owned branch
    - reject bugs that require world save recovery, exact block coordinates, or in-world surgery to recover from corruption unless the failing code path is already tightly isolated
    - reject mod/plugin/game-world crashes when proportional local verification would require heavy runtime setup rather than a focused repo-level test
+22. Add a product-behavior ambiguity gate before implementation:
+   - reject issues when the reporter or first comments present multiple materially different valid fixes, such as behavior change versus filtering option versus documentation change
+   - reject notification or monitor bugs when duplicate automation already points at nearby routing or event-delivery issues unless public code cleanly isolates the new defect
+   - reject unless direct repo inspection quickly identifies one obvious implementation file and one proportional verification path
 22. Add a debug-path / proxy-integration gate before implementation:
    - reject when a bug only reproduces behind a proxy or custom base URL and disappears under `/debug` or another alternate execution path
    - reject when the issue's own theory depends on env propagation differences, wrapped provider behavior, or hidden request routing rather than one visible local file

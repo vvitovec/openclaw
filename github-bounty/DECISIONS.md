@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T04:00:10Z`
+  - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate. The new run produced one nominal shortlist item, `anthropics/claude-code#50258`, with no other believable tails behind it.
+  - Reviewer: reject before implementation. This is not defensible micro-bounty surface. The issue reports notification flooding in Monitor poll loops, but the public thread itself immediately expands the remedy into multiple materially different paths: add filtering options, change documentation, or change Monitor event behavior. Duplicate automation also points at earlier nearby monitor-routing bugs, and public repo inspection did not quickly narrow the fix to one obvious repo-owned code file.
+  - Public evidence:
+    - issue body describes notification spam in poll loops, but the requested behavior ranges from terminal-only notifications to optional filters to doc clarification
+    - reporter follow-up comment explicitly lists three different fix families rather than one clear local defect path
+    - duplicate automation points to `anthropics/claude-code#49516`, showing nearby existing monitor-event routing noise
+    - open PR search found no active PR collision, but collision is not the limiting factor here
+    - direct public repo inspection did not quickly surface a single clear Monitor implementation file from which a one-file micro patch could be defended
+  - Exact rejection reason: current, focus-aligned UX regression, wrong patch shape. Solution ambiguity plus duplicate-taint plus weak public code narrowing make it a bad micro-bounty candidate.
+
 - 2026-04-18 third fresh-window defer
   - Finder: no rerun was justified. Snapshot `2026-04-18T03:00:11Z` was still within the 45-minute gate, and both shortlisted items from it had already been resolved decisively: `Cannoneers-of-Create/CreateBigCannons#864` was explicitly rejected, and `1024pix/pix#5637` was already known to be dependency-dashboard noise.
   - Reviewer/final-validator stance: do not manufacture work from an exhausted fresh snapshot. There is still no remaining candidate strong enough to implement, and there is still no new public evidence that reopens any rejected path.
