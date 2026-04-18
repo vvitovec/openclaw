@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `Forsakringskassan/designsystem#3` is only a dependency dashboard, so it is immediate automation noise. `Mnehmos/mnehmos.rpg.mcp#50` initially looks like a crisp movement-budget bug, but direct public code inspection shows `combat_action dash` currently returns success from the consolidated wrapper without persisting any movement-state change, while `move` still routes through legacy handler logic that enforces `movementRemaining` directly. That means the issue is real, but the actual fix surface spans split combat APIs and turn-state ownership rather than one obviously micro repo-local defect. Snapshot `2026-04-18T05:45:47Z` is now the freshest reviewed snapshot and offers nothing worth implementing.
+The newest refreshed snapshot also fails the reviewer bar. `Forsakringskassan/designsystem#3` is only a dependency dashboard, so it is immediate automation noise. `Mnehmos/mnehmos.rpg.mcp#50` initially looks like a crisp movement-budget bug, but direct public code inspection shows `combat_action dash` currently returns success from the consolidated wrapper without persisting any movement-state change, while `move` still routes through legacy handler logic that enforces `movementRemaining` directly. That means the issue is real, but the actual fix surface spans split combat APIs and turn-state ownership rather than one obviously micro repo-local defect. Snapshot `2026-04-18T05:45:47Z` is still inside the 45-minute freshness window, is already exhausted, and still offers nothing worth implementing.
 
 ## Last reviewed candidate
 

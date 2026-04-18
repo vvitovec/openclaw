@@ -21,5 +21,6 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `Forsakringskassan/designsystem#3` is dependency-dashboard automation noise
 - `Mnehmos/mnehmos.rpg.mcp#50` is a real bug, but public code inspection showed split combat-action ownership across wrapper, legacy handler, and engine layers, so the correct patch shape is not micro enough
