@@ -2,11 +2,11 @@
 
 ## Snapshot
 
-The queue is still small and workable, but the usable set is narrower than the ranking output makes it look.
+The queue is stable, but the live opportunity set is still narrower than the ranking tables imply.
 
 - 8 total queue items
 - 3 ready to queue
-- 0 needing asset render in the current snapshot
+- 0 needing asset render in the current summary snapshot
 - 3 blocked by unpublished targets
 - 0 blocked by rate limit
 - 0 blocked by quality review in the summary layer
@@ -18,62 +18,62 @@ Ready items:
 - `hloubkove-cisteni-bez-agrese`
 - `vanilkova-mlha-kabelka`
 
-The strongest live working set is still cleanser, brow serum, and vanilla mist.
+The real live priorities are still brow serum, cleanser, and vanilla mist.
 
-BB cream continues to distort the picture. It has a live product URL and keeps surfacing well in factory scoring, but the chosen Pinterest route is still the stale question-hook variant (`Kdy dává bb krém smysl?`) and its asset history still shows vertical/readiness weaknesses. That makes it less useful as an immediate direction than its rank implies.
+BB cream remains the biggest misleading signal. It still ranks well because the system likes the product-hero lane and the question-hook copy style, but the selected path is still the stale `Kdy dává bb krém smysl?` framing, while queue detail still shows asset-readiness weakness from the square source and prior review issues. In practice, it remains less attractive than its score suggests.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
 - `education_card` is still overweight at 3 Pinterest slots.
-- `comparison_lane` already has enough share at 2 items, especially with deodorant logic already represented.
-- Question-hook framing is stale, especially the repeated `Kdy dává X smysl?` style.
-- `soft_lifestyle` is close to saturation as a visual treatment because both brow serum and vanilla mist already live in that territory.
-- The queue is still too template-driven, with more repeated hook structure than distinct real-life use moments.
+- `comparison_lane` already has enough share at 2 items, especially because deodorant is already represented in published output.
+- Repeated question-hook framing is stale, especially `Kdy dává X smysl?` style copy.
+- `soft_lifestyle` is close to saturation as a visual treatment because brow serum and vanilla mist already occupy that territory.
+- The queue still over-rewards template reuse over distinct daily-use situations.
 
-Current publish blockers shaping the mix:
+Current blockers shaping the mix:
 
-- `jednoducha-rutina-citliva-plet` is blocked by unpublished target, which keeps the clearest routine system piece from joining the live mix.
-- `bb-krem-vs-makeup` is blocked by unpublished target, so comparison logic cannot expand through a stronger destination.
-- `prirodni-deodorant-adaptace` is blocked by unpublished target, limiting follow-up depth in the deodorant lane.
-- Prompt review still carries repeated Gemini `429` reviewer noise, so reviewer failure should not be mistaken for a creative trend signal.
-- Tiny label text, low resolution, and non-vertical issues still make packaging-led or lightly adapted product shots less trustworthy as a repeat path.
+- `jednoducha-rutina-citliva-plet` is blocked by unpublished target, which keeps the strongest broader routine system pin out of the live queue.
+- `bb-krem-vs-makeup` is blocked by unpublished target, so the stronger BB cream comparison route is still unavailable.
+- `prirodni-deodorant-adaptace` is blocked by unpublished target, which limits deeper follow-up in the deodorant lane.
+- Prompt review still shows repeated Gemini `429` noise, so reviewer transport failure should not be treated as a creative signal.
+- Tiny label-text dependence, low resolution, and non-vertical source issues still make lightly adapted catalog imagery a weak default for pins that need to carry the message visually.
 
 ## Underused Lanes
 
 The clearest underused lanes now are:
 
-- **Routine content tied to cleanser use moments**. `hloubkove-cisteni-bez-agrese` is ready and still fills the biggest real gap in the queue.
-- **Specific problem-solution content for brow serum**. Brow serum is live, but `komu se vyplatí` is broader and weaker than a concrete sparse-brow or overplucked-brow angle.
-- **Utility-led fragrance content for vanilla mist**. Vanilla mist is still underused as a bag, commute, desk, or after-work reset product.
-- **Daily-use situational pins**. The system still underweights practical moments compared with explainers, education-card logic, and generic hook templates.
+- **Routine cleanser content** tied to a real use moment. `hloubkove-cisteni-bez-agrese` is ready and still fills the biggest gap in the live queue.
+- **Problem-solution brow serum content**. Brow serum is live, but `komu se vyplatí` is too broad compared with a sparse-brow or overplucked-brow angle.
+- **Utility-led vanilla mist content**. Vanilla mist is still underused as a bag, commute, desk, or after-work reset product.
+- **Practical daily-use situations**. The system still underweights concrete behavior and routine moments compared with explainers and repeatable hook templates.
 
 Most underused hero-product and angle combinations:
 
 - Cleanser foam as a gentle evening reset or no-drama cleansing step
-- Brow serum as a fix for sparse brows, overplucked brows, or inconsistent fullness
-- Vanilla mist as a practical carry product, not just an aesthetic mood object
-- BB cream only if reframed around direct benefit, lighter feel, or low-makeup-day utility instead of another question hook
+- Brow serum as a specific sparse-brow or recovery angle
+- Vanilla mist as an everyday carry and refresh utility product
+- BB cream only if it shifts to direct benefit, lighter feel, or low-makeup-day practicality instead of another question hook
 
 ## Recommended Mix
 
 Next 3-5 content directions:
 
 1. **Cleanser foam, evening-reset routine pin**  
-   This is the strongest next move because it is ready, fills the biggest missing lane, and creates a more useful daily-use signal than another explainer.
+   Strongest next move because it is ready, fills the biggest lane gap, and creates a more useful use-moment signal than another explainer or comparison.
 
-2. **Brow serum, sparse-brow pain-point pin**  
-   Keep the hero product, but narrow the angle away from `komu se vyplatí` and toward a more concrete problem users actually recognize.
+2. **Brow serum, sparse-brow or overplucked-brow problem-solution pin**  
+   Keep the product, but narrow the angle away from `komu se vyplatí` toward a concrete pain point people instantly recognize.
 
 3. **Vanilla mist, handbag or desk-reset utility pin**  
-   Push real-world usefulness and repeat-carry behavior instead of another soft editorial lifestyle treatment.
+   Push practical repeat-use behavior instead of another soft editorial mood treatment.
 
 4. **Pause additional education-card pushes**  
-   Do not add more until blocked targets clear and routine content gets more actual throughput.
+   Do not expand that format until blocked targets clear and routine content gets more actual throughput.
 
 5. **Hold BB cream unless the hook changes materially**  
-   If it stays in rotation, switch it to direct-benefit framing like lighter coverage, easier everyday wear, or calmer low-makeup utility.
+   If it stays in rotation, move it to direct-benefit language like lighter coverage, easier everyday wear, or calmer low-makeup utility.
 
 Recommended next-cycle mix:
 
