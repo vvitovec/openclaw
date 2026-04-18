@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50315` is already labeled `invalid`, and the issue body describes a Claude web GitHub connector spinner that blocks web chat functionality rather than a Claude Code repo-owned path. `Forsakringskassan/designsystem#3` is still just Renovate dependency-dashboard automation noise. Snapshot `2026-04-18T08:40:12Z` is exhausted and still offers nothing worth implementing. Fresh-window recheck at `2026-04-18T09:00:29Z` found no materially new public evidence. Fresh-window recheck at `2026-04-18T09:20:39Z` also found no materially new public evidence.
+The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50322` starts with a sharp symptom, but the issue’s own follow-up shifts the likely root cause toward PNG canonicalization or Anthropic API-side image decoding rather than one clear Claude Code repo-owned fix surface. It also already picked up duplicate-bot pressure toward older image-processing issues. `anthropics/claude-code#50336` is a generic Claude App crash report, not a narrow repo-owned CLI/runtime defect, and `CherryHQ/cherry-studio#14368` describes repeated Windows startup activation of Python MCP servers, which is broad scheduler/integration behavior rather than a defendable micro patch. Snapshot `2026-04-18T09:40:11Z` is exhausted and still offers nothing worth implementing.
 
 ## Last reviewed candidate
 

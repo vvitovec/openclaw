@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T09:40:11Z`
+  - Finder: refresh was required because snapshot `2026-04-18T08:40:12Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#50322`, with `anthropics/claude-code#50336` and `CherryHQ/cherry-studio#14368` trailing behind as weaker shortlist items.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#50322` starts with a crisp Linux/X11 image-paste symptom, but the reporter’s own follow-up says the stronger discriminator may be PNG canonicalization or Anthropic API-side image decoding rather than clipboard transport in Claude Code itself
+    - the same issue already has duplicate-bot pressure toward older image-processing reports, so freshness and uniqueness are both weaker than the title suggests
+    - `anthropics/claude-code#50336` is a generic Claude App crash report, which is wrong-surface for a repo-local Claude Code micro fix unless public code immediately narrows the defect back into this repo
+    - `CherryHQ/cherry-studio#14368` describes repeated Windows startup activation of Python MCP servers, which implies scheduler/process-lifecycle behavior across startup hooks and integration management rather than one tiny file
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit widened into PNG/API-decoding ownership ambiguity plus duplicate pressure, and the remaining shortlist items were broader app/scheduler behavior rather than exceptional micro-bounty surface.
+
 - Snapshot `2026-04-18T08:40:12Z`
   - Finder: refresh was required because snapshot `2026-04-18T07:40:12Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#50315`, with `Forsakringskassan/designsystem#3` trailing behind as obvious dashboard noise.
   - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
