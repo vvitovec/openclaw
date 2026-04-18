@@ -2,7 +2,7 @@
 
 ## Winners
 
-TikTok winners are still diverse enough. The strongest mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, and the published winners already prove both `product_hero_lane` and `comparison_lane` can land. That gives TikTok a solid mix of explainer, comparison, and story-led formats instead of a single dominant template.
+TikTok winners are still diverse enough. The strongest mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, and the published winners already prove both `product_hero_lane` and `comparison_lane` can land. That gives TikTok a solid spread of explainer, comparison, and story-led formats instead of one default shape.
 
 Pinterest is weaker. The scored winner surface looks broad because it includes `soft_lifestyle`, `education_card`, `product_hero`, and `comparison_or_routine`, and published history shows both `product_hero` and `comparison_or_routine` can work. But the actually ready pool is only `serum-na-oboci-komu-se-vyplati`, `hloubkove-cisteni-bez-agrese`, and `vanilkova-mlha-kabelka`, with two of those leaning soft editorial. So the next practical Pinterest winners are not diverse enough.
 
@@ -10,7 +10,7 @@ Pinterest is weaker. The scored winner surface looks broad because it includes `
 
 Candidate selection is still too narrow at the ready Pinterest layer.
 
-The lane map is balanced in theory, but usable depth is not. `education_card` is inflated by blocked unpublished targets, so it contributes paper diversity more than near-term publishing diversity. `product_hero` is also weaker than its score suggests because `bb-krem-lehke-sjednoceni` still has `render_ready: false` and review history calling out low resolution and non-vertical framing. That keeps one of the most commercial Pinterest paths from being truly publish-safe.
+The lane map is balanced in theory, but usable depth is not. `education_card` is inflated by blocked unpublished targets, so it contributes paper diversity more than near-term publishing diversity. `product_hero` is also weaker than its score suggests because `bb-krem-lehke-sjednoceni` still has `render_ready: false` and review history calling out low resolution and non-vertical framing. That keeps one of the strongest commercial Pinterest paths from being truly publish-safe.
 
 There is also a tactical distortion around `hloubkove-cisteni-bez-agrese`. It appears in the ready list, but the workflow explicitly says not to retry it unchanged while `deodorant-bezna-chyba` is still in the duplicate window. So the real safe-next Pinterest pool is narrower than the snapshot headline suggests.
 
