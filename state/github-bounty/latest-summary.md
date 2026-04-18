@@ -21,6 +21,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck, still no change
 - `anthropics/claude-code#50404` was the strongest believable head because the issue body proposed a tiny fallback merge from `history.jsonl` into `dailyActivity`
 - public repo inspection in a disposable clone could not locate any checked-in implementation for `stats-cache.json`, `dailyActivity`, `lastComputedDate`, or the rebuild path described by the report
 - the only direct repo hit for `history.jsonl` was a changelog note, so ownership remained too ambiguous for a micro-bounty patch

@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `19:00:49Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T19:00:49Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation, wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T19:00:49Z`
   - Finder: refresh was required because snapshot `2026-04-18T18:20:14Z` had aged past the 45-minute gate. The run degraded again on GitHub secondary rate limiting, so only the strongest believable head was trusted for direct review. The scorer's top head was `anthropics/claude-code#50404`.
   - Reviewer: reject before implementation. The issue thesis is crisp, but public repo ownership still fails.
