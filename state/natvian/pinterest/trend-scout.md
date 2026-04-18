@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-Pinterest is no longer fully blocked, but the queue is still shaped more by repetitive selection logic than by true concept scarcity.
+Pinterest is no longer fully blocked, but the queue is still shaped more by repetitive selection logic than by true idea shortage.
 
 - 8 total queue items
 - 2 ready to queue
@@ -17,7 +17,7 @@ Ready items now are:
 - `serum-na-oboci-komu-se-vyplati`
 - `vanilkova-mlha-kabelka`
 
-The queue already covers BB cream, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The stronger problem is that Pinterest selection still overuses the same hook families and format clusters instead of expanding into clearer daily-use decision moments.
+The queue already covers BB cream, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The main problem is not missing product coverage. The main problem is that Pinterest selection still leans too hard on the same hook families and format clusters instead of clearer daily-use moments.
 
 ## Saturation
 
@@ -25,9 +25,9 @@ The most overused or stale areas right now are:
 
 - `education_card` is still overrepresented, with 3 Pinterest-format slots. That is too much share for a format family still disproportionately tied to unpublished-target blocking.
 - The repeated `Kdy dává X smysl?` hook family remains stale. It still shows up across BB cream and deodorant variants and now reads like template carryover more than fresh angle discovery.
-- Comparison-led logic already has enough weight. There are 2 comparison-lane items in the queue, and deodorant has already been published, so more comparison-first work is lower leverage than routine or utility content.
+- Comparison-led logic already has enough share. There are 2 comparison-lane items in the queue, and deodorant has already been published, so more comparison-first selection is lower leverage than routine or utility content.
 - `soft_lifestyle` is close to saturation as a visual mode. Brow serum and vanilla mist already occupy that territory, so further soft editorial selection would narrow the mix more than improve it.
-- Product-hero selection is still drifting toward stale question-hook framing even when stronger direct-benefit copy exists. BB cream remains the clearest example, especially because its asset base still carries vertical-fit and label-readability weakness.
+- Product-hero selection is still drifting toward stale question-hook framing even when better direct-benefit copy exists. BB cream remains the clearest example, especially because its asset base still carries vertical-fit and label-readability weakness.
 - The queue is still more diversified by SKU than by believable real-life use moment. Too many concepts resolve into education, comparison, or broad “when does this make sense” framing.
 
 Current blockers that still matter:
