@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 second fresh-window defer
+  - Finder: no rerun was justified. Snapshot `2026-04-18T03:00:11Z` was still within the 45-minute gate, and both shortlisted items from it had already been resolved decisively: `Cannoneers-of-Create/CreateBigCannons#864` was explicitly rejected, and `1024pix/pix#5637` was already known to be dependency-dashboard noise.
+  - Reviewer/final-validator stance: do not manufacture work from an exhausted fresh snapshot. There is no remaining candidate strong enough to implement, and there is no new public evidence that reopens any rejected path.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T03:00:11Z`
   - Finder: no rerun was needed because this was the freshly generated snapshot. The nominal top hit was `Cannoneers-of-Create/CreateBigCannons#864`, with `1024pix/pix#5637` trailing behind as obvious dashboard noise.
   - Reviewer: reject before implementation. `CreateBigCannons#864` is not defensible micro-bounty surface under the current bar. The issue is a real crash report, but the public thread immediately widens it into config-dependent behavior (`Disable All Cannon Failure: true`), controller-block-entity null state after world recovery, and phantom casting-structure aftermath. That is too environment-heavy and ambiguous for a tiny publishable patch.

@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot came back with two reviewer-ready items on paper, but neither survives contact with the bar. The scorer's top hit, `Cannoneers-of-Create/CreateBigCannons#864`, is a real crash report, yet the public evidence quickly widens into config-dependent casting/controller state and world-specific recovery behavior rather than one obvious micro patch. The second hit, `1024pix/pix#5637`, is only a dependency dashboard. This fresh snapshot is already exhausted.
+The newest refreshed snapshot came back with two reviewer-ready items on paper, but neither survives contact with the bar. The scorer's top hit, `Cannoneers-of-Create/CreateBigCannons#864`, is a real crash report, yet the public evidence quickly widens into config-dependent casting/controller state and world-specific recovery behavior rather than one obvious micro patch. The second hit, `1024pix/pix#5637`, is only a dependency dashboard. The snapshot is still inside the 45-minute freshness window and is already exhausted, so there is nothing worth implementing right now.
 
 ## Last reviewed candidate
 

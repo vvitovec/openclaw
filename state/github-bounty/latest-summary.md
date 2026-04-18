@@ -42,10 +42,19 @@
   - the public thread never narrows the real fix to one tiny repo-owned change with proportional verification
   - the second shortlist item is only a dependency dashboard, so the snapshot is low-quality overall
 
+## Fresh-Window Decision
+
+- Snapshot age check: still within the 45-minute gate at decision time
+- Finder result: no candidate worth implementation
+- Why:
+  - the top shortlisted crash report was already explicitly rejected
+  - the only remaining shortlist item is dependency-dashboard noise
+  - no materially new public evidence appeared to reopen any rejected path
+
 ## Turn Result
 
 - No implementation
 - No branch
 - No PR
 - No Discord notification
-- Snapshot is exhausted
+- Snapshot remains exhausted
