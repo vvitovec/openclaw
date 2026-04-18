@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50322` starts with a sharp symptom, but the issue’s own follow-up shifts the likely root cause toward PNG canonicalization or Anthropic API-side image decoding rather than one clear Claude Code repo-owned fix surface. It also already picked up duplicate-bot pressure toward older image-processing issues. `anthropics/claude-code#50336` is a generic Claude App crash report, not a narrow repo-owned CLI/runtime defect, and `CherryHQ/cherry-studio#14368` describes repeated Windows startup activation of Python MCP servers, which is broad scheduler/integration behavior rather than a defendable micro patch. Snapshot `2026-04-18T09:40:11Z` is exhausted and still offers nothing worth implementing. Fresh-window recheck at `2026-04-18T10:00:27Z` found no materially new public evidence. Fresh-window recheck at `2026-04-18T10:20:27Z` also found no materially new public evidence.
+The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#34134` looks user-visible, but the public thread itself widens the defect into a stale, duplicate-tainted cross-platform RTL rendering problem in the shared Ink/Yoga display layer rather than one narrow repo-owned micro fix. Open PR search also shows nearby RTL work, which further lowers leverage. `bevyengine/bevy#22733` is graphics-driver / validation-surface work, not a micro patch target. Snapshot `2026-04-18T10:40:10Z` is exhausted and still offers nothing worth implementing.
 
 ## Last reviewed candidate
 

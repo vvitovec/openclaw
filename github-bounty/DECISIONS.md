@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T10:40:10Z`
+  - Finder: refresh was required because snapshot `2026-04-18T09:40:11Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#34134`, with `bevyengine/bevy#22733` trailing behind as the only other shortlist item.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#34134` is explicitly labeled `stale`, and the issue already has duplicate-bot pressure toward older RTL reports
+    - the issue thread itself widens the problem from a macOS Apple Terminal claim into a cross-platform regression across macOS, Windows, Linux, VS Code, and shared Ink/Yoga RTL rendering behavior
+    - open PR search already shows nearby RTL work, which further reduces leverage before any code inspection
+    - `bevyengine/bevy#22733` is Vulkan validation / presentation-path behavior, which is much too broad and graphics-stack-sensitive for the current micro-bounty bar
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit is stale, duplicate-tainted, and broad shared-surface rendering work, while the only remaining shortlist item is graphics-stack validation behavior rather than an exceptional micro fix.
+
 - Snapshot `2026-04-18T09:40:11Z`
   - Finder: refresh was required because snapshot `2026-04-18T08:40:12Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `anthropics/claude-code#50322`, with `anthropics/claude-code#50336` and `CherryHQ/cherry-studio#14368` trailing behind as weaker shortlist items.
   - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
