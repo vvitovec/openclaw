@@ -17,6 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `anthropics/claude-code#50405` remains a broad desktop UI symptom with no public micro-fix anchor
 - `anthropics/claude-code#50390` remained wrong-surface web/backend behavior
 - `foryourhealth111-pixel/Vibe-Skills#182` remained weaker than the failed head and was not strong enough to justify implementation
