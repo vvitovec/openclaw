@@ -37,4 +37,4 @@
 - `marcusquinn/aidevops#19719` was the only head worth a direct glance, but owner follow-up on the issue itself says the initially proposed `For/Ref` exclusion is insufficient because title-fallback can also hit unrelated issues outside the PR body's `For` set when task IDs collide
 - the same thread already has active collaborator dispatch claims and worker escalation, so soft-claim / merge-path collision pressure is high even before implementation
 - `ptitSeb/box64#3794` remained off-focus native runtime regression work, so there was no reason to mine further tails after the top head already failed on scope and collision risk
-- Fresh-window recheck at `2026-04-18T21:20:28Z`, still no change
+- Fresh-window recheck at `2026-04-18T21:40:26Z`, still no change
