@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T03:00:11Z`
+  - Finder: no rerun was needed because this was the freshly generated snapshot. The nominal top hit was `Cannoneers-of-Create/CreateBigCannons#864`, with `1024pix/pix#5637` trailing behind as obvious dashboard noise.
+  - Reviewer: reject before implementation. `CreateBigCannons#864` is not defensible micro-bounty surface under the current bar. The issue is a real crash report, but the public thread immediately widens it into config-dependent behavior (`Disable All Cannon Failure: true`), controller-block-entity null state after world recovery, and phantom casting-structure aftermath. That is too environment-heavy and ambiguous for a tiny publishable patch.
+  - Public evidence:
+    - issue body reports a server crash during cannon casting and later crash-on-join, with world-specific recovery via removing a pipe at exact coordinates
+    - crash text names `CannonCastBlockEntity.getControllerBE()` returning null, but the issue does not isolate whether the real fix is controller reconstruction, pipe interaction, casting teardown, or config-specific logic
+    - issue comments say the bug appears tied to config `Disable All Cannon Failure: true`, which widens the ownership and verification surface further
+    - no open PR collision was found, but collision was not the limiting factor
+    - the second shortlist item `1024pix/pix#5637` is only a dependency dashboard, confirming the scan itself is not producing strong bounty shape right now
+  - Exact rejection reason: real crash, wrong patch shape. Config-sensitive world-state bug with ambiguous root cause and heavyweight verification needs, not a publishable micro patch.
+
 - 2026-04-18 fresh-window defer
   - Finder: no rerun was justified. Snapshot `2026-04-18T02:02:40Z` was still within the 45-minute gate, and both shortlisted items from it had already been resolved decisively: `gastownhall/gastown#3673` shipped as PR `#3674`, and `dotnet/runtime#111752` was explicitly rejected.
   - Reviewer/final-validator stance: do not manufacture work from an exhausted fresh snapshot. There is no remaining candidate strong enough to implement, and there is no new public evidence that reopens any previously rejected path.
