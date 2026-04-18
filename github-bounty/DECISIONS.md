@@ -51,6 +51,16 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T17:30:03Z`
+  - Finder: no refresh was required because the new snapshot was still within the 45-minute gate. The strongest new head was `backstage/backstage#33886`; the trailing shortlist items were weaker and/or off-shape for the current bar.
+  - Reviewer: reject before implementation. The issue is current and plausibly small, but it still fails the collision and solution-ambiguity gates.
+  - Public evidence:
+    - `backstage/backstage#33886` points at one visible repo-owned surface in `plugins/user-settings/src/components/SettingsPage/SettingsPage.tsx`, where `SettingsPage` currently filters the outlet tree for direct `SettingsLayout` / route elements and otherwise falls back to `DefaultSettingsPage`
+    - the issue body itself suggests multiple materially different fix shapes, specifically accepting a wrapper component or allowing a render function, so the correct patch is not uniquely determined from public evidence yet
+    - the issue picked up a fresh soft claim at `2026-04-18T17:29:42Z`, where a contributor explicitly said they would work on the translation path
+    - no open PR collision was visible yet, but the live contributor claim is already enough to make this low-leverage surface
+  - Exact rejection reason: fresh snapshot, wrong leverage shape. The candidate is small enough to be tempting, but it is not exceptional because the solution is still ambiguous and the issue immediately picked up contributor collision risk.
+
 - 2026-04-18 fresh-window defer after degraded `17:02:27Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T17:02:27Z` was still within the 45-minute gate, and its only plausible repo-owned head had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted degraded fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
