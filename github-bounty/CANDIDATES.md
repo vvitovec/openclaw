@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced one real winner, `gastownhall/gastown#3673`, and it already converted into PR `#3674`. The top remaining tail, `dotnet/runtime#111752`, is not worth touching just because the scan returned a second reviewer-ready item. The current snapshot is therefore exhausted.
+The newest refreshed snapshot produced one real winner, `gastownhall/gastown#3673`, and it already converted into PR `#3674`. I pressure-tested the only remaining tail, `dotnet/runtime#111752`, and it died exactly where it looked weakest: long-running build-break triage, ambiguous root cause, and huge R2R/JIT surface area. The current snapshot is therefore exhausted.
 
 ## Last reviewed candidate
 
@@ -66,7 +66,7 @@ Likely supporting evidence lines:
 
 ## Current search gap
 
-- The newest `gh-auth` refresh again produced a nominal top candidate, but it died immediately under direct review.
+- The newest `gh-auth` refresh again produced a nominal second-place candidate, but it died under direct review once the public thread and labels were inspected.
 - `Forsakringskassan/designsystem#3` is only a Renovate dependency dashboard issue maintained by `app/renovate`, so it is workflow noise rather than a micro-bounty patch target.
 - `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
 - `github/copilot-cli#2790` remains dead because the actual fault line is still diagnosis-heavy.
@@ -82,6 +82,7 @@ Likely supporting evidence lines:
 - `anthropics/claude-code#49870` has a clear symptom, but the issue itself and first comment already widen the work across `update_scheduled_task` schema, persisted task state, `list_scheduled_tasks` round-trip, and scheduler model inheritance. That is not a one-file micro bounty.
 - `anthropics/claude-code#49885` reports a skill failure that disappears under `/debug`, but the public evidence points toward execution-mode or env-propagation differences with a LiteLLM + Bedrock proxy setup, and duplicate automation already points at earlier nearby behavior. That is too integration-heavy and ambiguous for this bar.
 - `moltis-org/moltis#760` remains dead because current `main` already contains merged PR `#746` for the same warning path.
+- `dotnet/runtime#111752` is now explicitly dead too. Despite freshness in the shortlist, it is a `Known Build Error` / `JitUntriaged` CI issue with repeated repro reports over months, maintainer comments still debating whether the failure is an OOM/SIGKILL path, and no one-file repo-local fix anchor. That is not micro-bounty shape.
 - No active candidate currently beats the rejected `t3-oss/create-t3-turbo#1232` bar.
 - Snapshot `2026-04-17T08:00:45Z` is exhausted: top hit was automation noise, second hit was non-micro protocol work, third hit was already claimed.
 - Snapshot `2026-04-17T09:00:14Z` failed its first real reviewer pass because the top non-dashboard candidate was upstream-looking triage work, not a micro repo fix.

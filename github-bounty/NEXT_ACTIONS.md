@@ -16,7 +16,7 @@
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
 4. Do not touch `gastownhall/gastown#3673` again from the bounty loop unless PR `#3674` gets explicit review feedback that changes the patch.
-5. Snapshot `2026-04-18T02:02:40Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it just because `dotnet/runtime#111752` still exists on paper. The winning surface already converted, and the remaining tail is weaker bounty shape.
+5. Snapshot `2026-04-18T02:02:40Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. The winning surface already converted, and the only remaining shortlisted tail `dotnet/runtime#111752` has now been explicitly rejected.
 5. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -134,7 +134,11 @@
    - reject issues whose body is already a build spec for new middleware, handlers, wrappers, or route-wide consistency work
    - reject issues labeled as intermediate project work when the acceptance criteria require multiple coordinated behavior changes
    - reject when the issue text reads like "what to build" across several files instead of describing one clear broken behavior
-25. Add an explicit-upstream gate after refresh:
+25. Add a long-lived CI-known-issue gate after refresh:
+   - reject issues labeled `Known Build Error`, `blocking-clean-ci`, `JitUntriaged`, or equivalent infra-triage labels unless public code already narrows the bug to one small owned fix surface
+   - reject build-log issues whose comments span months and still debate root cause such as OOM, SIGKILL, flaky infra, or broad subsystem instability
+   - reject recurring ReadyToRun/JIT/CI failure threads when the best public explanation is still subsystem triage rather than a tiny patch thesis
+26. Add an explicit-upstream gate after refresh:
    - reject when the issue title or body directly says the regression lives in another repo or upstream runtime/component
    - reject when the issue text explicitly says no local repo code change is needed
    - reject when same-surface PR traffic already exists in the local repo while the issue still points upstream for the real fix

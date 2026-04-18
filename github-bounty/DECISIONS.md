@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T02:02:40Z` remaining tail review
+  - Finder: the snapshot was still fresh, so no rerun was justified. After `gastownhall/gastown#3673` converted into PR `#3674`, the only remaining shortlist tail worth a direct adversarial look was `dotnet/runtime#111752`.
+  - Reviewer: reject before implementation. This is not defensible micro-bounty surface. The issue is a long-running CI/build known-issue thread in a large JIT/ReadyToRun area, with repeated failures over months and maintainer comments still debating whether the actual failure is memory pressure / SIGKILL versus some deeper R2R break. Public evidence never narrows it to one local fix file.
+  - Public evidence:
+    - labels include `Known Build Error`, `JitUntriaged`, `area-ReadyToRun`, and `blocking-clean-ci`
+    - the issue body is a build-log / known-issue report tied to PR `#111421`, not a user bug report with a crisp repo-local failing behavior
+    - comments span months and include maintainer statements like `closing old issues not reproing anymore` and `This is exit code SIGKILL -- R2R probably ran out of memory`
+    - the public thread shows repeated intermittent failures rather than one newly isolated regression with a narrow fix thesis
+    - open PR search only surfaced broad nearby ReadyToRun/JIT traffic, not a clean claim-free micro fix path
+  - Exact rejection reason: long-lived CI triage issue with ambiguous root cause and large subsystem surface, not a publishable micro patch candidate.
+
 - Snapshot `2026-04-18T01:40:48Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
   - Reviewer: reject before implementation. `google-gemini/gemini-cli#17648` is not defensible fresh bounty surface. The issue is labeled `workstream-rollup` and `🔒 maintainer only`, which already mark it as internal/maintainer-owned work. Public PR search then showed an open same-surface fix PR and related agent-path work.
