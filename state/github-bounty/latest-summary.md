@@ -17,7 +17,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
-- Fresh-window recheck: still no change
+- Fresh-window recheck at `2026-04-18T12:20:25Z`: still no change
 - `brave/brave-browser#54712` is Linux/X11 VP9 rendering diagnosis that points at Chromium/GPU/video pipeline ownership, not a clear Brave micro patch
 - `lumeland/lume#834` remained weaker than the failed head and was not strong enough to justify implementation
 
