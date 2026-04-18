@@ -18,6 +18,7 @@
 
 - No candidate survived reviewer
 - Fresh-window recheck: still no change
+- Second fresh-window recheck: still no change
 - `anthropics/claude-code#50310` widens into schema, routing, and lead-approval UX surface, not a micro patch
 - `anthropics/claude-code#50305` is billing/account-entitlement behavior rather than public repo-owned code
 - `ptitSeb/box64#2398` is off-focus emulator/runtime setup with the original cert issue already worked around in-thread
