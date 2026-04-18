@@ -4,18 +4,18 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced only one reviewer-ready item, `aibtcdev/agent-news#518`, and it died instantly under reviewer. Despite focus-keyword overlap, it is not a software defect at all. It is an open call for four DRI seats, effectively project staffing / operating-model control-plane text rather than a repo-owned bug with a patch surface. The scorer badly over-weighted topic words like agent, platform, and revenue. With the only shortlist item invalidated on category alone, the snapshot is exhausted.
+The newest refreshed snapshot produced two focus-aligned-looking Anthropic hits, but the top one `anthropics/claude-code#50231` died immediately under reviewer. Despite the repo match, it is a billing/account-credit complaint tied to subscription state and credit balances, not a public repo-owned bug with a code patch surface. The issue body has no logs, no file anchor, and no repo-local behavior path to defend. That makes the weaker tail from the same snapshot a bad bet too.
 
 ## Last reviewed candidate
 
-- Repo / issue: aibtcdev/agent-news #518
-- URL: https://github.com/aibtcdev/agent-news/issues/518
-- Finder verdict: only reviewer-ready item from snapshot `2026-04-18T01:00:44Z`, so it had to be attacked directly before trusting the refresh at all.
+- Repo / issue: anthropics/claude-code #50231
+- URL: https://github.com/anthropics/claude-code/issues/50231
+- Finder verdict: top-ranked candidate from snapshot `2026-04-18T01:20:45Z`, so it was the only item worth direct attack before trusting any weaker tails.
 - Reviewer kill shot:
-  - the issue title itself is `Open Call: 4 DRI Seats — Treasury, Platform, Correspondent Success, Revenue`, which is hiring / role-allocation language, not a bug report
-  - the thread reads like operating-model and editorial-policy discussion, not a defect narrowed to code
-  - there is no stated broken behavior, no fix file, and no repo-owned micro patch thesis to defend
-  - open PR search only found unrelated docs traffic, which reinforces that this is control-plane/project-governance noise rather than bounty surface
+  - the issue is an account-credit / subscription complaint (`$100 Extra Credit disappeared after Max subscription expiration`), which points at billing/backend ownership rather than repo runtime code
+  - labels include `area:cost`, reinforcing that this is account/billing surface, not a localized CLI defect
+  - the issue body has no error logs, no code-path hint, and no public evidence that narrows the problem to one file in the repo
+  - no open PR collision was needed to kill it because repo ownership is already too fuzzy and the likely fix owner is hidden service/accounting infrastructure
 - Outcome for this turn: reject before implementation, mark snapshot exhausted
 
 ## Precise patch sketch

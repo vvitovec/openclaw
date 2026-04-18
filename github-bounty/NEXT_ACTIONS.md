@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-18T01:00:44Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its only reviewer-ready item, `aibtcdev/agent-news#518`, failed on category alone because it is a DRI-seat open call and project operating-model discussion, not repo-owned bug-fix surface.
+4. Snapshot `2026-04-18T01:20:45Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `anthropics/claude-code#50231`, failed because it is a billing/account-credit complaint with likely hidden backend ownership, not a public repo-local micro fix.
 5. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -142,9 +142,13 @@
    - reject issues that are calls for hires, DRIs, owners, contributors, bounties, or role allocation even if they contain focus keywords like agent, platform, or revenue
    - reject project-governance, editorial-policy, or operating-model discussions that do not describe a broken code path
    - treat focus-aligned vocabulary without a concrete defect as scorer noise, not bounty surface
-28. Add a shortlist-shape gate after refresh:
+28. Add a billing / account-state gate after refresh:
+   - reject issues about credits, subscriptions, billing balances, plan expiration, or entitlement state unless public repo code clearly owns the failing behavior
+   - reject when the strongest ownership signal is labels like cost, billing, subscription, credits, or account rather than a repo module
+   - reject when the likely fix owner is hidden service/accounting infrastructure and the issue body offers no repo-local patch anchor
+29. Add a shortlist-shape gate after refresh:
    - if the top believable candidate is docs-only drift, explicit feature work, obviously non-micro compiler/runtime work, already claimed by an open PR/member fix comment, or blocked by large-surface verification requirements like API-key-gated repro in a huge repo, mark the snapshot exhausted and stop
    - do not keep squeezing weaker tails once the best item already fails the bar on category, collision, or verification economics alone
    - prefer waiting for a genuinely new candidate over generating duplicate rejection churn
-29. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-30. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+30. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+31. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.

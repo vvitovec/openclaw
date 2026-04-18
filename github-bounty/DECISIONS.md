@@ -36,6 +36,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T01:20:45Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `anthropics/claude-code#50231` is not defensible repo-owned micro-bounty surface. It is a billing/account-credit complaint about subscription expiration and remaining balance, which points toward hidden account/billing infrastructure rather than public repo code.
+  - Public evidence:
+    - issue title is `[BUG] The Extra Credit $100 Disappeared After The Max Subscription Expiration`
+    - labels include `area:cost`, `bug`, and `platform:macos`, with `area:cost` being the strongest ownership signal
+    - issue body only describes account balance behavior after subscription expiry and renewal, with no logs or code-path clues
+    - issue body lists platform as `Anthropic API`, which further suggests service/account state rather than local CLI logic
+    - open PR search found no collision, but no repo-local patch anchor exists either
+  - Exact rejection reason: billing/account-state report with likely hidden backend ownership, not a defendable public repo micro patch.
+
 - Snapshot `2026-04-18T01:00:44Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
   - Reviewer: reject before implementation. `aibtcdev/agent-news#518` is not bug-fix surface at all. It is an open call for project DRI seats, with discussion centered on platform/editorial/revenue operating structure rather than a broken repo behavior.
