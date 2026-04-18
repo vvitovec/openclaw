@@ -43,6 +43,17 @@
   - Final-validator-equivalent conclusion: REJECT. Too much uncertainty relative to the value.
   - Exact rejection reason: candidate is micro enough, but not clearly high-value enough and not clearly merge-safe enough to justify implementation under the current bar.
 
+- Snapshot `2026-04-18T00:00:44Z`
+  - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
+  - Reviewer: reject before implementation. `clubcode-uf/VoyageIQ#16` is not a bug-fix bounty candidate at all. The issue is an explicit build plan for new global error-handling infrastructure, validation middleware behavior, and route rewrites.
+  - Public evidence:
+    - issue title is `Add a global error handler and request validation middleware (#14)`, which is feature/build wording rather than defect wording
+    - issue body explicitly asks for a new custom `AppError`, multiple exception handlers, a validation-error override, and updates to existing routes
+    - labels include `Intermediate`, reinforcing that this is scoped project work rather than a micro corrective patch
+    - current public repo layout looks TypeScript-based, while the issue body references FastAPI/Python paths like `backend/app/utils/errors.py` and `main.py`, which further weakens repo/issue alignment
+    - open PR search found no hard collision, but category plus scope alone are enough to reject
+  - Exact rejection reason: explicit feature/build work with multi-file churn and shaky repo-surface alignment, not a defensible micro patch.
+
 - Snapshot `2026-04-17T23:44:07Z`
   - Finder: refresh was required because the previous reviewed snapshot had aged past the 45-minute gate, though the new run again hit a GitHub secondary rate limit on one search lane.
   - Reviewer: reject before implementation. `coder/mux#3182` looks focus-adjacent on title alone, but the public issue is an integration report across LiteLLM, Bedrock, tool-call sequencing, and fallback behavior. Current public repo search exposes multiple plausible message-transform and fallback surfaces rather than one obvious tiny fix file.

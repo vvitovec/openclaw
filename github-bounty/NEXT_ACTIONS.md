@@ -12,7 +12,7 @@
    - immediate user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
 3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Snapshot `2026-04-17T23:44:07Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its top believable hit, `coder/mux#3182`, failed because it is a LiteLLM + Bedrock integration report that widens across proxy behavior, tool-call sequencing, and fallback handling without one clearly anchored micro patch.
+4. Snapshot `2026-04-18T00:00:44Z` is now the freshest reviewed snapshot and is already exhausted. Do not rerun or mine weaker tails from it just to keep the loop busy. Its only reviewer-ready item, `clubcode-uf/VoyageIQ#16`, failed immediately because it is explicit multi-part error-handling and validation feature work, not a micro bug fix.
 5. `t3-oss/create-t3-turbo#1232` has now failed the stricter publish gate. Do not implement it unless new public evidence materially changes one of these:
    - maintainer intent becomes explicit that wiring in `jsx-a11y` is preferred over removing the dependency
    - the value thesis improves beyond mostly DX / lint guardrail value
@@ -126,9 +126,13 @@
    - reject when the top candidate already has a duplicate-bot pointer to an older issue unless public evidence clearly separates the new report
    - reject when labels like `workstream-rollup` or equivalent epic-tracking tags are present and the issue still lacks a tight standalone patch anchor
    - treat large active repos with recurring rollup-labeled shortlist hits as scorer noise unless direct code evidence narrows the fix fast
-24. Add a shortlist-shape gate after refresh:
+24. Add a feature-spec gate after refresh:
+   - reject issues whose body is already a build spec for new middleware, handlers, wrappers, or route-wide consistency work
+   - reject issues labeled as intermediate project work when the acceptance criteria require multiple coordinated behavior changes
+   - reject when the issue text reads like "what to build" across several files instead of describing one clear broken behavior
+25. Add a shortlist-shape gate after refresh:
    - if the top believable candidate is docs-only drift, explicit feature work, obviously non-micro compiler/runtime work, already claimed by an open PR/member fix comment, or blocked by large-surface verification requirements like API-key-gated repro in a huge repo, mark the snapshot exhausted and stop
    - do not keep squeezing weaker tails once the best item already fails the bar on category, collision, or verification economics alone
    - prefer waiting for a genuinely new candidate over generating duplicate rejection churn
-25. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
-26. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
+26. If the final validator rejects, record the exact rejection locally and move on without publishing anything.
+27. If Viktoor redirects focus to a topic, org, or repo family, update `FOCUS.json` first, then let the search adapt.
