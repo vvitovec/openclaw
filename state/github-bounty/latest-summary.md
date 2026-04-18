@@ -21,6 +21,7 @@
 ## Review outcome
 
 - No candidate survived reviewer
+- Fresh-window recheck: still no change
 - `backstage/backstage#33886` was the strongest new head and public code quickly narrows to `plugins/user-settings/src/components/SettingsPage/SettingsPage.tsx`
 - but the issue itself presents multiple valid fix shapes, including wrapper support or a render-function path, so the correct micro patch is not singular yet
 - the issue also picked up a fresh contributor soft-claim at `2026-04-18T17:29:42Z`, which makes the surface low leverage even before implementation

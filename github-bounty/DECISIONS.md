@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer after `17:30:03Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-18T17:30:03Z` was still within the 45-minute gate, and its strongest new head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T17:30:03Z`
   - Finder: no refresh was required because the new snapshot was still within the 45-minute gate. The strongest new head was `backstage/backstage#33886`; the trailing shortlist items were weaker and/or off-shape for the current bar.
   - Reviewer: reject before implementation. The issue is current and plausibly small, but it still fails the collision and solution-ambiguity gates.
