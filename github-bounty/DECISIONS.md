@@ -51,6 +51,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T11:40:11Z`
+  - Finder: refresh was required because snapshot `2026-04-18T10:40:10Z` had aged past the 45-minute gate. The new run produced one nominal top hit worth direct review, `brave/brave-browser#54712`, with `lumeland/lume#834` trailing behind as the only other shortlist item.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `brave/brave-browser#54712` reports a Linux Mint X11 VP9 playback failure where audio and timeline previews still work, and the issue body says the video appears again when accelerated video decode is disabled
+    - that symptom shape points at Chromium/GPU/video decode pipeline behavior rather than one obvious Brave-owned one-file fix
+    - the issue is brand new and has no narrowing comments, maintainer guidance, or repo-local file anchor yet
+    - `lumeland/lume#834` may be smaller on paper, but once the fresh snapshot head already fails on ownership and diagnosis clarity there is no justification to mine weaker tails from this snapshot
+  - Exact rejection reason: fresh snapshot, wrong patch shapes. The top hit is browser/media-stack diagnosis with likely upstream or deep rendering ownership, and the remaining shortlist item is not strong enough to beat the current bar.
+
+
 - 2026-04-18 second fresh-window defer after `10:40:10Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T10:40:10Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
