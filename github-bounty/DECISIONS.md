@@ -51,6 +51,19 @@
 
 ## Rejected
 
+- Snapshot `2026-04-18T15:23:38Z`
+  - Finder: refresh was required because snapshot `2026-04-18T14:40:12Z` had aged past the 45-minute gate. The new run was degraded by GitHub secondary rate limiting, so only the strongest visible head was trusted for direct review: `anthropics/claude-code#49282`, with `camunda/connectors#72` and `cnighswonger/claude-code-cache-fix#39` trailing as weaker shortlist items.
+  - Reviewer: reject before implementation. No candidate from this snapshot is defensible micro-bounty surface.
+  - Public evidence:
+    - `anthropics/claude-code#49282` reports a real macOS TCC / privacy-permission regression, but the issue thread itself now argues that the original symlink idea will not hold and that the actual fix wants a stable `.app` bundle with a launcher stub plus packaging layout changes
+    - that is not a one-line or one-file repo-local patch; it is install-packaging work with broader blast radius and weaker proportional verification from this environment
+    - duplicate automation already points at older same-surface issues `#48311` and `#41297`, which further reduces leverage even before implementation
+    - `camunda/connectors#72` is explicit dependency-dashboard automation noise, so it dies immediately on the automation-noise gate
+    - `cnighswonger/claude-code-cache-fix#39` is not a crisp broken bug wedge; it reads as owner-task / product-behavior monitoring work rather than one clear defect with a micro patch
+  - Exact rejection reason: degraded fresh snapshot, wrong patch shapes. The top real head widened into macOS packaging architecture work, and the remaining tails were automation noise or non-bug task work.
+
+- 2026-04-18 fresh-window defer after `14:40:12Z` exhaustion
+
 - 2026-04-18 fresh-window defer after `14:40:12Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T14:40:12Z` was still within the 45-minute gate, and its believable shortlist heads had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

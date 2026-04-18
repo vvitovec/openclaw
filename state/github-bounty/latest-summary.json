@@ -1,0 +1,161 @@
+{
+  "generated_at": "2026-04-18T15:23:38Z",
+  "scout_mode": "gh-auth",
+  "cutoff_date": "2026-03-28",
+  "focus": {
+    "topics": [
+      "ai",
+      "llm",
+      "agent",
+      "agents",
+      "mcp",
+      "model context protocol",
+      "openai",
+      "anthropic"
+    ],
+    "preferred_orgs": [
+      "t3-oss"
+    ],
+    "preferred_repos": [
+      "t3-oss/create-t3-app",
+      "t3-oss/create-t3-turbo"
+    ],
+    "excluded_topics": [],
+    "excluded_orgs": [],
+    "excluded_repos": [],
+    "require_topic_match": false,
+    "notes": "Current focus is AI-related OSS and T3 code. Keep bias on AI, agents, LLM, MCP, and the t3-oss ecosystem unless Viktoor changes direction."
+  },
+  "errors": [
+    "2026-04-18T15:23:28Z search via gh failed for off-by-one"
+  ],
+  "error_count": 1,
+  "candidate_pool": 54,
+  "viable_candidates": 4,
+  "reviewer_ready_count": 4,
+  "rejected_count": 50,
+  "shortlist": [
+    {
+      "repository": "anthropics/claude-code",
+      "title": "[BUG] claude binary re-registers as new app in macOS Privacy & Security on every version update (versioned install path, not code signing)",
+      "html_url": "https://github.com/anthropics/claude-code/issues/49282",
+      "labels": [
+        "area:installation",
+        "bug",
+        "platform:macos"
+      ],
+      "source_queries": [
+        "qol-regression"
+      ],
+      "query_hits": 1,
+      "comments": 5,
+      "created_at": "2026-04-16T17:01:31Z",
+      "updated_at": "2026-04-18T15:22:43Z",
+      "repo_url": "https://github.com/anthropics/claude-code",
+      "private": false,
+      "stars": 115476,
+      "forks": 19267,
+      "language": "Shell",
+      "pushed_at": "2026-04-18T01:34:30Z",
+      "score_breakdown": {
+        "impact": 60,
+        "change_size": 28,
+        "merge_likelihood": 28,
+        "clarity": 22,
+        "novelty": 4,
+        "maintainer_responsiveness": 24,
+        "focus_alignment": 12
+      },
+      "focus_matches": {
+        "preferred_repo": false,
+        "preferred_org": false,
+        "topics": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "total_score": 178,
+      "reviewer_ready": true,
+      "reject_reason": null
+    },
+    {
+      "repository": "camunda/connectors",
+      "title": "Dependency Dashboard",
+      "html_url": "https://github.com/camunda/connectors/issues/72",
+      "labels": [],
+      "source_queries": [
+        "micro-default"
+      ],
+      "query_hits": 1,
+      "comments": 0,
+      "created_at": "2022-12-12T13:03:10Z",
+      "updated_at": "2026-04-18T15:23:12Z",
+      "repo_url": "https://github.com/camunda/connectors",
+      "private": false,
+      "stars": 62,
+      "forks": 53,
+      "language": "Java",
+      "pushed_at": "2026-04-18T03:25:53Z",
+      "score_breakdown": {
+        "impact": 52,
+        "change_size": 32,
+        "merge_likelihood": 28,
+        "clarity": 18,
+        "novelty": 4,
+        "maintainer_responsiveness": 16,
+        "focus_alignment": 18
+      },
+      "focus_matches": {
+        "preferred_repo": false,
+        "preferred_org": false,
+        "topics": [
+          "agent",
+          "ai",
+          "mcp"
+        ]
+      },
+      "total_score": 168,
+      "reviewer_ready": true,
+      "reject_reason": null
+    },
+    {
+      "repository": "cnighswonger/claude-code-cache-fix",
+      "title": "Upstream change detection — alert on CC-originated cache-busting changes",
+      "html_url": "https://github.com/cnighswonger/claude-code-cache-fix/issues/39",
+      "labels": [],
+      "source_queries": [
+        "typo-fix"
+      ],
+      "query_hits": 1,
+      "comments": 3,
+      "created_at": "2026-04-17T21:29:09Z",
+      "updated_at": "2026-04-18T15:23:02Z",
+      "repo_url": "https://github.com/cnighswonger/claude-code-cache-fix",
+      "private": false,
+      "stars": 154,
+      "forks": 12,
+      "language": "JavaScript",
+      "pushed_at": "2026-04-17T18:41:31Z",
+      "score_breakdown": {
+        "impact": 22,
+        "change_size": 38,
+        "merge_likelihood": 28,
+        "clarity": 28,
+        "novelty": 4,
+        "maintainer_responsiveness": 24,
+        "focus_alignment": 12
+      },
+      "focus_matches": {
+        "preferred_repo": false,
+        "preferred_org": false,
+        "topics": [
+          "ai",
+          "anthropic"
+        ]
+      },
+      "total_score": 156,
+      "reviewer_ready": true,
+      "reject_reason": null
+    }
+  ]
+}

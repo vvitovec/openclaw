@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#50405` is user-visible, but the issue only establishes a Mac desktop app textarea scroll symptom and does not narrow the failure to one repo-owned micro fix surface. There is no maintainer narrowing, no file anchor, no public code wedge, and no proportional verification path yet. `anthropics/claude-code#50390` and `foryourhealth111-pixel/Vibe-Skills#182` remain weaker than the failed head and do not justify mining once the top real item already fails on ownership clarity and implementation shape. Snapshot `2026-04-18T14:40:12Z` is exhausted and offers nothing worth implementing. Fresh-window recheck at `2026-04-18T15:00:29Z` found no materially new public evidence.
+The newest refreshed snapshot also fails the reviewer bar. `anthropics/claude-code#49282` is a real user-facing pain point, but the public issue and comments widen the fix into a stable macOS `.app` bundle plus launcher-stub packaging change rather than one narrow repo-owned micro patch. Duplicate automation already points at older same-surface issues, and the thread itself now argues against the reporter's original symlink sketch. `camunda/connectors#72` is only dependency-dashboard automation noise, and `cnighswonger/claude-code-cache-fix#39` is owner-task / product-behavior work rather than a clear broken micro fix. Snapshot `2026-04-18T15:23:38Z` is degraded by GitHub secondary rate limiting and still offers nothing worth implementing.
 
 ## Last reviewed candidate
 

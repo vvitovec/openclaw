@@ -4,6 +4,35 @@ Command failures and integration errors.
 
 ---
 
+## [ERR-20260418-001] github-bounty-research-path
+
+**Logged**: 2026-04-18T15:20:50Z
+**Priority**: medium
+**Status**: pending
+**Area**: infra
+
+### Summary
+Used the wrong workspace-relative path for the bounty refresh script from the workspace root
+
+### Error
+```
+/bin/sh: 1: ./workspace/scripts/github-bounty-research.sh: not found
+```
+
+### Context
+- Command attempted: `./workspace/scripts/github-bounty-research.sh`
+- Correct workspace-root command: `scripts/github-bounty-research.sh`
+- The runbook path is written as workspace-relative from outside the repo root, but direct exec here starts in `/home/viktoor/.openclaw/workspace`
+
+### Suggested Fix
+Use repo-root-relative script paths when running from `/home/viktoor/.openclaw/workspace`, especially for `scripts/github-bounty-*.sh` commands.
+
+### Metadata
+- Reproducible: yes
+- Related Files: scripts/github-bounty-research.sh, github-bounty/README.md
+
+---
+
 ## [ERR-20260417-001] github-bounty-research-script-path
 
 **Logged**: 2026-04-17T08:20:46+02:00
