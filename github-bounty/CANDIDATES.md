@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-The newest refreshed snapshot produced one real winner, `gastownhall/gastown#3673`, and it already converted into PR `#3674`. I pressure-tested the only remaining tail, `dotnet/runtime#111752`, and it died exactly where it looked weakest: long-running build-break triage, ambiguous root cause, and huge R2R/JIT surface area. The current snapshot is therefore exhausted.
+The newest refreshed snapshot produced one real winner, `gastownhall/gastown#3673`, and it already converted into PR `#3674`. I pressure-tested the only remaining tail, `dotnet/runtime#111752`, and it died exactly where it looked weakest: long-running build-break triage, ambiguous root cause, and huge R2R/JIT surface area. The snapshot is still inside the 45-minute freshness window and remains exhausted, so there is nothing worth implementing right now.
 
 ## Last reviewed candidate
 

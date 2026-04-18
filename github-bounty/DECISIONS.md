@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-18 fresh-window defer
+  - Finder: no rerun was justified. Snapshot `2026-04-18T02:02:40Z` was still within the 45-minute gate, and both shortlisted items from it had already been resolved decisively: `gastownhall/gastown#3673` shipped as PR `#3674`, and `dotnet/runtime#111752` was explicitly rejected.
+  - Reviewer/final-validator stance: do not manufacture work from an exhausted fresh snapshot. There is no remaining candidate strong enough to implement, and there is no new public evidence that reopens any previously rejected path.
+  - Exact defer reason: no candidate currently worth implementation; wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-18T02:02:40Z` remaining tail review
   - Finder: the snapshot was still fresh, so no rerun was justified. After `gastownhall/gastown#3673` converted into PR `#3674`, the only remaining shortlist tail worth a direct adversarial look was `dotnet/runtime#111752`.
   - Reviewer: reject before implementation. This is not defensible micro-bounty surface. The issue is a long-running CI/build known-issue thread in a large JIT/ReadyToRun area, with repeated failures over months and maintainer comments still debating whether the actual failure is memory pressure / SIGKILL versus some deeper R2R break. Public evidence never narrows it to one local fix file.

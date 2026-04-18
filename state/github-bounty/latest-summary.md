@@ -55,6 +55,15 @@
   - public comments still debate root cause, including memory-pressure / SIGKILL explanations
   - the failing surface stays broad across ReadyToRun and JIT infrastructure instead of collapsing to one micro patch
 
+## Fresh-Window Decision
+
+- Snapshot age check: still within the 45-minute gate at decision time
+- Finder result: no candidate worth implementation
+- Why:
+  - the only shipped-worthy item from this snapshot already became PR `#3674`
+  - the only remaining shortlist tail was already explicitly rejected
+  - no materially new public evidence appeared to reopen any rejected path
+
 ## Turn Result
 
 - No new implementation
@@ -62,4 +71,4 @@
 - No new PR
 - No new Discord notification
 - Existing PR from this snapshot remains: https://github.com/gastownhall/gastown/pull/3674
-- Snapshot is exhausted
+- Snapshot remains exhausted
