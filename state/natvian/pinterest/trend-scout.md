@@ -12,14 +12,14 @@ Pinterest still has enough concept volume, but the queue remains blocked at the 
 - 2 published
 - 0 pending asset jobs
 
-This is not an ideation shortage. The queue already spans BB krém, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The problem is that too much of the inventory is trapped behind unpublished targets, cooldown windows, and repeated creative selection logic. The system keeps producing enough concepts, but not enough distinct live-target Pinterest moves.
+This is not an idea shortage. The queue already covers BB krém, deodorant, cleanser foam, brow serum, vanilla mist, and routine content. The actual problem is that too much of the mix is trapped behind unpublished targets, cooldown windows, and repeated creative-selection logic. The system keeps generating enough items, but not enough distinct live-target Pinterest moves.
 
 ## Saturation
 
 The most overused or stale areas right now are:
 
 - `education_card` is still over-allocated, with 3 Pinterest-format slots even though education-style concepts are the most exposed to unpublished-target blocking.
-- Question-hook framing is still saturated, especially the “Kdy dává X smysl?” family. It now reads like template reuse rather than a fresh angle.
+- Question-hook framing is still saturated, especially the “Kdy dává X smysl?” family. It now reads like template reuse instead of fresh angle discovery.
 - `soft_lifestyle` is close to saturation for this cycle. Brow serum and vanilla mist already occupy that visual territory, so more adjacent soft editorial treatments would add less than practical use-case content.
 - Comparison-led logic has enough representation for now. With 2 comparison-lane items and deodorant already published, another comparison-first push is lower leverage than opening more routine or ordinary-day content.
 - Existing product-asset reuse remains a weak spot when it falls back toward non-vertical or low-information imagery. The prompt-review pattern still shows readability pressure, tiny-label dependence, and mobile clarity risk.
