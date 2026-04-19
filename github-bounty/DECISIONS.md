@@ -66,6 +66,19 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T03:42:48Z`
+  - Finder: refresh was required because snapshot `2026-04-19T03:15:44Z` had aged past the 45-minute gate, though the run was degraded again by GitHub secondary rate limiting on one search lane. The new top head was `anthropics/claude-code#43255`.
+  - Reviewer: reject before implementation. The issue thread suggests a tiny fix, but repo ownership and freshness both fail the bar.
+  - Public evidence:
+    - the issue is real and reproducible, but the strongest root-cause clue in the thread points to a built `PermissionManager-*.js` artifact rather than a clearly owned checked-in source module in current public repo code
+    - disposable public clone inspection found changelog mentions for Claude in Chrome and managed-domain policy behavior, but not an obvious source file for the Chrome-extension domain-approval path that could be patched and validated here
+    - issue comments widen the behavior across approval-mode / Cowork-session state, with a workaround that toggles approval behavior rather than isolating one narrow local bug wedge
+    - a later issue comment says the bug now appears resolved, which raises unreleased-build or stale-reporter-state ambiguity before any implementation even starts
+    - PR collision search was clean, but clean collision status is not enough when the probable fix surface is hidden and freshness is unclear
+    - trailing shortlist item `open-jarvis/OpenJarvis#263` is explicit multi-cause performance work, and `baekenough/oh-my-customcode#935` is internal scout/control-plane noise, so there was no reason to mine further
+  - Exact rejection reason: hidden extension surface plus stale-build ambiguity. The issue may be real, but the public patch anchor is not strong enough and the thread itself suggests the behavior may already be resolved.
+
+
 - Snapshot `2026-04-19T03:15:44Z`
   - Finder: no rerun was justified because the snapshot was still fresh. `openclaw/openclaw#68788` remained the top scorer but was already published as PR `#68792`, so I attacked the next best new head instead: `aaddrick/claude-desktop-debian#429`.
   - Reviewer: reject before implementation. The value is real, but the fix shape is not cleanly micro.

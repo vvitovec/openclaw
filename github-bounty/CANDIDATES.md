@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T03:15:44Z` also fails the reviewer bar. `openclaw/openclaw#68788` still sits at the top, but it is already published as PR `#68792` and is now off-limits unless review feedback changes it. I attacked the next best new head instead: `aaddrick/claude-desktop-debian#429`. The issue is real and high-value, but it still dies before implementation because the issue body itself presents multiple materially different fix shapes, current `build.sh` shows the warn-and-continue behavior spread across many separate patch sites plus a large shared Node-based `patch_cowork_linux()` framework, and the safest fix is more like shared patch-engine policy than one tiny repo-owned behavior wedge. That is not the current bar. The other remaining tail, `anthropics/claude-code#50609`, is weaker and smells like another ownership/installation-surface trap, so there is no reason to mine further from this fresh snapshot.
+Snapshot `2026-04-19T03:42:48Z` also fails the reviewer bar. I attacked the top new head, `anthropics/claude-code#43255`, and rejected it before implementation. The issue thread contains a plausible one-line explanation in a built `PermissionManager-*.js` asset, but current public repo inspection still does not expose a clear checked-in source module for the Chrome-extension permission path, the workaround and comments point at approval-mode / Cowork-session behavior rather than one obviously owned CLI wedge, and a later comment says the bug already appears resolved. That makes it hidden-surface plus freshness ambiguity, not a defendable micro bounty. The remaining tails from the same degraded refresh were weaker: `open-jarvis/OpenJarvis#263` is explicit performance work with multiple named causes, and `baekenough/oh-my-customcode#935` is internal scout/control-plane noise, so there is no reason to mine further from this snapshot.
 
 ## Last reviewed candidate
 
@@ -67,6 +67,7 @@ Likely supporting evidence lines:
 ## Current search gap
 
 - The newest refresh again produced weak shortlist heads and the top real item died immediately.
+- `anthropics/claude-code#43255` looked tempting because the issue thread even proposes a tiny permission guard, but the only public anchor is a built `PermissionManager-*.js` artifact, comments widen the behavior across Chrome-extension approval mode and Cowork-session state, and a later commenter says the bug already appears resolved. That is hidden-surface plus stale-build ambiguity, not a fresh repo-owned micro patch.
 - `anthropics/claude-code#50315` is explicitly labeled `invalid`, and the issue body plus screenshots describe Claude web connector behavior rather than a repo-owned CLI/runtime defect.
 - `Forsakringskassan/designsystem#3` is only a Renovate dependency dashboard, so it remains workflow noise rather than a micro-bounty patch target.
 - `MervinPraison/PraisonAI#1445` looked excellent on size and clarity, but it already has an active contributor/triage-agent work comment with a concrete todo list and in-progress fix notes. That makes it a bad leverage bet despite the tiny patch surface.
