@@ -41,4 +41,4 @@
 - Verdict: reject before implementation
 - Exact reason: wrong scope shape. The issue immediately widened across backends, into shared optimizer/debug-info internals, and also bundled an incorrect warning with the crash.
 - Remaining tail was weaker: `freeCodeCamp/freeCodeCamp#66991` is docs-only drift, not a high-value bug-fix micro bounty.
-- Fresh-window recheck at `2026-04-19T00:40:28Z`, still no change.
+- Fresh-window recheck at `2026-04-19T01:00:29Z`, still no change.
