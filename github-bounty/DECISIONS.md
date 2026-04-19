@@ -51,6 +51,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T02:00:56Z`
+  - Finder: refresh was required because snapshot `2026-04-19T01:15:42Z` had aged past the 45-minute gate. This run surfaced `openssl/openssl#30895` as the strongest head because the report is fresh, crisp, and public code quickly narrows the failure to `crypto/evp/exchange.c`.
+  - Reviewer: reject before implementation. The scope is micro, but the value and semantic certainty still miss the current bar.
+  - Public evidence:
+    - the issue is real and the visible failure surface is local: `EVP_PKEY_derive_set_peer_ex()` currently raises `ERR_R_INTERNAL_ERROR` when provider export returns `NULL`
+    - public follow-up reproduces the mismatch case and proposes `EVP_R_DIFFERENT_KEY_TYPES`, which makes the likely patch shape small and local
+    - however, the issue body itself names multiple historical typed outcomes, including `EVP_R_OPERATION_NOT_SUPPORTED_FOR_THIS_KEYTYPE`, while the confirming comment narrows only one mismatched-key case, so the exact semantic contract is not fully settled from public evidence alone
+    - the user value is mainly improved error specificity for API callers, not an obvious high-value broken workflow or central product behavior
+    - the refresh was degraded by GitHub secondary rate limiting, so the shortlist itself is lower-confidence and does not justify stretching on a candidate that is merely decent rather than exceptional
+    - trailing shortlist items `helix-editor/helix#15654` and `elastic/elasticsearch#146728` were weaker and did not justify mining further
+  - Exact rejection reason: fresh but not exceptional enough. The top head narrows nicely and probably is patchable, but the value is modest, the exact error-mapping semantics are not fully clean from public evidence, and the degraded scan is the wrong moment to publish a merely okay micro fix.
+
 - 2026-04-19 fresh-window defer after `01:15:42Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-19T01:15:42Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.

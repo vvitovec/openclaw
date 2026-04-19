@@ -1,9 +1,8 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-19T01:15:42Z
-- Reviewer verdict: REJECT on `multica-ai/multica#1325`
-- Why: the issue immediately widens across four separate blockers, at least two Multica-owned fix surfaces, and external Gemini CLI plus Windows console behavior, so there is no single defendable micro patch.
-- Fresh-window recheck at `2026-04-19T01:40:27Z`, still no change.
+- Generated at: 2026-04-19T02:00:56Z
+- Reviewer verdict: REJECT on `openssl/openssl#30895`
+- Why: the local fix surface is real, but the value is mostly error-typing fidelity, the exact semantic mapping is not fully settled from public evidence, and the refresh was degraded by GitHub secondary rate limiting.
 - Scout mode: gh-auth
 - Search window start: 2026-03-29
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -11,30 +10,37 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 1
-- Candidate pool: 52
-- Viable candidates: 10
-- Reviewer-ready candidates: 2
-- Rejected candidates: 42
-- Shortlist size: 2
+- Candidate pool: 53
+- Viable candidates: 6
+- Reviewer-ready candidates: 3
+- Rejected candidates: 47
+- Shortlist size: 3
 
 ## Search Errors
 
-- 2026-04-19T01:15:33Z search via gh failed for off-by-one
+- 2026-04-19T02:00:46Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- multica-ai/multica — score 184
-  title: [Bug] Gemini CLI on Windows unusable out-of-the-box — requires 4 non-obvious workarounds
-  url: https://github.com/multica-ai/multica/issues/1325
-  signals: micro-fallback
-  focus: repo false, org false, topics agent, agents, ai
-  fit: impact 60, change-size 32, merge 28, clarity 18, focus 18
-  repo: 16190 stars, TypeScript, pushed 2026-04-18T15:28:13Z
-  review: rejected, issue body bundles four blockers and public code confirms multiple fix surfaces plus external Gemini/Windows ownership
-- memtomem/memtomem — score 162
-  title: index_path_stream single-file branch bypasses exclude guard (Web UI /api/index/stream)
-  url: https://github.com/memtomem/memtomem/issues/270
-  signals: qol-regression
-  focus: repo false, org false, topics ai, mcp
-  fit: impact 30, change-size 32, merge 28, clarity 32, focus 12
-  repo: 2 stars, Python, pushed 2026-04-19T01:13:23Z
+- openssl/openssl — score 150
+  title: `EVP_PKEY_derive_set_peer()` raises `EVP_R_INTERNAL_ERROR` on key-type mismatch instead of a typed error
+  url: https://github.com/openssl/openssl/issues/30895
+  signals: micro-fallback, qol-regression
+  focus: repo false, org false, topics ai
+  fit: impact 14, change-size 38, merge 28, clarity 32, focus 6
+  repo: 30006 stars, C, pushed 2026-04-17T17:33:36Z
+  review: rejected, one-file fix surface but not enough user value or semantic certainty for the current bar, especially in a degraded scan
+- helix-editor/helix — score 146
+  title: Exits with non-zero error code due to LSP timeouts
+  url: https://github.com/helix-editor/helix/issues/15654
+  signals: typo-fix
+  focus: repo false, org false, topics ai
+  fit: impact 14, change-size 38, merge 28, clarity 32, focus 6
+  repo: 43996 stars, Rust, pushed 2026-04-15T02:51:45Z
+- elastic/elasticsearch — score 146
+  title: [CI] RemoteClusterClientTests testRemoteClusterServiceNotEnabled failing
+  url: https://github.com/elastic/elasticsearch/issues/146728
+  signals: locale-output
+  focus: repo false, org false, topics ai
+  fit: impact 30, change-size 32, merge 28, clarity 22, focus 6
+  repo: 76538 stars, Java, pushed 2026-04-19T01:46:48Z
