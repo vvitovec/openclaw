@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T06:00:43Z`
+  - Finder: refresh was required because snapshot `2026-04-19T05:40:50Z` had aged past the 45-minute gate, though the run again showed mild GitHub search degradation on one lane. The top believable head was `gastownhall/gascity#858`.
+  - Reviewer: reject before implementation. The issue is real and repo-owned, but it fails the solution-ambiguity gate.
+  - Public evidence:
+    - the issue is crisp and current, with a deterministic repro showing `gc mail inbox` resolving `GC_ALIAS=codeprobe-worker-1` and failing with `session not found`
+    - the issue body traces the current path through `defaultMailIdentity()` and `ResolveSessionID`, and current public code supports that the pool-worker alias and stored session identifiers can diverge
+    - current public `cmd/gc/session_beads.go` shows bead creation only persists `meta["alias"] = managedAlias` when `EnsureAliasAvailableWithConfigForOwner(...)` succeeds, which supports the reporter's suspected spawn-side gap
+    - but the issue body itself proposes three materially different remedies: stop setting `GC_ALIAS` on pool workers, persist the alias during spawn, or add resolution-side fallback across env vars
+    - that is not one uniquely defensible fix surface, especially because the choice affects identity semantics and whether the system should prefer spawn-side correctness or resolution-side forgiveness
+    - the remaining shortlist tails `microsoft/vscode-remote-release#11599` and `openwrt/packages#27737` are weaker, off-focus, or lower-value than the failed head, so there was no reason to mine further
+  - Exact rejection reason: real bug, wrong certainty shape. Public code supports the symptom, but the issue itself still leaves multiple valid fixes on an identity-resolution boundary, so implementation would be guesswork rather than a defendable micro bounty.
+
 - Snapshot `2026-04-19T05:40:50Z`
   - Finder: refresh was required because snapshot `2026-04-19T05:22:48Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `anthropics/claude-code#39189`.
   - Reviewer: reject before implementation. The symptom is real, but repo ownership and duplicate-taint both fail the bar.

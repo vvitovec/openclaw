@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T05:40:50Z` is now exhausted. I attacked the top believable head, `anthropics/claude-code#39189`, and rejected it before implementation. The symptom is crisp and current, but the report is explicitly about Claude Agent OAuth callback handling inside Xcode, current public repo evidence only surfaces generic OAuth changelog references and MCP/CLI auth paths, and direct code inspection still does not expose a clearly owned checked-in Xcode or IDE callback handler that can be patched and verified here. The issue also already carries duplicate pressure from `#10237`, with follow-up comments showing behavior drift between Xcode versions rather than one stable local fix surface. The remaining shortlist tails are off-focus Elasticsearch CI failures and do not justify mining further from this snapshot.
+Snapshot `2026-04-19T06:00:43Z` is now exhausted. I attacked the top believable head, `gastownhall/gascity#858`, and rejected it before implementation. The symptom is crisp and current, and public code supports the reporter's diagnosis that pool-worker `GC_ALIAS` can fail to resolve against the session bead. But the issue body itself presents multiple materially different remedies: stop setting `GC_ALIAS` on pool workers, persist the pool-instance alias on bead creation, or add resolution-side fallback across env vars. That is solution ambiguity on a trust-boundary / identity-routing surface, not one uniquely defensible micro wedge. The remaining shortlist tails are weaker, off-focus, or low-value, so they do not justify further mining from this snapshot.
 
 ## Last reviewed candidate
 
