@@ -1,6 +1,6 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-19T05:22:48Z
+- Generated at: 2026-04-19T05:40:50Z
 - Scout mode: gh-auth
 - Search window start: 2026-03-29
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -8,33 +8,40 @@
 - Preferred repos: t3-oss/create-t3-app, t3-oss/create-t3-turbo
 - Require topic match: false
 - Error count: 1
-- Candidate pool: 50
-- Viable candidates: 4
-- Reviewer-ready candidates: 2
-- Rejected candidates: 46
-- Shortlist size: 2
+- Candidate pool: 53
+- Viable candidates: 6
+- Reviewer-ready candidates: 4
+- Rejected candidates: 47
+- Shortlist size: 3
 
 ## Search Errors
 
-- 2026-04-19T05:22:40Z search via gh failed for off-by-one
+- 2026-04-19T05:40:41Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- marcusquinn/aidevops — score 180
-  title: bug(claim-task-id): CAS retry exhaustion causes silent +100 offset drift on .task-counter
-  url: https://github.com/marcusquinn/aidevops/issues/19880
-  signals: micro-fallback, qol-regression
-  focus: repo false, org false, topics agent, agents, ai
-  fit: impact 52, change-size 28, merge 28, clarity 22, focus 18
-  repo: 198 stars, Shell, pushed 2026-04-19T04:49:34Z
-- BentoBoxWorld/AOneBlock — score 148
-  title: Empty placeholders
-  url: https://github.com/BentoBoxWorld/AOneBlock/issues/499
-  signals: locale-output, micro-default
-  focus: repo false, org false, topics none
-  fit: impact 22, change-size 38, merge 28, clarity 28, focus 0
-  repo: 90 stars, Java, pushed 2026-04-18T22:11:05Z
+- anthropics/claude-code — score 196
+  title: [BUG] Claude Agent OAuth sign-in fails in Xcode 26.3 for Enterprise SSO — browser completes but Xcode never receives callback
+  url: https://github.com/anthropics/claude-code/issues/39189
+  signals: qol-regression
+  focus: repo false, org false, topics agent, ai, anthropic
+  fit: impact 60, change-size 34, merge 28, clarity 32, focus 18
+  repo: 115628 stars, Shell, pushed 2026-04-18T01:34:30Z
+- elastic/elasticsearch — score 156
+  title: [CI] SynonymsManagementAPIServiceTests testPutSynonymRuleUpgradeGuardRejectsOnOldCluster failing
+  url: https://github.com/elastic/elasticsearch/issues/146743
+  signals: locale-output
+  focus: repo false, org false, topics ai
+  fit: impact 30, change-size 32, merge 28, clarity 32, focus 6
+  repo: 76538 stars, Java, pushed 2026-04-19T05:36:07Z
+- elastic/elasticsearch — score 156
+  title: [CI] InboundAggregatorTests testInboundUnknownAction failing
+  url: https://github.com/elastic/elasticsearch/issues/146744
+  signals: locale-output
+  focus: repo false, org false, topics ai
+  fit: impact 30, change-size 32, merge 28, clarity 32, focus 6
+  repo: 76538 stars, Java, pushed 2026-04-19T05:36:07Z
 
 - Review result: rejected before implementation
-- Reviewed candidate: `marcusquinn/aidevops#19880`
-- Rejection reason: the bug is real and repo-owned, but the issue itself still proposes multiple materially different remedies, including retry-budget expansion, changing CAS exhaustion into a hard failure instead of offline fallback, and a larger bulk-claim optimization. The issue also already has active collaborator dispatch / worker audit comments on the exact issue, which is a soft-claim collision under the current bar. The remaining shortlist tail was weaker and off-focus.
+- Reviewed candidate: `anthropics/claude-code#39189`
+- Rejection reason: the symptom is crisp, but it is explicitly an Xcode IDE OAuth callback flow under `area:ide`, current public repo inspection did not expose a clearly owned checked-in Xcode or IDE callback handler, and the issue already carries duplicate pressure from `#10237` plus follow-up comments showing behavior drift across Xcode versions. The remaining shortlist tails were weaker off-focus Elasticsearch CI failures.

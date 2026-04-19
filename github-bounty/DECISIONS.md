@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T05:40:50Z`
+  - Finder: refresh was required because snapshot `2026-04-19T05:22:48Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `anthropics/claude-code#39189`.
+  - Reviewer: reject before implementation. The symptom is real, but repo ownership and duplicate-taint both fail the bar.
+  - Public evidence:
+    - the issue itself is labeled `area:ide` and describes Claude Agent OAuth callback handling inside Xcode, not a clearly repo-owned CLI runtime path
+    - direct public repo inspection surfaced many generic OAuth changelog entries and MCP/CLI auth references, but no obvious checked-in Xcode extension, IDE callback listener, or Enterprise SSO handoff module matching the claimed fix surface
+    - the strongest public code signal is actually changelog history like MCP OAuth localhost redirect fallback and VSCode-specific auth fixes, which widens the ownership question rather than narrowing it to one current file under repo control
+    - the issue already has duplicate pressure via auto-linked `#10237`, and later comments show behavior drift between Xcode 26.3 and 26.4, which suggests unstable wrong-surface integration behavior rather than one stable micro wedge
+    - even if the bug is real, there is no defendable local patch anchor that can be implemented and proportionally verified from current public repo code
+    - the remaining shortlist tails are off-focus Elasticsearch CI failures and are weaker than the failed head, so there was no reason to mine further
+  - Exact rejection reason: crisp symptom, wrong surface. This looks like Xcode IDE / callback integration behavior with duplicate-taint and no visible repo-local patch anchor, so implementation would be guesswork rather than a defendable micro bounty.
+
 - Snapshot `2026-04-19T05:22:48Z`
   - Finder: refresh was required because snapshot `2026-04-19T05:00:45Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `marcusquinn/aidevops#19880`.
   - Reviewer: reject before implementation. The bug is real and repo-owned, but it fails the solution-ambiguity and soft-claim gates.
