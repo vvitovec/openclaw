@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-19 second fresh-window defer after `02:15:43Z` suspicious shortlist
+  - Finder: no rerun or direct review was justified. Snapshot `2026-04-19T02:15:43Z` was still within the 45-minute gate, the run still showed `gh` search degradation, and the suspicious Claude Code cluster had not gained any materially new public evidence.
+  - Reviewer/final-validator stance: do not reopen a fresh suspicious cluster just to produce output. There is still no candidate strong enough to justify another immediate direct review.
+  - Exact defer reason: snapshot still fresh, shortlist quality still suspect, and no materially new public evidence appeared.
+
 - 2026-04-19 fresh-window defer after `02:15:43Z` suspicious shortlist
   - Finder: no direct review was justified yet. Snapshot `2026-04-19T02:15:43Z` is still within the 45-minute gate, the run still shows `gh` search degradation, and the new top three are all `anthropics/claude-code` heads that already smell like hidden-surface or wrong-surface ownership.
   - Reviewer/final-validator stance: do not immediately spend another turn on a fresh suspicious Claude Code cluster when recent history shows repeated hidden-surface false positives. Wait for materially new public evidence or for the snapshot to age out before attacking one head directly.

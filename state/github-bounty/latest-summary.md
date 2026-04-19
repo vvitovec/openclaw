@@ -3,6 +3,7 @@
 - Generated at: 2026-04-19T02:15:43Z
 - Fresh-window defer at `2026-04-19T02:20:30Z`
 - Why: the snapshot is still fresh, the run still shows search degradation, and the top cluster is another suspicious `anthropics/claude-code` hidden-surface set that does not justify immediate attack.
+- Fresh-window recheck at `2026-04-19T02:40:27Z`, still no change.
 - Scout mode: gh-auth
 - Search window start: 2026-03-29
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
