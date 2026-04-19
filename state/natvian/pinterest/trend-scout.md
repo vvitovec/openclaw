@@ -20,7 +20,7 @@ Ready items:
 
 That keeps the strongest practical live trio unchanged: brow serum, cleanser, and vanilla mist.
 
-BB cream is still the clearest misleading signal. Queue detail currently shows `render_ready: true`, but it also still carries `quality_gate: needs_revision`, low-resolution and non-vertical weakness, and the stale `Kdy dává bb krém smysl?` question hook. So it remains technically available but strategically overrated.
+BB cream is still the clearest misleading signal. Queue detail currently shows `render_ready: false`, and it still carries `quality_gate: needs_revision`, low-resolution and non-vertical weakness, plus the stale `Kdy dává bb krém smysl?` question hook. So it remains strategically overrated even when selector scoring keeps it near the top.
 
 ## Saturation
 
@@ -38,7 +38,7 @@ Current publish blockers shaping the mix:
 - `bb-krem-vs-makeup` is blocked by unpublished target, so the stronger BB cream comparison route is still unavailable.
 - `prirodni-deodorant-adaptace` is blocked by unpublished target, which limits deodorant follow-up.
 - Prompt review is mostly infrastructure noise again, with repeated Gemini `429` failures and no strong new creative signal beyond the existing vertical / resolution weaknesses.
-- BB cream still carries unresolved vertical-format and resolution weakness even though top-level readiness looks better.
+- BB cream still carries unresolved vertical-format and resolution weakness, which makes its high selector ranking misleading.
 
 ## Underused Lanes
 
