@@ -53,7 +53,7 @@
    - the value thesis improves beyond mostly DX / lint guardrail value
    - merge-path noise around `tooling/eslint/react.ts` disappears or the repo signals clear appetite for the fix
 3. The refresh gate has now been satisfied with a healthier `gh-auth` scan, but scorer output still needs direct code validation before trust.
-4. Until the current snapshot ages past 45 minutes or materially new public evidence appears, do not rerun and do not recycle already-killed shortlist items.
+4. Until the current snapshot ages past 45 minutes or materially new public evidence appears, do not rerun and do not recycle already-killed shortlist items. Snapshot `2026-04-19T04:20:46Z` is still inside that gate after rejecting `anthropics/claude-code#50632`; do not spend another turn on the weaker remaining tail `fitlab-ai/agent-infra#190` unless new evidence materially upgrades it.
 5. Expand search again only toward candidates that are stronger than `#1232` on both value and merge-likelihood, not just patch size.
 6. Add a diagnosis-ambiguity gate before implementation:
    - reject if the issue has a clear symptom but the actual failing layer is still uncertain

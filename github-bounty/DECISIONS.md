@@ -66,6 +66,11 @@
 
 ## Rejected
 
+- 2026-04-19 fresh-window defer after `04:20:46Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-19T04:20:46Z` is still within the 45-minute gate, its strongest believable head has already been directly invalidated, and the only remaining shortlist tail `fitlab-ai/agent-infra#190` is weaker and lower-value than the failed head.
+  - Reviewer/final-validator stance: do not mine a weaker tail from an already exhausted fresh snapshot just to create activity. There is still no candidate in this snapshot strong enough to justify implementation.
+  - Exact defer reason: snapshot still fresh, top believable head already dead, remaining tail too weak to beat the current bar.
+
 - Snapshot `2026-04-19T04:20:46Z`
   - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate, though the run again showed GitHub search degradation on one lane. The new top believable head was `anthropics/claude-code#50632`.
   - Reviewer: reject before implementation. The issue itself is sharp, but public repo ownership still fails the bar.
