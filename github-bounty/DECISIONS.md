@@ -51,6 +51,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T00:15:45Z`
+  - Finder: refresh was required because snapshot `2026-04-18T23:15:43Z` had aged past the 45-minute gate. This run surfaced `llvm/llvm-project#192728` as the strongest head because the issue is fresh, has a minimal reproducer, and initially looks like a tiny target-specific compiler crash.
+  - Reviewer: reject before implementation. The issue widened immediately beyond micro scope.
+  - Public evidence:
+    - the reporter provides a tiny repro, but the visible failing path is already deep in optimizer / debug-info internals via `AssignmentTrackingPass`, not one obvious local file-level wedge
+    - collaborator follow-up immediately says ARM SVE shows the same warning and the same crash, so the issue is not cleanly RISCV-local and likely spans shared scalable-vector handling across multiple backends
+    - the report itself bundles two symptoms, an incorrect fortify warning and a backend crash, which makes root-cause ownership fuzzier rather than tighter
+    - even without an exact open PR collision, this is the wrong patch-economics shape for the current bar: likely broad compiler internals, broad blast radius, and verification demands far above a micro bounty
+    - trailing shortlist item `freeCodeCamp/freeCodeCamp#66991` is docs-only drift, so there was no reason to mine further tails from this snapshot
+  - Exact rejection reason: fresh snapshot, wrong scope shape. The top head looks crisp from the repro, but it immediately widens across backends and shared compiler internals, so uncertainty and blast radius are too high for a defendable micro-bounty patch.
+
+
 - 2026-04-19 second fresh-window defer after `23:15:43Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-18T23:15:43Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
