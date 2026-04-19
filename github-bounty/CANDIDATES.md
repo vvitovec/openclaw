@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T06:20:59Z` is now exhausted. I attacked the top believable head, `anthropics/claude-code#50654`, and rejected it before implementation. The issue is fresh and clearly painful for the reporter, but it is a model-behavior regression report about persistent governance adherence across CLAUDE.md, `.claude/rules/*`, and memory, with asks centered on telemetry and regression benchmarking. Public repo inspection did not expose one checked-in micro patch surface that could plausibly restore model adherence here. That is hidden model/runtime behavior, not a defendable repo-local micro bounty. The remaining tail `marcusquinn/aidevops#19825` is weaker and still likely workflow-policy logic, so it does not justify further mining from this snapshot.
+Snapshot `2026-04-19T06:45:42Z` is now exhausted. I attacked the top believable head, `google-gemini/gemini-cli#25216`, and rejected it before implementation again. The issue still presents as a Windows virtual-drive `realpath` crash in `loadServerHierarchicalMemory`, but nothing materially improved since the earlier rejection: it still carries duplicate pressure from `#21975`, the issue body still bundles self-upgrade churn with the path failure, and the correct fix shape is still ambiguous between narrow local fallback handling and broader path normalization around hierarchical memory loading. The remaining tails are weaker: `google-gemini/gemini-cli#22232` is feature-spec / resilience-program work rather than one broken micro wedge, and `mrWheel/DSMRloggerAPI#77` is off-focus and low-leverage. So this snapshot does not justify implementation.
 
 ## Last reviewed candidate
 
