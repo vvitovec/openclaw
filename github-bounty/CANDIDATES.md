@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T03:42:48Z` is fully exhausted. I first rejected `anthropics/claude-code#43255` on hidden-surface plus freshness ambiguity, then attacked the next best new head, `open-jarvis/OpenJarvis#263`, and rejected that before implementation too. Public code confirms two of the issue's complaints are real, specifically serial `discover_engines()` probing and a second full `SystemBuilder(config).build()` inside the scheduler setup, but the issue itself is still a bundled three-part startup-performance program that asks for component reuse, parallel probe behavior plus timeout policy, and async version-checking. That is multi-cause performance work, not one exceptional micro bounty. The remaining tail `baekenough/oh-my-customcode#935` is internal scout/control-plane noise, so there is no reason to mine further from this still-fresh snapshot.
+Snapshot `2026-04-19T04:20:46Z` is now exhausted. I attacked the top believable head, `anthropics/claude-code#50632`, and rejected it before implementation. The issue body is crisp and the proposed fix shape sounds tiny, but current public repo inspection still does not expose any checked-in bubblewrap launcher or sandbox-bind source that contains the reported `/opt/cuda*` or `/opt/rocm*` paths, `--bind` calls, or `bwrap` setup logic. That fails the repo-ownership gate immediately: the public symptom may be real, but the patch anchor is still hidden. The only other shortlist item, `fitlab-ai/agent-infra#190`, is weaker and lower-value than the failed head, so there is no reason to mine further from this snapshot.
 
 ## Last reviewed candidate
 

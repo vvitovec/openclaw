@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T04:20:46Z`
+  - Finder: refresh was required because the prior reviewed snapshot had aged past the 45-minute gate, though the run again showed GitHub search degradation on one lane. The new top believable head was `anthropics/claude-code#50632`.
+  - Reviewer: reject before implementation. The issue itself is sharp, but public repo ownership still fails the bar.
+  - Public evidence:
+    - the issue body is specific, reproducible, and proposes a tiny `--bind` to `--bind-try` style fix for optional `/opt/cuda*` and `/opt/rocm*` binds
+    - however, disposable public clone inspection of current `main` did not expose any checked-in launcher, bubblewrap, or sandbox-bind source containing `/opt/cuda`, `/opt/rocm`, `bwrap`, `--bind`, or `--*-try` logic, beyond an example settings file
+    - that means the strongest public signal is still only the issue report itself, not a visible repo-local module that can be patched and verified here
+    - the issue comments also broaden the audit target from CUDA-only paths to ROCm and potentially other vendor-specific optional paths, which makes the fix shape wider unless the real source is visible first
+    - PR collision search was clean, but clean collision status is irrelevant when the actual implementation surface remains hidden from public repo inspection
+    - the only remaining shortlist item, `fitlab-ai/agent-infra#190`, is lower-value and weaker than the failed head, so there was no reason to mine further tails from this snapshot
+  - Exact rejection reason: crisp symptom, hidden patch anchor. The issue may well be real, but public code still does not expose a defendable launcher source file for the reported bubblewrap path policy, so implementation would be guesswork rather than a high-confidence micro bounty.
+
 - Snapshot `2026-04-19T03:42:48Z`
   - Finder: refresh was required because snapshot `2026-04-19T03:15:44Z` had aged past the 45-minute gate, though the run was degraded again by GitHub secondary rate limiting on one search lane. The new top head was `anthropics/claude-code#43255`.
   - Reviewer: reject before implementation. The issue thread suggests a tiny fix, but repo ownership and freshness both fail the bar.
