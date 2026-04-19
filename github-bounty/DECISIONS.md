@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T05:22:48Z`
+  - Finder: refresh was required because snapshot `2026-04-19T05:00:45Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `marcusquinn/aidevops#19880`.
+  - Reviewer: reject before implementation. The bug is real and repo-owned, but it fails the solution-ambiguity and soft-claim gates.
+  - Public evidence:
+    - the issue body itself proposes three materially different fix paths, not one uniquely defensible micro wedge: raise retry budget plus uncapped backoff, make CAS exhaustion fatal instead of falling through to offline mode, or pursue a larger bulk-claim optimization
+    - the recommended path is already bundled as `A + B`, which means even the reporter is asking for coordinated policy changes across retry timing and fallback semantics rather than one obvious line-level correction
+    - the issue thread already contains active collaborator dispatch comments on the exact issue, including repeated `DISPATCH_CLAIM` markers, deterministic worker-launch audit comments, and an automatic tier escalation after failed worker attempts
+    - those live worker comments are explicit soft-claim / merge-path-collision signals under the current bounty rules, even though no PR URL is posted yet
+    - public repo search does confirm the owned surface is `.agents/scripts/claim-task-id.sh`, but owned surface alone is not enough when both the solution shape and contribution leverage are already compromised
+    - the remaining shortlist tail `BentoBoxWorld/AOneBlock#499` is weaker and off-focus, so there was no reason to mine further
+  - Exact rejection reason: real bug, wrong leverage. The candidate is repo-owned, but the issue still has multiple valid fix shapes and already-active collaborator dispatch on the same exact surface, so it is not defendable fresh micro-bounty space.
+
 - Snapshot `2026-04-19T05:00:45Z`
   - Finder: refresh was required because snapshot `2026-04-19T04:20:46Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `highesttt/matrix-line-messenger#121`.
   - Reviewer: reject before implementation. The issue is real, but it fails the micro-scope and solution-ambiguity gates immediately.

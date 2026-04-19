@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T05:00:45Z` is now exhausted. I attacked the top believable head, `highesttt/matrix-line-messenger#121`, and rejected it before implementation. The issue is real and current, but it explicitly bundles two distinct decryption failures with multiple valid fix shapes: missing sender peer keys in group-message retry flow, and nondeterministic peer-key parsing for some 1:1 messages. The proposed remedies also split across targeted sender-key fetch, new batch prefetch support, stricter key registration, and parser narrowing. That is multi-cause crypto/session recovery work, not one exceptional micro bounty. The remaining shortlist tails are AdGuard filter reports, which are off-focus and weaker than the failed head, so there is no reason to mine further from this snapshot.
+Snapshot `2026-04-19T05:22:48Z` is now exhausted. I attacked the top believable head, `marcusquinn/aidevops#19880`, and rejected it before implementation. The symptom is real and repo-owned, but the issue itself proposes multiple materially different remedies, from longer retry budget plus uncapped backoff to making CAS exhaustion fatal instead of falling through to offline mode, plus a larger bulk-claim optimization follow-up. The issue also already has active collaborator dispatch / worker comments on the exact issue, including repeated deterministic dispatch claims and a tier escalation, so leverage is bad even before coding. The remaining shortlist tail `BentoBoxWorld/AOneBlock#499` is off-focus and weaker than the failed head, so there is no reason to mine further from this snapshot.
 
 ## Last reviewed candidate
 
