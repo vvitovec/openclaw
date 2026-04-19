@@ -66,6 +66,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T07:41:03Z`
+  - Finder: refresh was required because snapshot `2026-04-19T07:10:02Z` had aged past the 45-minute gate, though the run again showed GitHub search degradation on one lane. The top believable head was `doomemacs/doomemacs#8756`.
+  - Reviewer: reject before implementation. The issue is crisp, but it still fails the focus, value, and leverage gates.
+  - Public evidence:
+    - the report is about Doom Emacs font-height behavior for `fixed-pitch` inside org-mode source blocks after commit `11a022f`, and even includes a plausible tiny patch sketch
+    - the issue is outside the current focus families and outside the preferred repo/value profile for this loop
+    - the value is mainly a local editor visual-correctness regression rather than an immediate operational or user-facing wedge strong enough to beat the current bounty bar
+    - the issue body already proposes the likely patch directly, which further compresses leverage on an otherwise small repo-local fix
+    - the remaining shortlist tails `paperclipai/paperclip#4022` and `paperclipai/paperclip#4020` were not stronger enough to justify mining past the failed head in this fresh window
+  - Exact rejection reason: plausible micro fix, but wrong economics for this loop. The patch may be small, yet the issue is off-focus and lower-value than the current publish bar.
+
 - 2026-04-19 fresh-window defer after `07:10:02Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-19T07:10:02Z` is still the current reviewed snapshot, its strongest believable head has already been directly invalidated, and the remaining tails are weaker with worse patch economics.
   - Reviewer/final-validator stance: do not mine weaker tails from an already exhausted fresh snapshot just to create motion. `garrytan/gstack#1076` still smells like misleading ready-state signaling plus hard process death rather than one tiny repo-owned wedge, and `eclipse-platform/eclipse.platform.swt#3254` is still a large-surface upstream Win32 test failure.
