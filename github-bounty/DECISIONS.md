@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T07:10:02Z`
+  - Finder: refresh was required because the prior snapshot had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `anthropics/claude-code#50658`.
+  - Reviewer: reject before implementation. The issue is fresh and focus-aligned, but it still fails issue-shape and ownership-clarity gates.
+  - Public evidence:
+    - the issue body itself explicitly combines two user-visible behaviors, not one narrow defect: missing pre-compaction indicator UI and unsent prompt-draft restoration after compaction remount
+    - the issue also links related reports `#31828`, `#48740`, and `#46983`, which broadens the likely surface from one local UI line to protocol events, TUI remount behavior, and status/banner rendering
+    - direct public repo inspection in this pass did not expose one clearly owned checked-in source file for the compaction indicator or prompt-input draft replay path; the strongest hits were changelog entries about compaction and prompt-input behavior rather than an obvious patch anchor
+    - a clean PR collision search for `50658`, compaction, and the obvious phrasing returned no open PRs, but clean collision status is not enough when the owned fix point remains unclear
+    - the remaining shortlist tails were weaker: `garrytan/gstack#1076` already smells like misleading ready-state signaling plus hard process death rather than one tiny local wedge, and `eclipse-platform/eclipse.platform.swt#3254` is a large-surface upstream Win32 test failure with poor patch economics
+  - Exact rejection reason: fresh report, wrong certainty shape. This is a bundled compaction/UI-remount regression with hidden-source ambiguity, not a defendable micro bounty.
+
+
 - Snapshot `2026-04-19T06:45:42Z`
   - Finder: refresh was required because snapshot `2026-04-19T06:20:59Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was recycled `google-gemini/gemini-cli#25216`.
   - Reviewer: reject before implementation. The symptom is crisp, but the candidate still fails duplicate-taint, issue-shape, and solution-certainty gates.
