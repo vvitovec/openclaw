@@ -2,32 +2,30 @@
 
 ## Winners
 
-TikTok winners are still diverse enough. The strongest active mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, and the published winners already prove both `product_hero_lane` and `comparison_lane` can land. That gives TikTok a solid spread of explainer, comparison, and story-led formats rather than one default template.
+TikTok winners are currently diverse enough. The strongest active set spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so the channel is not trapped in one repetitive format. It still has a healthy mix of direct product explanation, comparison, and softer story-led creative.
 
-Pinterest is weaker. The scored winner surface looks broad because it includes `soft_lifestyle`, `education_card`, `product_hero`, and `comparison_or_routine`, and published history shows both `product_hero` and `comparison_or_routine` can work. But the actually ready pool is only `serum-na-oboci-komu-se-vyplati`, `hloubkove-cisteni-bez-agrese`, and `vanilkova-mlha-kabelka`, with two of those leaning soft editorial. So the next practical Pinterest winners are not diverse enough.
+Pinterest winners are not diverse enough in practice. The scored pool looks broader on paper, with `product_hero`, `comparison_or_routine`, `soft_lifestyle`, and `education_card` represented, but the actually ready Pinterest pool has narrowed to only `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`. Both are soft, editorial-style entries. That means the near-term publish-safe winner set is too concentrated around `soft_lifestyle`.
+
+Published history helps a bit because `product_hero` and `comparison_or_routine` have both already landed, but the current live-ready surface no longer reflects that breadth.
 
 ## Weak Spots
 
-Candidate selection is still too narrow at the ready Pinterest layer.
+Candidate selection is too narrow on the Pinterest side.
 
-The lane map is balanced in theory, but usable depth is not. `education_card` is inflated by blocked unpublished targets, so it adds paper diversity more than near-term publishing diversity. `product_hero` is also weaker than its score suggests because `bb-krem-lehke-sjednoceni` still has `render_ready: false`, and the workflow now explicitly treats published items as not render-ready in active state. On top of that, its review history still calls out low resolution and non-vertical framing. That keeps one of the strongest commercial Pinterest paths from being truly publish-safe for the next cycle.
+The lane mix is balanced structurally, but not operationally. Three `education_card` concepts are still blocked by unpublished targets, so they do not add real publishing depth. `bb-krem-lehke-sjednoceni` remains one of the strongest commercial concepts, but it is now `needs_asset_render` rather than ready, and its current source asset still fails quality expectations for Pinterest because it is square and low-resolution for the channel. That removes the cleanest active `product_hero` option from the practical winner pool.
 
-There is also a tactical distortion around `hloubkove-cisteni-bez-agrese`. It appears in the ready list, but the workflow explicitly says not to retry it unchanged while `deodorant-bezna-chyba` is still in the duplicate window. So the real safe-next Pinterest pool is narrower than the snapshot headline suggests.
+This leaves Pinterest overdependent on softer editorial concepts while sharper conversion-oriented formats are either blocked or asset-fragile. So the selector is not wrong at the scoring layer, but the effective queue is narrower than the top-line candidate list suggests.
 
-Net effect: Pinterest is currently overexposed to `soft_lifestyle` style winners while sharper commercial formats are either blocked, asset-weak, or tactically constrained.
-
-TikTok is healthier, but `voiceover_product_explainer` remains the easiest safe default. If the selector stops protecting variety deliberately, TikTok could drift toward overusing that format because it has the cleanest fallback path.
+TikTok is healthier, but there is still a watch-out. `voiceover_product_explainer` is the easiest safe fallback because it already has strong product truth, existing assets, and stable format fit. If variety is not protected deliberately, TikTok could drift toward overusing that format.
 
 ## Next Candidate Upgrades
 
 The next lane to promote should be Pinterest `comparison_lane`, specifically through `comparison_or_routine`.
 
-That is the strongest next move because it adds real winner diversity, stays commercially direct, and already has proof of fit through the published `deodorant-bezna-chyba` winner. It is the clearest counterweight to the current soft-lifestyle tilt without forcing novelty for its own sake.
+That is the best next promotion because it adds real winner diversity, stays commercially direct, and already has proof of fit from published performance. It is the strongest counterweight to the current Pinterest soft-lifestyle skew.
 
-Priority order for the next selector push:
+Second priority should be restoring a genuinely publish-safe Pinterest `product_hero` winner, especially `bb-krem-lehke-sjednoceni`, but only once it has a true vertical asset that clears quality review. Right now it counts as strategic depth in theory, not dependable depth in practice.
 
-- First: promote Pinterest `comparison_lane` via `comparison_or_routine`
-- Second: restore a genuinely publish-safe Pinterest `product_hero` winner with a new vertical asset, so `bb-krem-lehke-sjednoceni` becomes real depth instead of scored-but-fragile depth
-- Third: keep `soft_lifestyle` in rotation only when the topic is materially different from current ready winners
+Third priority is to keep `soft_lifestyle` in rotation without letting it dominate the ready queue. It should remain a complement, not the default winner class.
 
-For TikTok, no major lane shift is needed. The right move is to preserve the current spread by continuing to protect `ugc_like_story` and `voiceover_story`, while treating `voiceover_product_explainer` and `voiceover_comparison` as support formats rather than letting one default template dominate.
+For TikTok, no major lane change is needed. The selector should keep protecting spread across `ugc_like_story`, `voiceover_story`, `voiceover_comparison`, and `voiceover_product_explainer`, with special care not to let `voiceover_product_explainer` become the automatic winner every cycle.
