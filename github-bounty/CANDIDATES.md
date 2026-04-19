@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T03:42:48Z` also fails the reviewer bar. I attacked the top new head, `anthropics/claude-code#43255`, and rejected it before implementation. The issue thread contains a plausible one-line explanation in a built `PermissionManager-*.js` asset, but current public repo inspection still does not expose a clear checked-in source module for the Chrome-extension permission path, the workaround and comments point at approval-mode / Cowork-session behavior rather than one obviously owned CLI wedge, and a later comment says the bug already appears resolved. That makes it hidden-surface plus freshness ambiguity, not a defendable micro bounty. The remaining tails from the same degraded refresh were weaker: `open-jarvis/OpenJarvis#263` is explicit performance work with multiple named causes, and `baekenough/oh-my-customcode#935` is internal scout/control-plane noise, so there is no reason to mine further from this snapshot.
+Snapshot `2026-04-19T03:42:48Z` is fully exhausted. I first rejected `anthropics/claude-code#43255` on hidden-surface plus freshness ambiguity, then attacked the next best new head, `open-jarvis/OpenJarvis#263`, and rejected that before implementation too. Public code confirms two of the issue's complaints are real, specifically serial `discover_engines()` probing and a second full `SystemBuilder(config).build()` inside the scheduler setup, but the issue itself is still a bundled three-part startup-performance program that asks for component reuse, parallel probe behavior plus timeout policy, and async version-checking. That is multi-cause performance work, not one exceptional micro bounty. The remaining tail `baekenough/oh-my-customcode#935` is internal scout/control-plane noise, so there is no reason to mine further from this still-fresh snapshot.
 
 ## Last reviewed candidate
 
@@ -67,6 +67,7 @@ Likely supporting evidence lines:
 ## Current search gap
 
 - The newest refresh again produced weak shortlist heads and the top real item died immediately.
+- `open-jarvis/OpenJarvis#263` is real and repo-owned, but it still fails the bar because the issue itself bundles three separate startup optimizations, each with different implementation and verification needs. Public code confirms the duplicated `SystemBuilder(config).build()` and serial engine discovery, yet that still leaves multi-part performance policy work rather than one narrow micro wedge.
 - `anthropics/claude-code#43255` looked tempting because the issue thread even proposes a tiny permission guard, but the only public anchor is a built `PermissionManager-*.js` artifact, comments widen the behavior across Chrome-extension approval mode and Cowork-session state, and a later commenter says the bug already appears resolved. That is hidden-surface plus stale-build ambiguity, not a fresh repo-owned micro patch.
 - `anthropics/claude-code#50315` is explicitly labeled `invalid`, and the issue body plus screenshots describe Claude web connector behavior rather than a repo-owned CLI/runtime defect.
 - `Forsakringskassan/designsystem#3` is only a Renovate dependency dashboard, so it remains workflow noise rather than a micro-bounty patch target.

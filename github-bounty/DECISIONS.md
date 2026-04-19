@@ -79,6 +79,19 @@
   - Exact rejection reason: hidden extension surface plus stale-build ambiguity. The issue may be real, but the public patch anchor is not strong enough and the thread itself suggests the behavior may already be resolved.
 
 
+- Snapshot `2026-04-19T03:42:48Z` second head
+  - Finder: no rerun was justified because snapshot `2026-04-19T03:42:48Z` was still fresh. After directly rejecting `anthropics/claude-code#43255`, I attacked the next best new head, `open-jarvis/OpenJarvis#263`.
+  - Reviewer: reject before implementation. The issue is real and repo-owned, but the patch economics are wrong for this bar.
+  - Public evidence:
+    - current public `src/openjarvis/cli/serve.py` does call `discover_engines(config)` serially during startup and later performs a second full `SystemBuilder(config).build()` while initializing the agent scheduler
+    - current public `src/openjarvis/engine/_discovery.py` health-checks engines one by one, which supports the reporter's serial-probe complaint
+    - current public `src/openjarvis/cli/_version_check.py` also performs a synchronous networked version check on `serve`, which supports the reporter's third complaint
+    - however, the issue body itself is explicitly a three-part optimization bundle, not one narrow defect: component reuse, parallel probe behavior plus timeout policy, and asynchronous release-check behavior
+    - even the smallest plausible patch would require choosing which sub-problem to solve first and defending partial performance improvement against a bundled issue whose value claim depends on all three changes together
+    - PR collision search was clean, but clean collision status is not enough when the issue is still multi-cause and the requested fix set is broader than a defendable micro wedge
+    - the remaining tail `baekenough/oh-my-customcode#935` is internal scout/control-plane noise and did not justify further mining
+  - Exact rejection reason: real bug, wrong granularity. This is startup-performance program work with multiple coordinated fixes, not a clearly exceptional one-line or one-function micro bounty.
+
 - Snapshot `2026-04-19T03:15:44Z`
   - Finder: no rerun was justified because the snapshot was still fresh. `openclaw/openclaw#68788` remained the top scorer but was already published as PR `#68792`, so I attacked the next best new head instead: `aaddrick/claude-desktop-debian#429`.
   - Reviewer: reject before implementation. The value is real, but the fix shape is not cleanly micro.

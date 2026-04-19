@@ -19,8 +19,10 @@
 - 2026-04-19T03:42:40Z search via gh failed for off-by-one
 
 - Review result: rejected before implementation
-- Reviewed head: `anthropics/claude-code#43255`
-- Why it died: the issue thread contains a plausible tiny permission-guard explanation, but the only public anchor is a built `PermissionManager-*.js` artifact, current public repo inspection did not expose a clearly owned checked-in source module for the Chrome-extension approval path, comments widen the behavior across approval-mode / Cowork-session state, and a later commenter says the bug already appears resolved. That is hidden-surface plus stale-build ambiguity, not a defendable micro bounty.
+- Reviewed heads: `anthropics/claude-code#43255`, then `open-jarvis/OpenJarvis#263`
+- Why they died:
+  - `anthropics/claude-code#43255`: the issue thread contains a plausible tiny permission-guard explanation, but the only public anchor is a built `PermissionManager-*.js` artifact, current public repo inspection did not expose a clearly owned checked-in source module for the Chrome-extension approval path, comments widen the behavior across approval-mode / Cowork-session state, and a later commenter says the bug already appears resolved. That is hidden-surface plus stale-build ambiguity, not a defendable micro bounty.
+  - `open-jarvis/OpenJarvis#263`: current public code supports the complaint, but the issue itself is explicitly a three-part startup-performance bundle that asks for component reuse, parallel probe behavior plus timeout policy, and async version-checking. That is multi-cause performance work, not one exceptional micro wedge.
 
 ## Top Shortlist
 
