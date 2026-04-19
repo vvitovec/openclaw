@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-19 fresh-window defer after `02:15:43Z` suspicious shortlist
+  - Finder: no direct review was justified yet. Snapshot `2026-04-19T02:15:43Z` is still within the 45-minute gate, the run still shows `gh` search degradation, and the new top three are all `anthropics/claude-code` heads that already smell like hidden-surface or wrong-surface ownership.
+  - Reviewer/final-validator stance: do not immediately spend another turn on a fresh suspicious Claude Code cluster when recent history shows repeated hidden-surface false positives. Wait for materially new public evidence or for the snapshot to age out before attacking one head directly.
+  - Exact defer reason: snapshot still fresh, shortlist quality still suspect, and no candidate yet clears the bar strongly enough to justify immediate re-review.
+
 - Snapshot `2026-04-19T02:00:56Z`
   - Finder: refresh was required because snapshot `2026-04-19T01:15:42Z` had aged past the 45-minute gate. This run surfaced `openssl/openssl#30895` as the strongest head because the report is fresh, crisp, and public code quickly narrows the failure to `crypto/evp/exchange.c`.
   - Reviewer: reject before implementation. The scope is micro, but the value and semantic certainty still miss the current bar.
