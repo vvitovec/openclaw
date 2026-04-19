@@ -1,6 +1,8 @@
 # GitHub Micro-Bounty Snapshot
 
-- Generated at: 2026-04-19T00:15:45Z
+- Generated at: 2026-04-19T01:15:42Z
+- Reviewer verdict: REJECT on `multica-ai/multica#1325`
+- Why: the issue immediately widens across four separate blockers, at least two Multica-owned fix surfaces, and external Gemini CLI plus Windows console behavior, so there is no single defendable micro patch.
 - Scout mode: gh-auth
 - Search window start: 2026-03-29
 - Focus topics: ai, llm, agent, agents, mcp, model context protocol, openai, anthropic
@@ -9,36 +11,29 @@
 - Require topic match: false
 - Error count: 1
 - Candidate pool: 52
-- Viable candidates: 4
+- Viable candidates: 10
 - Reviewer-ready candidates: 2
-- Rejected candidates: 48
+- Rejected candidates: 42
 - Shortlist size: 2
 
 ## Search Errors
 
-- 2026-04-19T00:15:33Z search via gh failed for off-by-one
+- 2026-04-19T01:15:33Z search via gh failed for off-by-one
 
 ## Top Shortlist
 
-- llvm/llvm-project — score 166
-  title: [RISCV] `memcpy` to RVV vector crashes
-  url: https://github.com/llvm/llvm-project/issues/192728
-  signals: micro-default
+- multica-ai/multica — score 184
+  title: [Bug] Gemini CLI on Windows unusable out-of-the-box — requires 4 non-obvious workarounds
+  url: https://github.com/multica-ai/multica/issues/1325
+  signals: micro-fallback
+  focus: repo false, org false, topics agent, agents, ai
+  fit: impact 60, change-size 32, merge 28, clarity 18, focus 18
+  repo: 16190 stars, TypeScript, pushed 2026-04-18T15:28:13Z
+  review: rejected, issue body bundles four blockers and public code confirms multiple fix surfaces plus external Gemini/Windows ownership
+- memtomem/memtomem — score 162
+  title: index_path_stream single-file branch bypasses exclude guard (Web UI /api/index/stream)
+  url: https://github.com/memtomem/memtomem/issues/270
+  signals: qol-regression
   focus: repo false, org false, topics ai, mcp
-  fit: impact 44, change-size 32, merge 28, clarity 22, focus 12
-  repo: 37931 stars, LLVM, pushed 2026-04-18T22:10:56Z
-- freeCodeCamp/freeCodeCamp — score 158
-  title: No explanation of default behaviour if no arguments included in toFixed() method
-  url: https://github.com/freeCodeCamp/freeCodeCamp/issues/66991
-  signals: micro-default
-  focus: repo false, org false, topics ai
-  fit: impact 30, change-size 34, merge 28, clarity 32, focus 6
-  repo: 443146 stars, TypeScript, pushed 2026-04-18T20:08:04Z
-
-## Review Verdict
-
-- Reviewed top head only: `llvm/llvm-project#192728`
-- Verdict: reject before implementation
-- Exact reason: wrong scope shape. The issue immediately widened across backends, into shared optimizer/debug-info internals, and also bundled an incorrect warning with the crash.
-- Remaining tail was weaker: `freeCodeCamp/freeCodeCamp#66991` is docs-only drift, not a high-value bug-fix micro bounty.
-- Fresh-window recheck at `2026-04-19T01:00:29Z`, still no change.
+  fit: impact 30, change-size 32, merge 28, clarity 32, focus 12
+  repo: 2 stars, Python, pushed 2026-04-19T01:13:23Z

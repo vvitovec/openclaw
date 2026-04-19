@@ -51,6 +51,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T01:15:42Z`
+  - Finder: refresh was required because snapshot `2026-04-19T00:15:45Z` had aged past the 45-minute gate. This run surfaced `multica-ai/multica#1325` as the strongest head because the issue is fresh, user-visible, and initially sounds like a narrow Gemini-on-Windows compatibility fix.
+  - Reviewer: reject before implementation. The issue widens immediately beyond one repo-owned micro wedge.
+  - Public evidence:
+    - the issue body explicitly documents four separate blockers, not one narrow defect: Gemini subagent tool-policy behavior, detached Windows `node-pty` console attachment failure, Multica `stream-json` terminal-frame parsing, and Windows env inheritance
+    - public repo inspection confirms at least two separate Multica-owned surfaces already, not one: the default Gemini prompt in `server/internal/daemon/prompt.go` and the daemon empty-output path in `server/internal/daemon/daemon.go`
+    - the suggested fixes also split across prompt wording, Windows env injection, stream parser behavior, and docs, which means the solution is ambiguous before any coding starts
+    - part of the failure plainly depends on external Gemini CLI behavior and Windows detached-console semantics, so repo ownership is mixed rather than cleanly local
+    - no open PR collision was found, but lack of collision is not enough when the issue itself is multi-cause and cross-boundary
+    - trailing shortlist item `memtomem/memtomem#270` is lower leverage and does not justify mining further after the top head already failed
+  - Exact rejection reason: fresh snapshot, wrong ownership and scope shape. The top head looks actionable at first, but the public evidence immediately splits it across multiple root causes and multiple fix surfaces, including external Gemini CLI behavior, so uncertainty is too high for a defendable micro-bounty patch.
+
 - 2026-04-19 second fresh-window defer after `00:15:45Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-19T00:15:45Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
   - Reviewer/final-validator stance: do not keep squeezing an exhausted fresh snapshot after the candidates are already dead. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
