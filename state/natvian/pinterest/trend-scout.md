@@ -2,23 +2,25 @@
 
 ## Snapshot
 
-The queue is operationally healthy, but the creative spread is still too narrow and too dependent on repeated selector habits.
+The queue is operationally stable, but the creative mix is still too narrow and too dependent on repeated selector habits.
 
 - 8 total queue items
-- 3 ready to queue
-- 0 needing asset render
+- 2 ready to queue
+- 1 needing asset render
 - 3 blocked by unpublished targets
 - 0 blocked by rate limit
 - 0 blocked by quality review in the summary layer
 - 2 already published
+- 1 pending asset job
 
 Ready items:
 
 - `serum-na-oboci-komu-se-vyplati`
-- `hloubkove-cisteni-bez-agrese`
 - `vanilkova-mlha-kabelka`
 
-That keeps the strongest practical live trio unchanged: brow serum, cleanser, and vanilla mist.
+That makes brow serum and vanilla mist the only truly live next-publish directions right now.
+
+The important operational change is cleanser slipping out of the ready pool and back into pending asset work. It remains one of the best strategic directions because routine-led cleansing is underused, but it is no longer an immediate publish candidate until the new asset lands.
 
 BB cream is still the clearest misleading signal. Queue detail currently shows `render_ready: false`, and it still carries `quality_gate: needs_revision`, low-resolution and non-vertical weakness, plus the stale `Kdy dává bb krém smysl?` question hook. So it remains strategically overrated even when selector scoring keeps it near the top.
 
@@ -34,6 +36,7 @@ The most overused or stale areas right now are:
 
 Current publish blockers shaping the mix:
 
+- `hloubkove-cisteni-bez-agrese` is now in asset-render limbo, which removes the strongest routine-led ready option from the live pool.
 - `jednoducha-rutina-citliva-plet` is blocked by unpublished target, which removes the strongest broader routine expansion path.
 - `bb-krem-vs-makeup` is blocked by unpublished target, so the stronger BB cream comparison route is still unavailable.
 - `prirodni-deodorant-adaptace` is blocked by unpublished target, which limits deodorant follow-up.
@@ -44,30 +47,30 @@ Current publish blockers shaping the mix:
 
 The clearest underused lanes now are:
 
-- **Routine-led cleanser content** built around a concrete use moment, especially evening reset or gentle cleansing without drama.
 - **Problem-solution brow serum content** aimed at a specific frustration, not a broad `komu se vyplatí` explainer.
 - **Utility-led vanilla mist content** tied to handbag, commute, desk, or after-work refresh behavior.
+- **Routine-led cleanser content** built around a concrete use moment, especially evening reset or gentle cleansing without drama, but currently blocked by asset readiness.
 - **Everyday practicality** in general, because the queue still underweights lived usage compared with explainers and template hooks.
 
 Most underused hero-product and angle combinations:
 
-- Cleanser foam as a daily ritual or evening-reset routine step
 - Brow serum as a sparse-brow or overplucked-brow recovery angle
 - Vanilla mist as an always-with-you refresh product
+- Cleanser foam as a daily ritual or evening-reset routine step once asset work clears
 - BB cream only if it moves to direct benefit or low-makeup-day practicality instead of another question hook
 
 ## Recommended Mix
 
 Next 3-5 content directions:
 
-1. **Cleanser foam, evening-reset routine pin**  
-   Best next move because it is ready, fills the biggest routine gap, and adds a real use moment instead of another abstract explainer.
+1. **Brow serum, sparse-brow problem-solution pin**  
+   Best immediate move because it is ready and the current lane is still too broad. Narrowing the pain point gives the queue a more specific, less templated winner.
 
-2. **Brow serum, sparse-brow problem-solution pin**  
-   Keep brow serum active, but narrow it to a more concrete frustration instead of another general `komu se vyplatí` route.
-
-3. **Vanilla mist, handbag or desk-refresh utility pin**  
+2. **Vanilla mist, handbag or desk-refresh utility pin**  
    Push repeat-use practicality instead of another soft editorial mood treatment.
+
+3. **Cleanser foam, evening-reset routine pin once the asset lands**  
+   Keep this high in the queue strategy, but treat it as the next unlock, not as a current ready publish.
 
 4. **Pause further education-card expansion**  
    Do not add more education-card weight until blocked routine content is live or the format mix broadens.
@@ -77,8 +80,8 @@ Next 3-5 content directions:
 
 Recommended next-cycle mix:
 
-- 1 cleanser routine pin
 - 1 brow serum problem-solution pin
 - 1 vanilla mist utility pin
+- 1 cleanser routine pin only after asset readiness returns
 - 0 new education-card additions
 - 0 new question-hook-first BB cream pushes
