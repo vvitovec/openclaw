@@ -7,6 +7,7 @@
    - there is no open PR, soft claim, or merge-collision that makes the effort low leverage
    - local verification is strong enough to justify publishing
 2. Newly shipped proof points:
+   - `openclaw/openclaw#68788` became PR `#68792`
    - `openclaw/openclaw#68101` became PR `#68106`
    - `gastownhall/gastown#3673` became PR `#3674`
    Use them as the positive reference shape:
@@ -14,8 +15,9 @@
    - one micro behavioral fix plus one focused regression test at most
    - immediate operational or user-facing value, not cleanup or policy churn
    - focused repo-level verification that actually ran here
-3. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
-4. Do not touch `gastownhall/gastown#3673` again from the bounty loop unless PR `#3674` gets explicit review feedback that changes the patch.
+3. Do not touch `openclaw/openclaw#68788` again from the bounty loop unless PR `#68792` gets explicit review feedback that changes the patch.
+4. Do not touch `openclaw/openclaw#68101` again from the bounty loop unless PR `#68106` gets explicit review feedback that changes the patch.
+5. Do not touch `gastownhall/gastown#3673` again from the bounty loop unless PR `#3674` gets explicit review feedback that changes the patch.
 5. Snapshot `2026-04-19T02:00:56Z` is now the freshest reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `openssl/openssl#30895` looked like the cleanest head because the issue is fresh, crisp, and public code quickly narrows the failure to `crypto/evp/exchange.c`, but it still died before implementation on value and semantic-certainty gates: the bug is mostly error-typing fidelity for callers rather than an obviously high-value broken workflow, the issue body mentions multiple historical typed outcomes while the confirming comment narrows only one mismatch case, and this refresh was degraded by GitHub secondary rate limiting so the shortlist was not strong enough to justify stretching on a merely decent micro fix. The remaining tails `helix-editor/helix#15654` and `elastic/elasticsearch#146728` were weaker and did not justify mining further.
 6. Snapshot `2026-04-19T01:15:42Z` is now the freshest previously reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `multica-ai/multica#1325` looked like the cleanest head because the issue is fresh and sounds like a narrow Gemini-on-Windows compatibility fix, but it still died immediately on ownership and scope ambiguity: the issue body itself bundles four separate blockers, public repo inspection confirms at least two different Multica-owned fix surfaces (`server/internal/daemon/prompt.go` and `server/internal/daemon/daemon.go`), and part of the failing behavior clearly depends on external Gemini CLI behavior plus Windows detached-console semantics. That is not a defendable micro bounty. The remaining tail `memtomem/memtomem#270` was weaker and did not justify mining further.
 6. Snapshot `2026-04-19T00:15:45Z` is now the freshest previously reviewed snapshot and is exhausted. Do not rerun or mine weaker tails from it. `llvm/llvm-project#192728` looked like the cleanest head because the issue is fresh and has a tiny reproducer, but it still died immediately on scope and blast radius: collaborator follow-up showed the same warning and crash on ARM SVE, the visible stack points into shared `AssignmentTrackingPass` / debug-info internals, and the report also bundles an incorrect fortify warning with the compiler crash. That is not a defendable micro bounty. The remaining tails were weaker and did not justify mining further.

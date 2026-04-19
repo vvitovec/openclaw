@@ -2,6 +2,21 @@
 
 ## Accepted
 
+- openclaw/openclaw #68788
+  - URL: https://github.com/openclaw/openclaw/issues/68788
+  - Finder: fresh shortlist winner from snapshot `2026-04-19T03:00:50Z`. The bug is current, clearly user-visible, and public issue evidence plus current `main` narrow the failure to one local allowlist in `src/process/supervisor/adapters/child.ts`.
+  - Reviewer: survives. Challenge on size, value, issue clarity, repo ownership, merge likelihood, and collision risk all held up. The issue thread was empty, no matching open PR surfaced, and the proposed fix stayed exactly aligned with the named root cause.
+  - Implementer: disposable clone at `/tmp/github-bounty-openclaw-Ua1X9W/repo`, branch `fix/windows-claude-cmd-shim`, commit `dfeec06325`.
+  - Verification:
+    - `corepack pnpm install --frozen-lockfile --ignore-scripts`
+    - `corepack pnpm exec vitest run src/process/supervisor/adapters/child.test.ts src/process/windows-command.test.ts`
+    - result: passed, `2` files and `13` tests green
+  - Final-validator: APPROVE. Diff stayed clearly micro, value is immediate for Windows Claude CLI users, repo ownership is direct, collision search stayed clean, and the PR body explains the fix crisply.
+  - PR:
+    - URL: https://github.com/openclaw/openclaw/pull/68792
+    - Title: `fix(process): shim claude on Windows child spawns`
+  - Exact acceptance reason: exceptional micro-bounty by current standards. One repo-owned Windows spawn bug, one behavior-line fix, one focused regression test, real repo-level verification, and immediate unblock value.
+
 - gastownhall/gastown #3673
   - URL: https://github.com/gastownhall/gastown/issues/3673
   - Finder: fresh shortlist winner from snapshot `2026-04-18T02:02:40Z`. The issue was current, high-impact for autonomous operation, and direct public code inspection quickly collapsed the failing surface to the embedded Claude handoff command template.
