@@ -2,7 +2,7 @@
 
 ## Snapshot
 
-The queue is operationally healthier again, but the creative mix is still too narrow and too dependent on repeatable selector habits.
+The queue is operationally healthy, but the creative mix is still too narrow and too dependent on repeated selector habits.
 
 - 8 total queue items
 - 3 ready to queue
@@ -18,9 +18,9 @@ Ready items:
 - `hloubkove-cisteni-bez-agrese`
 - `vanilkova-mlha-kabelka`
 
-That restores the strongest practical live trio: brow serum, cleanser, and vanilla mist.
+That keeps the strongest practical live trio unchanged: brow serum, cleanser, and vanilla mist.
 
-BB cream is still the main misleading signal. Queue detail now shows `render_ready: true`, but the same stale `Kdy dává bb krém smysl?` question hook is still being selected, while its underlying quality review still carries `needs_revision`, low resolution, and non-vertical weakness. So it remains technically available but strategically overrated.
+BB cream is still the clearest misleading signal. Queue detail currently shows `render_ready: true`, but it also still carries `quality_gate: needs_revision`, low-resolution and non-vertical weakness, and the stale `Kdy dává bb krém smysl?` question hook. So it remains technically available but strategically overrated.
 
 ## Saturation
 
@@ -37,7 +37,7 @@ Current publish blockers shaping the mix:
 - `jednoducha-rutina-citliva-plet` is blocked by unpublished target, which removes the strongest broader routine expansion path.
 - `bb-krem-vs-makeup` is blocked by unpublished target, so the stronger BB cream comparison route is still unavailable.
 - `prirodni-deodorant-adaptace` is blocked by unpublished target, which limits deodorant follow-up.
-- Prompt review is now mostly infrastructure noise, with repeated Gemini `429` failures and no strong new creative pattern beyond the existing vertical / resolution weaknesses.
+- Prompt review is mostly infrastructure noise again, with repeated Gemini `429` failures and no strong new creative signal beyond the existing vertical / resolution weaknesses.
 - BB cream still carries unresolved vertical-format and resolution weakness even though top-level readiness looks better.
 
 ## Underused Lanes
@@ -61,7 +61,7 @@ Most underused hero-product and angle combinations:
 Next 3-5 content directions:
 
 1. **Cleanser foam, evening-reset routine pin**  
-   Best next move because it is ready again, fills the biggest routine gap, and adds a real use moment instead of another abstract explainer.
+   Best next move because it is ready, fills the biggest routine gap, and adds a real use moment instead of another abstract explainer.
 
 2. **Brow serum, sparse-brow problem-solution pin**  
    Keep brow serum active, but narrow it to a more concrete frustration instead of another general `komu se vyplatí` route.
