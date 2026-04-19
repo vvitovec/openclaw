@@ -4,19 +4,21 @@
 
 No implementation-worthy candidate is active right now.
 
+Snapshot `2026-04-19T07:41:03Z` has now produced one publishable result and should be treated as exhausted for new mining unless public review feedback changes the shipped patch. The top scorer `doomemacs/doomemacs#8756` was rejected immediately on focus/value economics, but the next fresh head `paperclipai/paperclip#4020` survived after direct code inspection changed the shape of the problem. The issue body proposed a much larger company-default-workspace feature, yet current public Paperclip code already has fallback workspace resolution in `server/src/services/heartbeat.ts`; the real break was that `realizeExecutionWorkspace` in `server/src/services/workspace-runtime.ts` still unconditionally called `git rev-parse` on the resolved fallback cwd when `workspaceStrategy.type` was `git_worktree`. That collapsed to one repo-owned guard plus one focused regression test in `server/src/__tests__/workspace-runtime.test.ts`, with a clean issue thread and no PR collision. The patch was implemented, validated proportionally, pushed, and published as PR `paperclipai/paperclip#4023`. The remaining fresh shortlist tail `paperclipai/paperclip#4022` did not need to be mined once this snapshot yielded a stronger accepted result.
+
 Snapshot `2026-04-19T07:10:02Z` is now exhausted. I attacked the top believable head, `anthropics/claude-code#50658`, and rejected it before implementation. The issue is fresh and focus-aligned, but it still fails the micro-bounty bar on issue shape and ownership clarity: the body itself explicitly combines two behaviors, silent compaction and draft-text restoration after remount, while public repo inspection in this pass did not quickly expose one clearly owned checked-in TUI source file for either the compaction indicator or prompt-draft replay path. The strongest public anchors were changelog entries about compaction and prompt-input behavior plus related issue references (`#31828`, `#48740`, `#46983`), which is exactly the hidden-surface / multi-layer shape that keeps producing false positives in this repo. The remaining tails are weaker: `garrytan/gstack#1076` is an AI-adjacent CLI crash report whose title already suggests process death and misleading ready-state signaling rather than a one-file repo-owned wedge, and `eclipse-platform/eclipse.platform.swt#3254` is a Win32 test failure in a large upstream UI stack, far outside the current micro-fix economics. So this snapshot does not justify implementation.
 
 ## Last reviewed candidate
 
-- Repo / issue: gastownhall/gastown #3673
-- URL: https://github.com/gastownhall/gastown/issues/3673
-- Finder verdict: top-ranked candidate from snapshot `2026-04-18T02:02:40Z`, and unlike the recent false positives it stayed tightly repo-owned after direct code inspection.
+- Repo / issue: paperclipai/paperclip #4020
+- URL: https://github.com/paperclipai/paperclip/issues/4020
+- Finder verdict: second head from snapshot `2026-04-19T07:41:03Z`, but the first one died on focus/value. This one survived because current public Paperclip code already had fallback workspace resolution, which narrowed the bug from the issue's larger feature request down to one existing execution-path guard.
 - Why it survived review:
-  - the failing surface is the embedded Claude handoff command template at `internal/templates/commands/bodies/handoff.md`
-  - public repo docs for autonomous roles already say agents should execute without waiting, so the confirmation prompt was in direct tension with shipped role behavior
-  - the actual fix stayed micro: remove the redundant prompt and add one focused regression test
-  - no open PR or soft-claim collision was found on `#3673` or the handoff-confirmation path
-- Outcome for this turn: implemented, validated, pushed, and published as PR `#3674`
+  - the failing surface is the unconditional git-worktree path in `server/src/services/workspace-runtime.ts`
+  - public repo code in `server/src/services/heartbeat.ts` already resolves and warns on fallback workspaces, so the issue reduced to one mismatch between workspace resolution and worktree realization rather than a schema/UI feature build
+  - the actual fix stayed micro: skip git-worktree realization when the resolved cwd is not a git checkout, and add one focused regression test
+  - no open PR or soft-claim collision was found on `#4020` or the obvious fallback-worktree phrasing
+- Outcome for this turn: implemented, validated, pushed, and published as PR `#4023`
 
 ## Precise patch sketch
 

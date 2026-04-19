@@ -2,6 +2,23 @@
 
 ## Accepted
 
+- paperclipai/paperclip #4020
+  - URL: https://github.com/paperclipai/paperclip/issues/4020
+  - Finder: refreshed snapshot `2026-04-19T07:41:03Z` first surfaced off-focus `doomemacs/doomemacs#8756`, which died on economics. The next fresh head `paperclipai/paperclip#4020` survived because current public code already contained fallback workspace resolution, which collapsed the issue from a proposed feature build into one repo-owned execution-path mismatch.
+  - Reviewer: survives. Challenge on size, value, issue clarity, repo ownership, merge likelihood, and collision risk all held up. The issue thread was empty, PR collision search was clean, and direct repo inspection narrowed the fault to `server/src/services/workspace-runtime.ts` still calling git-worktree logic on a non-git fallback cwd that had already been accepted by `server/src/services/heartbeat.ts`.
+  - Implementer: disposable clone at `/tmp/github-bounty-paperclip-8fprBC/repo`, branch `fix/fallback-workspace-non-git-worktree`, commit `dd3974d`.
+  - Verification:
+    - `corepack pnpm install --frozen-lockfile --ignore-scripts`
+    - `corepack pnpm exec vitest run server/src/__tests__/workspace-runtime.test.ts`
+    - result: the file-level run exposed two pre-existing environment/tooling failures (`spawn pnpm ENOENT`) in unrelated worktree-provision tests, but the new targeted regression still passed cleanly
+    - `corepack pnpm exec vitest run server/src/__tests__/workspace-runtime.test.ts -t 'falls back to the resolved workspace when git worktree strategy is requested for a non-git cwd'`
+    - result: passed, `1` focused regression test green
+  - Final-validator: APPROVE. Diff stayed clearly micro, value is immediate for projectless or fallback-backed runs that otherwise die with `fatal: not a git repository`, repo ownership is direct, collision search stayed clean, and the PR body explains the behavior change crisply. The unrelated `spawn pnpm ENOENT` failures were pre-existing in another provision path and did not taint the new guarded path or its targeted regression.
+  - PR:
+    - URL: https://github.com/paperclipai/paperclip/pull/4023
+    - Title: `fix(server): skip git worktrees for fallback workspaces`
+  - Exact acceptance reason: exceptional enough by current standards. One repo-owned fallback-path bug, one narrow behavior guard, one focused regression test, a real published PR, and a clear user-facing unblock for company-level issues that already have a resolved fallback workspace.
+
 - openclaw/openclaw #68788
   - URL: https://github.com/openclaw/openclaw/issues/68788
   - Finder: fresh shortlist winner from snapshot `2026-04-19T03:00:50Z`. The bug is current, clearly user-visible, and public issue evidence plus current `main` narrow the failure to one local allowlist in `src/process/supervisor/adapters/child.ts`.

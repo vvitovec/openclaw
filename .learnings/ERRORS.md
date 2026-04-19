@@ -154,3 +154,32 @@ Treat this run as degraded, avoid overtrusting shortlist rankings, and prefer wa
 - See Also: ERR-20260417-002
 
 ---
+## [ERR-20260419-001] github-bounty command assumptions
+
+**Logged**: 2026-04-19T09:45:00+02:00
+**Priority**: medium
+**Status**: pending
+**Area**: infra
+
+### Summary
+A repo edit-and-test command assumed `python` and bare `pnpm` existed, but this host only had `node` and `corepack pnpm` available.
+
+### Error
+```
+/bin/sh: 1: python: not found
+/bin/sh: 76: pnpm: not found
+```
+
+### Context
+- Attempted to patch and test `/tmp/github-bounty-paperclip-8fprBC/repo`
+- Used inline `python` for file editing and plain `pnpm exec vitest`
+- This workspace should prefer `node`/shell tools already on host and `corepack pnpm`
+
+### Suggested Fix
+Use `node -e` or `perl -0pi` for ad hoc file edits and `corepack pnpm ...` for Node package commands.
+
+### Metadata
+- Reproducible: yes
+- Related Files: .learnings/ERRORS.md
+
+---

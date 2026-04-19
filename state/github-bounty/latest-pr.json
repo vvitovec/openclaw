@@ -1,20 +1,21 @@
 {
   "created_by_system": true,
-  "repository": "openclaw/openclaw",
-  "issue_ref": "openclaw/openclaw#68788",
-  "issue_url": "https://github.com/openclaw/openclaw/issues/68788",
-  "pr_number": 68792,
-  "pr_title": "fix(process): shim claude on Windows child spawns",
-  "pr_url": "https://github.com/openclaw/openclaw/pull/68792",
-  "pr_body_summary": "Add `claude` to the Windows `.cmd` shim allowlist in the child supervisor adapter and cover it with a focused regression test so Claude CLI backends stop failing with `spawn claude ENOENT` on Windows.",
+  "repository": "paperclipai/paperclip",
+  "issue_ref": "paperclipai/paperclip#4020",
+  "issue_url": "https://github.com/paperclipai/paperclip/issues/4020",
+  "pr_number": 4023,
+  "pr_title": "fix(server): skip git worktrees for fallback workspaces",
+  "pr_url": "https://github.com/paperclipai/paperclip/pull/4023",
+  "pr_body_summary": "Skips git worktree creation when the resolved workspace cwd is not a git checkout, preserves the existing fallback workspace behavior, and adds a focused regression test for non-git fallback workspaces.",
   "diff_summary": [
-    "Add `claude` to the Windows child-adapter cmd shim allowlist.",
-    "Add a focused regression test asserting Windows child spawns rewrite `claude` to `claude.cmd`."
+    "Guard `realizeExecutionWorkspace` so `git_worktree` strategy falls back to the resolved workspace when `baseCwd` is not a git checkout",
+    "Emit a workspace warning instead of letting `git rev-parse` fail with `fatal: not a git repository`",
+    "Add one regression test covering non-git fallback workspaces"
   ],
   "why_high_value": [
-    "Unblocks the Claude CLI provider on Windows before any fallback attempt fails.",
-    "Fix surface is one local behavior line plus one focused regression test.",
-    "Repo ownership and failure mode are both explicit in public issue evidence and current code."
+    "Fixes an immediate run-killing failure for company-level or fallback-backed issues",
+    "Collapses to one repo-owned execution-path mismatch between heartbeat workspace resolution and worktree realization",
+    "Patch stays micro and directly verified with a focused regression test"
   ],
   "validation_verdict": "APPROVE"
 }
