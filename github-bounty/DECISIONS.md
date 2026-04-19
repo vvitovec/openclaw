@@ -66,6 +66,11 @@
 
 ## Rejected
 
+- 2026-04-19 fresh-window defer after `07:10:02Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-19T07:10:02Z` is still the current reviewed snapshot, its strongest believable head has already been directly invalidated, and the remaining tails are weaker with worse patch economics.
+  - Reviewer/final-validator stance: do not mine weaker tails from an already exhausted fresh snapshot just to create motion. `garrytan/gstack#1076` still smells like misleading ready-state signaling plus hard process death rather than one tiny repo-owned wedge, and `eclipse-platform/eclipse.platform.swt#3254` is still a large-surface upstream Win32 test failure.
+  - Exact defer reason: current snapshot still fresh enough for this turn, already exhausted at the top, and no remaining candidate beats the current micro-bounty bar.
+
 - Snapshot `2026-04-19T07:10:02Z`
   - Finder: refresh was required because the prior snapshot had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `anthropics/claude-code#50658`.
   - Reviewer: reject before implementation. The issue is fresh and focus-aligned, but it still fails issue-shape and ownership-clarity gates.
