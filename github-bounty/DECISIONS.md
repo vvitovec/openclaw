@@ -66,6 +66,17 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T03:15:44Z`
+  - Finder: no rerun was justified because the snapshot was still fresh. `openclaw/openclaw#68788` remained the top scorer but was already published as PR `#68792`, so I attacked the next best new head instead: `aaddrick/claude-desktop-debian#429`.
+  - Reviewer: reject before implementation. The value is real, but the fix shape is not cleanly micro.
+  - Public evidence:
+    - the issue is current and concrete, but the body itself proposes multiple materially different fix directions: warning counter plus hard fail, expected-count gate, GitHub Actions annotation changes, or a strict-mode flag
+    - current public `build.sh` shows the warn-and-continue pattern is not one isolated line, it is spread across many patch points and a large shared `patch_cowork_linux()` Node patch framework with multiple `WARNING:` fallbacks and one coarse `patchCount` summary
+    - the automated triage comment says the fix should make patch failures fatal, but even that still implies shared policy across multiple patch functions rather than one tiny local wedge with obvious low blast radius
+    - PR collision search was clean, but clean collision status is not enough when the actual implementation choice still spans shell behavior, Node patch helpers, and CI signaling semantics
+    - the remaining fresh tail `anthropics/claude-code#50609` is weaker and more likely another ownership or installation-surface trap, so there was no reason to mine further once the best new head already failed on scope shape
+  - Exact rejection reason: high-value, wrong scope. This is a shared patch-framework hardening issue, not a clearly defendable one-line or one-function micro bounty.
+
 - 2026-04-19 second fresh-window defer after `02:15:43Z` suspicious shortlist
   - Finder: no rerun or direct review was justified. Snapshot `2026-04-19T02:15:43Z` was still within the 45-minute gate, the run still showed `gh` search degradation, and the suspicious Claude Code cluster had not gained any materially new public evidence.
   - Reviewer/final-validator stance: do not reopen a fresh suspicious cluster just to produce output. There is still no candidate strong enough to justify another immediate direct review.
