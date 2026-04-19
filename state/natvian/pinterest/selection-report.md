@@ -2,7 +2,7 @@
 
 ## Winners
 
-TikTok winners are still diverse enough. The strongest visible mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so the channel keeps a real spread across explainer, comparison, and softer story-led formats. Published winners also confirm both `product_hero_lane` and `comparison_lane` already produce usable outputs.
+TikTok winners are still diverse enough. The strongest visible mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so the channel keeps real range across explainer, comparison, and softer story-led formats. Published winners also confirm both `product_hero_lane` and `comparison_lane` already produce usable outputs.
 
 Pinterest is less healthy in practice. The scored surface looks broad because it includes `product_hero`, `comparison_or_routine`, `soft_lifestyle`, and `education_card`, and published history includes both `product_hero` and `comparison_or_routine`. But the actually ready pool is narrower than that summary implies. Two of the three ready IDs, `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`, lean `soft_lifestyle`. The third, `hloubkove-cisteni-bez-agrese`, is only conditionally usable because the workflow explicitly says not to retry it unchanged while `deodorant-bezna-chyba` is still inside the duplicate window. So Pinterest is diverse at the scoring layer, but not diverse enough at the true next-publish layer.
 
