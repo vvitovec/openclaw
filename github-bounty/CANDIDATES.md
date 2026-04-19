@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T04:20:46Z` is now exhausted. I attacked the top believable head, `anthropics/claude-code#50632`, and rejected it before implementation. The issue body is crisp and the proposed fix shape sounds tiny, but current public repo inspection still does not expose any checked-in bubblewrap launcher or sandbox-bind source that contains the reported `/opt/cuda*` or `/opt/rocm*` paths, `--bind` calls, or `bwrap` setup logic. That fails the repo-ownership gate immediately: the public symptom may be real, but the patch anchor is still hidden. The only other shortlist item, `fitlab-ai/agent-infra#190`, is weaker and lower-value than the failed head, so there is no reason to mine further from this snapshot.
+Snapshot `2026-04-19T05:00:45Z` is now exhausted. I attacked the top believable head, `highesttt/matrix-line-messenger#121`, and rejected it before implementation. The issue is real and current, but it explicitly bundles two distinct decryption failures with multiple valid fix shapes: missing sender peer keys in group-message retry flow, and nondeterministic peer-key parsing for some 1:1 messages. The proposed remedies also split across targeted sender-key fetch, new batch prefetch support, stricter key registration, and parser narrowing. That is multi-cause crypto/session recovery work, not one exceptional micro bounty. The remaining shortlist tails are AdGuard filter reports, which are off-focus and weaker than the failed head, so there is no reason to mine further from this snapshot.
 
 ## Last reviewed candidate
 

@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T05:00:45Z`
+  - Finder: refresh was required because snapshot `2026-04-19T04:20:46Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was `highesttt/matrix-line-messenger#121`.
+  - Reviewer: reject before implementation. The issue is real, but it fails the micro-scope and solution-ambiguity gates immediately.
+  - Public evidence:
+    - the issue body itself names two distinct root causes, not one narrow defect: missing sender peer keys for some group messages, and malformed peer-key parsing for some 1:1 messages
+    - the first failure already presents at least two materially different fix paths, either targeted `ensurePeerKeyByID(...)` retry behavior or implementing startup `getLastE2EEPublicKeys(chatMid)` prefetch like the Chrome extension
+    - the second failure points at a separate parser/validation surface in `parseE2EEPublicKey` and `RegisterPeerPublicKey`, which is independent from the missing-sender-key retry path
+    - disposable public clone inspection confirms the repo contains E2EE/Olm code, but that only reinforces that this is crypto/session correctness work spanning more than one owned surface rather than one tiny local wedge
+    - PR collision search was clean, but clean collision status is irrelevant when the issue still bundles multiple root causes and multiple valid remedies
+    - the remaining shortlist tails are off-focus AdGuard filter reports and are weaker than the failed head, so there was no reason to mine further
+  - Exact rejection reason: real bug, wrong granularity. This is multi-cause E2EE recovery work with several plausible fix shapes, not a defendable one-line or one-function micro bounty.
+
 - 2026-04-19 fresh-window defer after `04:20:46Z` exhaustion
   - Finder: no rerun or new review was justified. Snapshot `2026-04-19T04:20:46Z` is still within the 45-minute gate, its strongest believable head has already been directly invalidated, and the only remaining shortlist tail `fitlab-ai/agent-infra#190` is weaker and lower-value than the failed head.
   - Reviewer/final-validator stance: do not mine a weaker tail from an already exhausted fresh snapshot just to create activity. There is still no candidate in this snapshot strong enough to justify implementation.
