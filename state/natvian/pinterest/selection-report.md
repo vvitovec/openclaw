@@ -2,19 +2,19 @@
 
 ## Winners
 
-TikTok winners are still diverse enough. The strongest visible mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so the channel still has range across explainer, comparison, and softer story-led creative. Published history also confirms both `product_hero_lane` and `comparison_lane` already produce usable winners.
+TikTok winners are still diverse enough. The strongest visible mix spans `ugc_like_story`, `voiceover_product_explainer`, `voiceover_comparison`, and `voiceover_story`, so the channel still has a healthy spread across explainer, comparison, and softer story-led formats. Published winners also confirm both `product_hero_lane` and `comparison_lane` already convert into usable winners.
 
-Pinterest is less healthy. The scored winner surface looks broad because it includes `product_hero`, `comparison_or_routine`, `soft_lifestyle`, and `education_card`, and published history includes both `product_hero` and `comparison_or_routine`. But the practically ready pool is narrower than that. Two of the three ready IDs, `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`, lean `soft_lifestyle`. The third ready ID, `hloubkove-cisteni-bez-agrese`, is tactically weak because the workflow explicitly says not to retry it unchanged while `deodorant-bezna-chyba` is still inside the duplicate window. So Pinterest is diverse in theory, but not diverse enough at the true next-publish layer.
+Pinterest is less healthy in practice. The scored surface looks broad because it includes `product_hero`, `comparison_or_routine`, `soft_lifestyle`, and `education_card`, and published history includes both `product_hero` and `comparison_or_routine`. But the actually ready pool is weaker than that summary implies. Two of the three ready IDs, `serum-na-oboci-komu-se-vyplati` and `vanilkova-mlha-kabelka`, lean `soft_lifestyle`. The third, `hloubkove-cisteni-bez-agrese`, is only conditionally usable because the workflow explicitly says not to retry it unchanged while `deodorant-bezna-chyba` is still inside the duplicate window. So Pinterest is diverse at the scoring layer, but not diverse enough at the true next-publish layer.
 
 ## Weak Spots
 
 Candidate selection is still too narrow on the Pinterest side.
 
-The lane map is balanced structurally, but not operationally. `education_card` looks stronger in the factory than it is in practice because multiple education entries are still blocked by unpublished targets. `product_hero` is also overstated by scoring because `bb-krem-lehke-sjednoceni` remains asset-fragile. Its saved review still shows the active Pinterest source is square and too low-resolution, so it is not dependable next-cycle depth even though it remains a strong concept.
+The lane map is balanced structurally, but usable depth is not. `education_card` looks stronger in the factory counts than it is operationally because multiple education items remain blocked by unpublished targets. `product_hero` is also overstated by score because `bb-krem-lehke-sjednoceni` remains asset-fragile. Its active Pinterest source still reviews as square and too low-resolution, so it does not function as dependable next-cycle depth even though the concept itself is strong.
 
 That leaves Pinterest leaning too heavily on `soft_lifestyle` as the cleanest ready class, while more commercial winner types are either blocked, tactically constrained, or still dependent on better assets. In short, concept generation is broad enough, but practical selector depth is still narrow.
 
-TikTok is healthier, but there is still one obvious drift risk. `voiceover_product_explainer` remains the safest default because it fits strong product pages, stable assets, and clear hook structure. If the selector stops defending variety, TikTok could drift toward that default.
+TikTok is healthier, but there is still one clear drift risk. `voiceover_product_explainer` remains the safest default because it fits strong product pages, stable assets, and a reliable hook structure. If the selector stops actively defending variety, TikTok could drift toward that default.
 
 ## Next Candidate Upgrades
 
