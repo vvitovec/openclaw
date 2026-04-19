@@ -1,0 +1,765 @@
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:12 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::dkvw4-1776387672923-fd56c0c7374f
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:12 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::wcs6c-1776387672954-da0b28636c91
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:12 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::l7v2w-1776387672970-7cfadf20c1e2
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ldnk8-1776387673012-640992f2ca8b
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::p9znk-1776387673028-53d7ad38827a
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::75zd7-1776387673062-0a59ed91d86e
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ldnk8-1776387673078-cb58f9b00d53
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ssngb-1776387673114-bf3d0ebf0539
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::8bfjv-1776387673131-9add04b31af7
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::z2mr5-1776387673189-7c26cbe2cdf5
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::5nf9s-1776387673206-759776e6882f
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ktz96-1776387673245-6b7af482c8ba
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::z2mr5-1776387673262-332f3efe5b5d
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::8bfjv-1776387673296-ff95665aea25
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::28pcv-1776387673310-6ae8c18103a6
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::28pcv-1776387673354-76921ed69186
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::mmlx5-1776387673368-0881afb60b80
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::5nf9s-1776387673400-da2036660126
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::jw9p4-1776387673417-eca62f612dbd
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::8bfjv-1776387673453-f813c8cc29c2
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776387673467-7cadacc924c2
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::xf74d-1776387673504-6ceaf215b805
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::28pcv-1776387673520-3ba9b80904fa
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::gx6ng-1776387673552-227e108e1a90
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::gx6ng-1776387673569-23277eaec1a5
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ptgf9-1776387673602-12d15cc7cc5d
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::5pfft-1776387673619-51ac83a9323a
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::5pfft-1776387673649-3da5bbcdd65b
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776387673662-9106b3a55312
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776387673688-0db4b60533b5
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776387673704-16964188ce19
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776387673736-8f8c8db5b46c
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::6pn5d-1776387673792-cf76aa4cb9f2
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::8kb8l-1776387673851-cad206c5b6be
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::gx6ng-1776387673867-70327cebf253
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776387673894-b782a1a59baf
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::fppnw-1776387673912-a32fd7fbe94a
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::fppnw-1776387673956-f91be1a505f0
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:13 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::z2mr5-1776387673972-0e5414512ef2
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::8wnq6-1776387674005-7b665a9c1653
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::2z7jw-1776387674021-0e15bd8e5afc
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::nptlr-1776387674061-8e8ff0f75833
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::z2mr5-1776387674076-d0b29ea43897
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::z2mr5-1776387674108-e096c036eb0f
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::98qkm-1776387674122-5105a66e00ad
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::5r4rg-1776387674152-ca7844719208
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::5r4rg-1776387674170-1bd6e08186b3
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::v4jwq-1776387674202-eee14179962d
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ldnk8-1776387674218-f60e14892880
+
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /cs/aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-pro-realitni-maklere
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::dkvw4-1776387674245-92ef991a503e
+
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:14 GMT
+location: /aml-pro-realitni-maklere
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::dkvw4-1776387674259-c0a4c96805d4
+

@@ -1,0 +1,15 @@
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:20:50 GMT
+location: /cs/aml-software
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-software
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::blqtg-1776388850206-fddf8a6560e8
+

@@ -1,0 +1,15 @@
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:40:54 GMT
+location: /cs/aml-kontrola-klienta
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-kontrola-klienta
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::4wwsc-1776390054166-06aa7f26900b
+

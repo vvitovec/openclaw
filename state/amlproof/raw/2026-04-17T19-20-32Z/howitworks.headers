@@ -1,0 +1,21 @@
+HTTP/2 200 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Fri, 17 Apr 2026 19:20:33 GMT
+link: <https://amlbasic.com/howitworks>; rel="alternate"; hreflang="cs", <https://amlbasic.localhost/howitworks>; rel="alternate"; hreflang="cs", <https://amlproof.ai/howitworks>; rel="alternate"; hreflang="cs", <https://localhost/howitworks>; rel="alternate"; hreflang="cs", <https://amlproof.ai/en/howitworks>; rel="alternate"; hreflang="en", <https://localhost/en/howitworks>; rel="alternate"; hreflang="en"
+link: <https://hebbkx1anhila5yf.public.blob.vercel-storage.com/727a6b28-26c7-4539-9546-9cacbd60865e-CA0Njotugmrp6VOpP8oPCbk8orXZsv.jpg>; rel=preload; as="image"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=en; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-matched-path: /[locale]/howitworks
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: fra1::iad1::nqxbx-1776453633134-7ea78112a479
+

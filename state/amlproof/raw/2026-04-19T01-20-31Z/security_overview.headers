@@ -1,0 +1,20 @@
+HTTP/2 200 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Sun, 19 Apr 2026 01:20:33 GMT
+link: <https://amlbasic.com/security_overview>; rel="alternate"; hreflang="cs", <https://amlbasic.localhost/security_overview>; rel="alternate"; hreflang="cs", <https://amlproof.ai/security_overview>; rel="alternate"; hreflang="cs", <https://localhost/security_overview>; rel="alternate"; hreflang="cs", <https://amlproof.ai/en/security_overview>; rel="alternate"; hreflang="en", <https://localhost/en/security_overview>; rel="alternate"; hreflang="en"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-matched-path: /[locale]/security_overview
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: fra1::iad1::cf2wx-1776561632988-af51898098f2
+

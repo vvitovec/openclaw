@@ -1,0 +1,10 @@
+HTTP/2 308 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 06:20:46 GMT
+location: /client-form
+refresh: 0;url=/client-form
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-id: fra1::2nwnr-1776406846420-1909d5c227ae
+

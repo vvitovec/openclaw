@@ -1,0 +1,21 @@
+HTTP/2 404 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Fri, 17 Apr 2026 01:20:51 GMT
+link: <https://amlbasic.com/aml-identifikace>; rel="alternate"; hreflang="cs", <https://amlbasic.localhost/aml-identifikace>; rel="alternate"; hreflang="cs", <https://amlproof.ai/aml-identifikace>; rel="alternate"; hreflang="cs", <https://localhost/aml-identifikace>; rel="alternate"; hreflang="cs", <https://amlproof.ai/en/aml-identifikace>; rel="alternate"; hreflang="en", <https://localhost/en/aml-identifikace>; rel="alternate"; hreflang="en"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=en; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-matched-path: /_not-found
+x-next-error-status: 404
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: fra1::iad1::sxpds-1776388851171-02768f4ff524
+

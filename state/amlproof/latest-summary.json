@@ -1,0 +1,46 @@
+{
+  "generated_at": "2026-04-19T07:40:43Z",
+  "run_dir": "/home/viktoor/.openclaw/workspace/state/amlproof/raw/2026-04-19T07-40-38Z",
+  "pages": {
+    "home": {
+      "title": "AML Compliance Software for Obliged Entities – Client Identification, PEP Checks &amp; Sanctions | AML PROOF | AML PROOF",
+      "description": "Meet your AML obligations effortlessly. Automated client identification (KYC), politically exposed persons (PEP) checks, sanctions screening, risk assessment, and regulatory reporting. Try it free."
+    },
+    "howitworks": {
+      "title": "How to Meet AML Obligations – 4-Step Guide | AML PROOF | AML PROOF",
+      "description": "How does AML compliance work in practice? See how AML PROOF automates 4 key steps: assessment, obliged entity profile, client verification (KYC/PEP/sanctions), and ongoing monitoring.",
+      "four_step_process": [
+        "Assessment",
+        "OE Profile",
+        "Verification",
+        "Monitoring"
+      ]
+    },
+    "data_processing": {
+      "title": "Data Processing | AML PROOF | AML PROOF",
+      "html_lang": "en"
+    }
+  },
+  "stack": {
+    "nextjs": false,
+    "vercel": false,
+    "sentry": false,
+    "google_analytics": false,
+    "synthesia_embed": false
+  },
+  "product_signals": {
+    "multitenant": false,
+    "roles": false,
+    "credits_and_subscription": false,
+    "two_identity_documents": false,
+    "microtransfer_verification": false
+  },
+  "vendor_signals": {
+    "opensanctions": false,
+    "google_gemini": false,
+    "local_sanctions_search_claim": false
+  },
+  "issues": {
+    "data_processing_en_page_has_cs_lang": false
+  }
+}

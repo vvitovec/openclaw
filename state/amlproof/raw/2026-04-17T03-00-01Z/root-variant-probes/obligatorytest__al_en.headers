@@ -1,0 +1,14 @@
+HTTP/2 307 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 03:00:56 GMT
+location: /en/obligatorytest
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::l7v2w-1776394856636-4ed8582a5617
+

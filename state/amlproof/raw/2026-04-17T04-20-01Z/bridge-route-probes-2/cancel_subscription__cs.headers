@@ -1,0 +1,14 @@
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 05:00:49 GMT
+location: /cs/login?callbackUrl=%2Fcs%2Fcancel_subscription
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::b6tp4-1776402049795-6e94f6a5d36b
+

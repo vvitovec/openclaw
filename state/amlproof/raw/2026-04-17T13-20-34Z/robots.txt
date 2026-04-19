@@ -1,0 +1,92 @@
+# Allow all crawlers
+User-agent: *
+Allow: /
+
+# Allow blog pages for SEO
+Allow: /blog
+Allow: /en/blog
+Allow: /cs/blog
+
+# Allow SEO landing pages — must be BEFORE the /aml Disallow rules
+# robots.txt uses prefix matching: Disallow /cs/aml would block ALL /cs/aml-* paths
+Allow: /cs/aml-software
+Allow: /en/aml-software
+Allow: /cs/aml-zakon
+Allow: /en/aml-zakon
+Allow: /cs/aml-kontrola-klienta
+Allow: /en/aml-kontrola-klienta
+Allow: /cs/aml-identifikace
+Allow: /en/aml-identifikace
+Allow: /cs/aml-dotaznik
+Allow: /en/aml-dotaznik
+Allow: /cs/aml-formular
+Allow: /en/aml-formular
+Allow: /cs/aml-reseni
+Allow: /en/aml-reseni
+Allow: /cs/aml-pro-realitni-maklere
+Allow: /en/aml-pro-realitni-maklere
+Allow: /cs/aml-pro-ucetni
+Allow: /en/aml-pro-ucetni
+Allow: /cs/aml-pro-advokatni-kancelare
+Allow: /en/aml-pro-advokatni-kancelare
+
+# Disallow admin and user-specific pages (both locales)
+Disallow: /en/oe_profile
+Disallow: /cs/oe_profile
+Disallow: /en/oe_aml_policy
+Disallow: /cs/oe_aml_policy
+Disallow: /en/oe_bwra
+Disallow: /cs/oe_bwra
+Disallow: /en/oe_cdd_kyc
+Disallow: /cs/oe_cdd_kyc
+Disallow: /en/oe_mlro
+Disallow: /cs/oe_mlro
+Disallow: /en/oe_outsourcing
+Disallow: /cs/oe_outsourcing
+Disallow: /en/oe_risk_apetite
+Disallow: /cs/oe_risk_apetite
+Disallow: /en/oe_str_sar
+Disallow: /cs/oe_str_sar
+Disallow: /en/oe_training
+Disallow: /cs/oe_training
+Disallow: /en/oe_internal_policy
+Disallow: /cs/oe_internal_policy
+Disallow: /en/new_case
+Disallow: /cs/new_case
+Disallow: /en/old_cases
+Disallow: /cs/old_cases
+Disallow: /en/aml
+Disallow: /cs/aml
+Disallow: /en/account
+Disallow: /cs/account
+Disallow: /en/cancel_subscription
+Disallow: /cs/cancel_subscription
+Disallow: /en/client-form
+Disallow: /cs/client-form
+Disallow: /en/kyc-complete
+Disallow: /cs/kyc-complete
+Disallow: /en/continue
+Disallow: /cs/continue
+Disallow: /en/dev
+Disallow: /cs/dev
+Disallow: /en/dev-test
+Disallow: /cs/dev-test
+Disallow: /en/launch
+Disallow: /cs/launch
+Disallow: /en/launch-v1-92c3-0299-7c18-7eef
+Disallow: /cs/launch-v1-92c3-0299-7c18-7eef
+Disallow: /en/obliged_entity
+Disallow: /cs/obliged_entity
+Disallow: /en/demo-micro-transfer
+Disallow: /cs/demo-micro-transfer
+Disallow: /en/training
+Disallow: /cs/training
+Disallow: /en/training_modules
+Disallow: /cs/training_modules
+Disallow: /en/report
+Disallow: /cs/report
+Disallow: /aml_policy
+Disallow: /admin
+
+# Sitemap location
+Sitemap: https://amlproof.ai/sitemap.xml

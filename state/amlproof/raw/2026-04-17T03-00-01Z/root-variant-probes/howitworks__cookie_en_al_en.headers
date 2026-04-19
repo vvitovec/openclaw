@@ -1,0 +1,14 @@
+HTTP/2 307 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 03:01:00 GMT
+location: /en/howitworks
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ms87q-1776394860160-685bbf97bc6a
+

@@ -1,0 +1,21 @@
+HTTP/2 200 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Fri, 17 Apr 2026 12:40:38 GMT
+link: <https://amlbasic.com/about_us>; rel="alternate"; hreflang="cs", <https://amlbasic.localhost/about_us>; rel="alternate"; hreflang="cs", <https://amlproof.ai/about_us>; rel="alternate"; hreflang="cs", <https://localhost/about_us>; rel="alternate"; hreflang="cs", <https://amlproof.ai/en/about_us>; rel="alternate"; hreflang="en", <https://localhost/en/about_us>; rel="alternate"; hreflang="en"
+link: </images/team/petr.jpg>; rel=preload; as="image", </images/team/pavel.jpg>; rel=preload; as="image"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-matched-path: /[locale]/about_us
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: fra1::iad1::gw4qn-1776429638429-233bab233b08
+

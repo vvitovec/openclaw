@@ -1,0 +1,14 @@
+HTTP/2 307 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 03:20:47 GMT
+location: /en/contact
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::68zb4-1776396047511-5e0a85042c0d
+

@@ -1,0 +1,42 @@
+INTERESTING_URLS
+https://amlproof.ai
+https://amlproof.ai/\u003c/strong\u003e
+https://amlproof.ai/cs
+https://amlproof.ai/cs\
+https://amlproof.ai/en
+https://amlproof.ai/en/client-form
+https://amlproof.ai/en/pricing_terms
+https://amlproof.ai/en/pricing_terms\
+https://amlproof.ai/en\
+https://amlproof.ai/images/ENG.jpg?v=3
+https://amlproof.ai/images/ENG.jpg?v=3\
+https://amlproof.ai/images/aml-proof-logo.png
+https://amlproof.ai/images/aml-proof-logo.png\
+https://amlproof.ai\
+https://www.linkedin.com/company/amlproof
+https://www.linkedin.com/company/amlproof\
+
+SNIPS
+__PAGE__: orm\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"(proof)\",{\"children\":[[\"locale\",\"en\",\"d\"],{\"children\":[\"client-form\",{\"children\":[\"__PAGE__\",{}]}]}]}]},\"$undefined\",\"$undefined\",true],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/8b46a4e1281e9387.css?dpl=dpl_6W6s5VreCSSi7uLWVF5gTfCT8JjU\",\"prece
+---
+verification: ervices","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"KYC & Customer Due Diligence","description":"Automated identification and verification of clients, including PEP and sanctions screening."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Risk Assessment & BWRA","description":"Business-wide and customer-level risk assessment with automated scoring."}},
+---
+verification: usinessApplication","applicationSubCategory":"Compliance Software","operatingSystem":"Web","inLanguage":["en","cs"],"featureList":["Customer identification and verification (client identification and control)","Real-time PEP screening and sanctions checks","Automated customer risk assessment (BWRA/CRA)","Enhanced Due Diligence (EDD)","Contact Person (FAÚ) management and internal AML policy","Autom
+---
+verification: nt\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"KYC \u0026 Customer Due Diligence\",\"description\":\"Automated identification and verification of clients, including PEP and sanctions screening.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Risk Assessment \u0026 BWRA\",\"description\":\"Business-wide and customer-level risk assessment with
+---
+verification: \",\"applicationSubCategory\":\"Compliance Software\",\"operatingSystem\":\"Web\",\"inLanguage\":[\"en\",\"cs\"],\"featureList\":[\"Customer identification and verification (client identification and control)\",\"Real-time PEP screening and sanctions checks\",\"Automated customer risk assessment (BWRA/CRA)\",\"Enhanced Due Diligence (EDD)\",\"Contact Person (FAÚ) management and internal AML policy
+---
+verification: stepTitles\":{\"type\":\"Select Client Type\",\"details\":\"Personal \u0026 Contact Information\",\"attorney\":\"Attorney/Agent Details\",\"verify\":\"Identity Verification\",\"docs\":\"Identification Documents\",\"sof\":\"Source of Funds \u0026 Wealth\",\"review\":\"Review \u0026 Submit\"},\"step3\":{\"attorneyDescription\":\"Enter the details of the legal representative or agent representing you
+---
+verification: agent representing you.\",\"noAttorneyDetails\":\"You are acting in person or as an authorized signatory. No additional details required.\"},\"step5\":{\"remoteVerificationTitle\":\"Remote verification\",\"remoteVerificationDescription\":\"Make a refundable micro-transfer as instructed below to verify your identity. The payment will be refunded after verification.\",\"remoteVerificationImportant\"
+---
+verification: oAttorneyDetails\":\"You are acting in person or as an authorized signatory. No additional details required.\"},\"step5\":{\"remoteVerificationTitle\":\"Remote verification\",\"remoteVerificationDescription\":\"Make a refundable micro-transfer as instructed below to verify your identity. The payment will be refunded after verification.\",\"remoteVerificationImportant\":\"Important: The micro-trans
+---
+verification: u are acting in person or as an authorized signatory. No additional details required.\"},\"step5\":{\"remoteVerificationTitle\":\"Remote verification\",\"remoteVerificationDescription\":\"Make a refundable micro-transfer as instructed below to verify your identity. The payment will be refunded after verification.\",\"remoteVerificationImportant\":\"Important: The micro-transfer must be sent from y
+---
+verification: fication\",\"remoteVerificationDescription\":\"Make a refundable micro-transfer as instructed below to verify your identity. The payment will be refunded after verification.\",\"remoteVerificationImportant\":\"Important: The micro-transfer must be sent from your personal account in your name.\",\"manualVerificationBannerTitle\":\"Cannot make the micro-transfer?\",\"cannotDoMicroTransferLabel\":\"I
+---
+verification: icationDescription\":\"Make a refundable micro-transfer as instructed below to verify your identity. The payment will be refunded after verification.\",\"remoteVerificationImportant\":\"Important: The micro-transfer must be sent from your personal account in your name.\",\"manualVerificationBannerTitle\":\"Cannot make the micro-transfer?\",\"cannotDoMicroTransferLabel\":\"I cannot make the micro-t
+---
+verification:  refunded after verification.\",\"remoteVerificationImportant\":\"Important: The micro-transfer must be sent from your personal account in your name.\",\"manualVerificationBannerTitle\":\"Cannot make the micro-transfer?\",\"cannotDoMicroTransferLabel\":\"I cannot make the micro-transfer (my identity will be verified by the Designated Person)\",\"microTransferQRTitle\":\"QR code for 1 CZK payment\"

@@ -1,0 +1,20 @@
+HTTP/2 200 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Fri, 17 Apr 2026 06:40:05 GMT
+link: <https://amlbasic.com/obligatorytest>; rel="alternate"; hreflang="cs", <https://amlbasic.localhost/obligatorytest>; rel="alternate"; hreflang="cs", <https://amlproof.ai/obligatorytest>; rel="alternate"; hreflang="cs", <https://localhost/obligatorytest>; rel="alternate"; hreflang="cs", <https://amlproof.ai/en/obligatorytest>; rel="alternate"; hreflang="en", <https://localhost/en/obligatorytest>; rel="alternate"; hreflang="en"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-matched-path: /[locale]/obligatorytest
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: fra1::iad1::n726x-1776408005569-0d975416e794
+

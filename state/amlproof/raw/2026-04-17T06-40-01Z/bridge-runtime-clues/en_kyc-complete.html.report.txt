@@ -1,0 +1,46 @@
+INTERESTING_URLS
+/_next/image?url=%2Fimages%2Faml-proof-logo-white.png&amp
+/_next/image?url=%2Fimages%2Faml-proof-logo.png&amp
+https://amlproof.ai
+https://amlproof.ai/\u003c/strong\u003e
+https://amlproof.ai/cs
+https://amlproof.ai/cs\
+https://amlproof.ai/en
+https://amlproof.ai/en/kyc-complete
+https://amlproof.ai/en/pricing_terms
+https://amlproof.ai/en/pricing_terms\
+https://amlproof.ai/en\
+https://amlproof.ai/images/ENG.jpg?v=3
+https://amlproof.ai/images/ENG.jpg?v=3\
+https://amlproof.ai/images/aml-proof-logo.png
+https://amlproof.ai/images/aml-proof-logo.png\
+https://amlproof.ai\
+https://www.instagram.com/amlproof
+https://www.linkedin.com/company/aml-proof/?viewAsMember=true
+https://www.linkedin.com/company/amlproof
+https://www.linkedin.com/company/amlproof\
+
+SNIPS
+__PAGE__: te\"],\"q\":\"\",\"i\":false,\"f\":[[[\"\",{\"children\":[\"(proof)\",{\"children\":[[\"locale\",\"en\",\"d\"],{\"children\":[\"kyc-complete\",{\"children\":[\"__PAGE__\",{}]}]}]}]},\"$undefined\",\"$undefined\",true],[[\"$\",\"$1\",\"c\",{\"children\":[[[\"$\",\"link\",\"0\",{\"rel\":\"stylesheet\",\"href\":\"/_next/static/chunks/8b46a4e1281e9387.css?dpl=dpl_6W6s5VreCSSi7uLWVF5gTfCT8JjU\",\"prece
+---
+verification: ervices","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"KYC & Customer Due Diligence","description":"Automated identification and verification of clients, including PEP and sanctions screening."}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Risk Assessment & BWRA","description":"Business-wide and customer-level risk assessment with automated scoring."}},
+---
+verification: usinessApplication","applicationSubCategory":"Compliance Software","operatingSystem":"Web","inLanguage":["en","cs"],"featureList":["Customer identification and verification (client identification and control)","Real-time PEP screening and sanctions checks","Automated customer risk assessment (BWRA/CRA)","Enhanced Due Diligence (EDD)","Contact Person (FAÚ) management and internal AML policy","Autom
+---
+verification: iv><div class="space-y-2"><h1 class="text-3xl font-bold tracking-tight text-foreground">KYC Complete</h1><p class="text-muted-foreground text-lg">Your identity verification is finished. You can now safely close this window.</p></div><div class="pt-4"><button class="w-full bg-primary text-primary-foreground py-3 px-6 rounded-xl font-medium transition-all hover:opacity-90 active:scale-[0.98] shadow-
+---
+verification: nt\":[{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"KYC \u0026 Customer Due Diligence\",\"description\":\"Automated identification and verification of clients, including PEP and sanctions screening.\"}},{\"@type\":\"Offer\",\"itemOffered\":{\"@type\":\"Service\",\"name\":\"Risk Assessment \u0026 BWRA\",\"description\":\"Business-wide and customer-level risk assessment with
+---
+verification: \",\"applicationSubCategory\":\"Compliance Software\",\"operatingSystem\":\"Web\",\"inLanguage\":[\"en\",\"cs\"],\"featureList\":[\"Customer identification and verification (client identification and control)\",\"Real-time PEP screening and sanctions checks\",\"Automated customer risk assessment (BWRA/CRA)\",\"Enhanced Due Diligence (EDD)\",\"Contact Person (FAÚ) management and internal AML policy
+---
+verification: a brokerage contract — natural person from an ID card, legal entity from the commercial register + beneficial owner.\n\n4. **Customer due diligence (§ 9)**\n Verification against sanctions lists, the list of politically exposed persons, and adverse media.\n\n5. **Ongoing monitoring (§ 9 para. 1)**\n Throughout the brokerage period, you monitor the business relationship and update the risk asse
+---
+verification:  identified serious failures, including:\",\"li1\":\"A 'growth at all costs' mentality, where the platform accepted millions of users without adequate identity verification (KYC) or sanctions screening\",\"li2\":\"Allowing users from sanctioned jurisdictions to trade due to insufficient geo-blocking\",\"li3\":\"Failure to file suspicious activity reports (SARs) on billions of dollars in transactio
+---
+verification: The distinction matters because the scope of obligations differs. For a business relationship, ongoing monitoring of the client is expected, not just a one-off verification.\"},\"section6\":{\"title\":\"Suspicious transaction: a key AML concept\",\"p1\":\"A suspicious transaction is not just \\\"something illegal\\\". It is enough that it:\",\"li1\":\"makes no economic sense\",\"li2\":\"does not m
+---
+verification: -off transaction above the threshold, when there is suspicion of a suspicious transaction.\",\"p2\":\"It includes: identification of a natural or legal person, verification of data from reliable sources, and the possibility of in-person, remote or intermediary identification.\"},\"section9\":{\"title\":\"Customer due diligence (CDD)\",\"p1\":\"Due diligence goes beyond identification. It addresses
+---
+verification: nto a seamless, automated workflow.\",\"p2\":\"With AML PROOF, you're not reacting to regulators — you're ready for them.\",\"li1\":{\"title\":\"Instant client verification (\",\"link\":\"KYC \u0026 CDD\",\"text\":\") – fast, reliable, and fully documented\"},\"li2\":{\"title\":\"Automated risk assessment – aligned with\",\"link\":\"FATF, EU AMLR, and Czech FAÚ standards\",\"text\":\"\"},\"li3\":{
+---
+verification: SME can handle:\",\"p2\":\"Instead of fearing the next FAÚ inspection, you'll be ready for it.\",\"li1\":{\"title\":\"Instant KYC / CDD: secure identification, verification, and digital evidence storage. Link: \",\"link\":\"KYC \u0026 CDD\"},\"li2\":{\"title\":\"Automated risk scoring: aligned with Czech FAÚ methodology and EU AMLR rules. Link: \",\"link\":\"risk methodology\"},\"li3\":{\"title\":

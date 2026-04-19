@@ -1,0 +1,10 @@
+HTTP/2 308 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 06:20:47 GMT
+location: /kyc-complete
+refresh: 0;url=/kyc-complete
+server: Vercel
+strict-transport-security: max-age=63072000
+x-vercel-id: fra1::5228k-1776406847969-eef9996c5610
+

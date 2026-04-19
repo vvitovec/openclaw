@@ -1,0 +1,36 @@
+HTTP/2 307 
+cache-control: public, max-age=0, must-revalidate
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:01:17 GMT
+location: /pricing_terms
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::ldnk8-1776387677445-b9e7e12304a7
+
+HTTP/2 404 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Fri, 17 Apr 2026 01:01:17 GMT
+link: <https://amlbasic.com/pricing_terms>; rel="alternate"; hreflang="cs", <https://amlbasic.localhost/pricing_terms>; rel="alternate"; hreflang="cs", <https://amlproof.ai/pricing_terms>; rel="alternate"; hreflang="cs", <https://localhost/pricing_terms>; rel="alternate"; hreflang="cs", <https://amlproof.ai/en/pricing_terms>; rel="alternate"; hreflang="en", <https://localhost/en/pricing_terms>; rel="alternate"; hreflang="en"
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+server: Vercel
+set-cookie: NEXT_LOCALE=cs; Path=/; SameSite=lax
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-matched-path: /_not-found
+x-next-error-status: 404
+x-powered-by: Next.js
+x-vercel-cache: MISS
+x-vercel-id: fra1::iad1::9zd8n-1776387677484-15464381e1a8
+

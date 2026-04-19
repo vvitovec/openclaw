@@ -1,0 +1,15 @@
+HTTP/2 308 
+cache-control: no-store
+content-type: text/plain
+date: Fri, 17 Apr 2026 01:40:53 GMT
+location: /cs/aml-zakon
+permissions-policy: camera=(), microphone=(), geolocation=()
+referrer-policy: strict-origin-when-cross-origin
+refresh: 0;url=/cs/aml-zakon
+server: Vercel
+strict-transport-security: max-age=63072000; includeSubDomains; preload
+x-content-type-options: nosniff
+x-dns-prefetch-control: on
+x-frame-options: SAMEORIGIN
+x-vercel-id: fra1::gvxqs-1776390053128-a32c406efd9a
+
