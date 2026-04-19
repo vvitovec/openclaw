@@ -66,6 +66,29 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T06:45:42Z`
+  - Finder: refresh was required because snapshot `2026-04-19T06:20:59Z` had aged past the 45-minute gate, though the run again showed GitHub secondary-rate-limit degradation on one search lane. The top believable head was recycled `google-gemini/gemini-cli#25216`.
+  - Reviewer: reject before implementation. The symptom is crisp, but the candidate still fails duplicate-taint, issue-shape, and solution-certainty gates.
+  - Public evidence:
+    - the issue still reports a Windows virtual-drive `EISDIR` / `realpath 'A:\\a'` crash in `loadServerHierarchicalMemory`, which keeps the likely surface near hierarchical memory path handling
+    - the issue still carries contributor-posted duplicate pressure pointing at `#21975`
+    - the issue body still mixes the virtual-drive failure with self-upgrade churn, so the report is not a perfectly isolated single-defect wedge
+    - the public evidence still does not narrow the right repair below multiple plausible shapes like localized `realpath` fallback handling versus broader path normalization around memory loading
+    - the second shortlist item `google-gemini/gemini-cli#22232` is explicit resilience/automatic-takeover feature work, not a micro bug, and the third tail `mrWheel/DSMRloggerAPI#77` is off-focus and low-value relative to the bar
+  - Exact rejection reason: recycled sharp symptom, still wrong certainty shape. This remains a duplicate-tainted Windows-path edge case with more than one plausible fix shape, not a fresh defendable micro bounty.
+
+- Snapshot `2026-04-19T06:40:50Z`
+  - Finder: refresh was required because snapshot `2026-04-19T06:20:59Z` had aged past the 45-minute gate, though the run again showed mild GitHub search degradation on one lane. The top believable head was `diegosouzapw/OmniRoute#1415`.
+  - Reviewer: reject before implementation. The symptom is crisp, but the candidate fails the verification gate and still does not justify stretching past current toolchain limits.
+  - Public evidence:
+    - the issue is a fresh report that enabling OmniRoute's OpenAI Responses Store on the Codex Responses path injects a fallback `session_id` and gets a hard upstream `Unsupported parameter: session_id` response
+    - the issue body itself proposes at least two materially different remedy shapes, including decoupling store preservation from session-id injection or gating fallback injection by route capability/support
+    - the reporter's own validation plan expects repo-level bun-based verification across unit and integration tests like `tests/unit/request-defaults-store-session.test.ts`, `tests/unit/executor-codex.test.ts`, and `tests/integration/chat-pipeline.test.ts`
+    - this machine still does not have `bun` available (`bun: command not found`), so the patch could not be locked or proportionally repo-tested even if the likely fix surface were small
+    - under the current bar, a bun-locked repo without a credible local verification path is not publishable bounty surface
+    - the remaining shortlist tails were weaker or obvious scorer noise, so there was no reason to mine further
+  - Exact rejection reason: plausible micro bug, failed verification economics. The issue may be real, but the repo's bun-locked verification path is unavailable here and the fix shape is not strong enough to justify publishing without proportional repo-level proof.
+
 - Snapshot `2026-04-19T06:20:59Z`
   - Finder: refresh was required because snapshot `2026-04-19T06:00:43Z` had aged past the 45-minute gate, though the run again showed mild GitHub secondary-rate-limit degradation on one search lane. The top believable head was `anthropics/claude-code#50654`.
   - Reviewer: reject before implementation. The issue may be real, but repo ownership and patchability both fail the bar.
