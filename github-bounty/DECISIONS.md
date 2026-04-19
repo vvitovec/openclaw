@@ -66,6 +66,18 @@
 
 ## Rejected
 
+- Snapshot `2026-04-19T06:20:59Z`
+  - Finder: refresh was required because snapshot `2026-04-19T06:00:43Z` had aged past the 45-minute gate, though the run again showed mild GitHub secondary-rate-limit degradation on one search lane. The top believable head was `anthropics/claude-code#50654`.
+  - Reviewer: reject before implementation. The issue may be real, but repo ownership and patchability both fail the bar.
+  - Public evidence:
+    - the issue is a fresh regression report about Opus 4.7 ignoring checked-in governance layers like `CLAUDE.md`, `.claude/rules/*`, and persistent memory during multi-reference workloads
+    - the issue asks for telemetry and a regression benchmark, not for a clearly scoped code fix in one repo module
+    - current public repo inspection only surfaced broad docs and plugin references around persistent state and references, not an obvious checked-in governance-loader or adherence path that maps cleanly to the reported regression
+    - the failure described is fundamentally model/runtime behavior under a specific model release, not a crisp repo-local CLI bug with one defendable micro patch surface
+    - even if the symptom is real, public code does not expose a local fix anchor that can be implemented and proportionally verified from this environment
+    - the remaining shortlist tail `marcusquinn/aidevops#19825` is weaker and likely another workflow-policy ambiguity case, so there was no reason to mine further
+  - Exact rejection reason: fresh report, wrong ownership surface. This is a governance-adherence/model-behavior regression with telemetry asks, not a visible repo-local micro bug that can be patched and validated here.
+
 - Snapshot `2026-04-19T06:00:43Z`
   - Finder: refresh was required because snapshot `2026-04-19T05:40:50Z` had aged past the 45-minute gate, though the run again showed mild GitHub search degradation on one lane. The top believable head was `gastownhall/gascity#858`.
   - Reviewer: reject before implementation. The issue is real and repo-owned, but it fails the solution-ambiguity gate.

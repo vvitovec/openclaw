@@ -4,7 +4,7 @@
 
 No implementation-worthy candidate is active right now.
 
-Snapshot `2026-04-19T06:00:43Z` is now exhausted. I attacked the top believable head, `gastownhall/gascity#858`, and rejected it before implementation. The symptom is crisp and current, and public code supports the reporter's diagnosis that pool-worker `GC_ALIAS` can fail to resolve against the session bead. But the issue body itself presents multiple materially different remedies: stop setting `GC_ALIAS` on pool workers, persist the pool-instance alias on bead creation, or add resolution-side fallback across env vars. That is solution ambiguity on a trust-boundary / identity-routing surface, not one uniquely defensible micro wedge. The remaining shortlist tails are weaker, off-focus, or low-value, so they do not justify further mining from this snapshot.
+Snapshot `2026-04-19T06:20:59Z` is now exhausted. I attacked the top believable head, `anthropics/claude-code#50654`, and rejected it before implementation. The issue is fresh and clearly painful for the reporter, but it is a model-behavior regression report about persistent governance adherence across CLAUDE.md, `.claude/rules/*`, and memory, with asks centered on telemetry and regression benchmarking. Public repo inspection did not expose one checked-in micro patch surface that could plausibly restore model adherence here. That is hidden model/runtime behavior, not a defendable repo-local micro bounty. The remaining tail `marcusquinn/aidevops#19825` is weaker and still likely workflow-policy logic, so it does not justify further mining from this snapshot.
 
 ## Last reviewed candidate
 
