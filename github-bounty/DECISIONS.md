@@ -51,6 +51,11 @@
 
 ## Rejected
 
+- 2026-04-19 fresh-window defer after `01:15:42Z` exhaustion
+  - Finder: no rerun or new review was justified. Snapshot `2026-04-19T01:15:42Z` was still within the 45-minute gate, and its strongest head had already been directly invalidated.
+  - Reviewer/final-validator stance: do not reopen an exhausted fresh snapshot just to create motion. There is still no remaining candidate strong enough to implement, and there is still no materially new public evidence that changes the rejection.
+  - Exact defer reason: no candidate currently worth implementation, wait for the snapshot to age out or for materially new public evidence.
+
 - Snapshot `2026-04-19T01:15:42Z`
   - Finder: refresh was required because snapshot `2026-04-19T00:15:45Z` had aged past the 45-minute gate. This run surfaced `multica-ai/multica#1325` as the strongest head because the issue is fresh, user-visible, and initially sounds like a narrow Gemini-on-Windows compatibility fix.
   - Reviewer: reject before implementation. The issue widens immediately beyond one repo-owned micro wedge.
